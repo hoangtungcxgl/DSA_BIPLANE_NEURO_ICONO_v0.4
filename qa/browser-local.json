@@ -1,0 +1,749 @@
+{
+  "version": "0.4.0",
+  "buildId": "7bec5272fdb914e87a8c2bc66af7255554889834e91ffc560387fcbe5d4a2857",
+  "recordedAt": "2026-10-31T13:44:55.598Z",
+  "url": "http://terminal.local:4173/index.html",
+  "renderer": "Canvas2D",
+  "webglVerified": false,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": [
+    1363,
+    936
+  ],
+  "renderDiagnostics": {
+    "floorOcclusion": {
+      "samples": [
+        {
+          "railIndex": 15,
+          "x": 428,
+          "y": 292,
+          "referenceRGB": [
+            198,
+            207,
+            213
+          ],
+          "actualRGB": [
+            198,
+            207,
+            213
+          ],
+          "legacyRGB": [
+            198,
+            207,
+            213
+          ],
+          "actualDelta": 0,
+          "legacyDelta": 0
+        },
+        {
+          "railIndex": 24,
+          "x": 441,
+          "y": 238,
+          "referenceRGB": [
+            198,
+            207,
+            213
+          ],
+          "actualRGB": [
+            198,
+            207,
+            213
+          ],
+          "legacyRGB": [
+            21,
+            35,
+            48
+          ],
+          "actualDelta": 0,
+          "legacyDelta": 177
+        },
+        {
+          "railIndex": 33,
+          "x": 432,
+          "y": 189,
+          "referenceRGB": [
+            133,
+            161,
+            178
+          ],
+          "actualRGB": [
+            133,
+            161,
+            178
+          ],
+          "legacyRGB": [
+            133,
+            161,
+            178
+          ],
+          "actualDelta": 0,
+          "legacyDelta": 0
+        }
+      ],
+      "matchingSamples": 3,
+      "legacyMatchingSamples": 2
+    },
+    "liveGestures": [
+      {
+        "control": "aPrimary",
+        "before": {
+          "actual": 0,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 5,
+            "actual": 0.03666666666666667,
+            "beforePointerUp": true,
+            "inputToPaintMs": 54.3,
+            "frameWorkMs": 48.6,
+            "A": "138cc6d3",
+            "B": "20371682",
+            "mesh": "6669bb15"
+          },
+          {
+            "input": 10,
+            "actual": 0.11,
+            "beforePointerUp": true,
+            "inputToPaintMs": 64.4,
+            "frameWorkMs": 40.7,
+            "A": "be962994",
+            "B": "20371682",
+            "mesh": "d059be55"
+          },
+          {
+            "input": 15,
+            "actual": 0.22,
+            "beforePointerUp": true,
+            "inputToPaintMs": 325.9,
+            "frameWorkMs": 88.4,
+            "A": "931f8e3b",
+            "B": "20371682",
+            "mesh": "182f513"
+          },
+          {
+            "input": 20,
+            "actual": 0.3666666666666667,
+            "beforePointerUp": true,
+            "inputToPaintMs": 56.3,
+            "frameWorkMs": 41.1,
+            "A": "755de5d5",
+            "B": "20371682",
+            "mesh": "fc265cf3"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 0.55,
+          "A": "32eae53",
+          "B": "20371682",
+          "mesh": "c931dcde"
+        }
+      },
+      {
+        "control": "aCran",
+        "before": {
+          "actual": 0,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 2,
+            "actual": 0.03666666666666667,
+            "beforePointerUp": true,
+            "inputToPaintMs": 53.2,
+            "frameWorkMs": 38.8,
+            "A": "de2714bf",
+            "B": "20371682",
+            "mesh": "f6559ae2"
+          },
+          {
+            "input": 3,
+            "actual": 0.11,
+            "beforePointerUp": true,
+            "inputToPaintMs": 50,
+            "frameWorkMs": 41.6,
+            "A": "4858e2fa",
+            "B": "20371682",
+            "mesh": "e43a834e"
+          },
+          {
+            "input": 4,
+            "actual": 0.22,
+            "beforePointerUp": true,
+            "inputToPaintMs": 46.2,
+            "frameWorkMs": 36.8,
+            "A": "1b9dc70f",
+            "B": "20371682",
+            "mesh": "4812473e"
+          },
+          {
+            "input": 5,
+            "actual": 0.3666666666666667,
+            "beforePointerUp": true,
+            "inputToPaintMs": 964.2,
+            "frameWorkMs": 43.4,
+            "A": "1976500f",
+            "B": "20371682",
+            "mesh": "384e375b"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 0.55,
+          "A": "ef9ffab6",
+          "B": "20371682",
+          "mesh": "4bef08d8"
+        }
+      },
+      {
+        "control": "bCran",
+        "before": {
+          "actual": 0,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 2,
+            "actual": 0.03666666666666667,
+            "beforePointerUp": true,
+            "inputToPaintMs": 790.5,
+            "frameWorkMs": 36.3,
+            "A": "370e6be9",
+            "B": "a1e5d4d5",
+            "mesh": "ccba04b8"
+          },
+          {
+            "input": 3,
+            "actual": 0.11,
+            "beforePointerUp": true,
+            "inputToPaintMs": 982.4,
+            "frameWorkMs": 35,
+            "A": "370e6be9",
+            "B": "8b53e54e",
+            "mesh": "7f318c84"
+          },
+          {
+            "input": 4,
+            "actual": 0.22,
+            "beforePointerUp": true,
+            "inputToPaintMs": 996,
+            "frameWorkMs": 49,
+            "A": "370e6be9",
+            "B": "706aeb51",
+            "mesh": "2d3fa932"
+          },
+          {
+            "input": 5,
+            "actual": 0.3666666666666667,
+            "beforePointerUp": true,
+            "inputToPaintMs": 971.3,
+            "frameWorkMs": 47.5,
+            "A": "370e6be9",
+            "B": "265e8db8",
+            "mesh": "5cbe8064"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 0.55,
+          "A": "370e6be9",
+          "B": "34529e5f",
+          "mesh": "66d36e00"
+        }
+      },
+      {
+        "control": "bSid",
+        "before": {
+          "actual": 1.25,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 1.28,
+            "actual": 1.2502333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 835.8,
+            "frameWorkMs": 66.3,
+            "A": "370e6be9",
+            "B": "8bf4f654",
+            "mesh": "2d020d19"
+          },
+          {
+            "input": 1.31,
+            "actual": 1.2507,
+            "beforePointerUp": true,
+            "inputToPaintMs": 971.5,
+            "frameWorkMs": 59.4,
+            "A": "370e6be9",
+            "B": "b6322e04",
+            "mesh": "c0ed9132"
+          },
+          {
+            "input": 1.34,
+            "actual": 1.2513999999999998,
+            "beforePointerUp": true,
+            "inputToPaintMs": 970.9,
+            "frameWorkMs": 50.8,
+            "A": "370e6be9",
+            "B": "5c9c72aa",
+            "mesh": "edc3406c"
+          },
+          {
+            "input": 1.37,
+            "actual": 1.252333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 975.6,
+            "frameWorkMs": 48.3,
+            "A": "370e6be9",
+            "B": "a40e6c00",
+            "mesh": "6522c95d"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 1.2534999999999998,
+          "A": "370e6be9",
+          "B": "1c037a96",
+          "mesh": "55af547a"
+        }
+      },
+      {
+        "control": "bPrimary",
+        "before": {
+          "actual": 90,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 95,
+            "actual": 90.03666666666666,
+            "beforePointerUp": true,
+            "inputToPaintMs": 809.8,
+            "frameWorkMs": 42,
+            "A": "370e6be9",
+            "B": "f164e688",
+            "mesh": "5583cac9"
+          },
+          {
+            "input": 100,
+            "actual": 90.11,
+            "beforePointerUp": true,
+            "inputToPaintMs": 971.6,
+            "frameWorkMs": 35,
+            "A": "370e6be9",
+            "B": "ad77077b",
+            "mesh": "df007aaa"
+          },
+          {
+            "input": 105,
+            "actual": 90.22,
+            "beforePointerUp": true,
+            "inputToPaintMs": 983.8,
+            "frameWorkMs": 39.4,
+            "A": "370e6be9",
+            "B": "f8378198",
+            "mesh": "47aaf786"
+          },
+          {
+            "input": 110,
+            "actual": 90.36666666666666,
+            "beforePointerUp": true,
+            "inputToPaintMs": 978.7,
+            "frameWorkMs": 42.2,
+            "A": "370e6be9",
+            "B": "227cf5ac",
+            "mesh": "ee5357ce"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 90.55,
+          "A": "370e6be9",
+          "B": "fdc51ea4",
+          "mesh": "85a3c6e6"
+        }
+      },
+      {
+        "control": "table-x",
+        "before": {
+          "actual": 0,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 1,
+            "actual": 0.00023333333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 823.6,
+            "frameWorkMs": 59.9,
+            "A": "191c89a",
+            "B": "2bf33f87",
+            "mesh": "341666f8"
+          },
+          {
+            "input": 2,
+            "actual": 0.0007,
+            "beforePointerUp": true,
+            "inputToPaintMs": 963.9,
+            "frameWorkMs": 47,
+            "A": "923cc553",
+            "B": "dc9b90cd",
+            "mesh": "8625d8c9"
+          },
+          {
+            "input": 3,
+            "actual": 0.0014,
+            "beforePointerUp": true,
+            "inputToPaintMs": 953.2,
+            "frameWorkMs": 44.3,
+            "A": "30973da5",
+            "B": "ffac64ca",
+            "mesh": "9180eaa3"
+          },
+          {
+            "input": 4,
+            "actual": 0.002333333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 983.7,
+            "frameWorkMs": 53.9,
+            "A": "94da4750",
+            "B": "7aaf7eb2",
+            "mesh": "c3808efc"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 0.0034999999999999996,
+          "A": "77b76ac0",
+          "B": "9717f540",
+          "mesh": "696397d8"
+        }
+      },
+      {
+        "control": "table-z",
+        "before": {
+          "actual": 0,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 1,
+            "actual": 0.00023333333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 812.6,
+            "frameWorkMs": 44.4,
+            "A": "29611064",
+            "B": "81f8093c",
+            "mesh": "51956d67"
+          },
+          {
+            "input": 2,
+            "actual": 0.0007,
+            "beforePointerUp": true,
+            "inputToPaintMs": 973.2,
+            "frameWorkMs": 38,
+            "A": "4190ab05",
+            "B": "9f7e626c",
+            "mesh": "35f5a20f"
+          },
+          {
+            "input": 3,
+            "actual": 0.0014,
+            "beforePointerUp": true,
+            "inputToPaintMs": 975.6,
+            "frameWorkMs": 39.1,
+            "A": "9b89c3ff",
+            "B": "b97e5be9",
+            "mesh": "32eab965"
+          },
+          {
+            "input": 4,
+            "actual": 0.002333333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 984.9,
+            "frameWorkMs": 41.6,
+            "A": "8ee833f0",
+            "B": "1fa8dfa6",
+            "mesh": "50845d25"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 0.0034999999999999996,
+          "A": "354bcc1",
+          "B": "181d1450",
+          "mesh": "2205753b"
+        }
+      },
+      {
+        "control": "aSid",
+        "before": {
+          "actual": 1.2,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 1.23,
+            "actual": 1.2002333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 795,
+            "frameWorkMs": 41.7,
+            "A": "57e6da47",
+            "B": "20371682",
+            "mesh": "4a657a0f"
+          },
+          {
+            "input": 1.26,
+            "actual": 1.2006999999999999,
+            "beforePointerUp": true,
+            "inputToPaintMs": 963.5,
+            "frameWorkMs": 34.2,
+            "A": "df1d2192",
+            "B": "20371682",
+            "mesh": "7ab619ba"
+          },
+          {
+            "input": 1.29,
+            "actual": 1.2013999999999998,
+            "beforePointerUp": true,
+            "inputToPaintMs": 988.1,
+            "frameWorkMs": 49.8,
+            "A": "85c86c43",
+            "B": "20371682",
+            "mesh": "1787d38a"
+          },
+          {
+            "input": 1.32,
+            "actual": 1.202333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 972.5,
+            "frameWorkMs": 43.4,
+            "A": "1c688cd9",
+            "B": "20371682",
+            "mesh": "f3120c2e"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 1.2034999999999998,
+          "A": "d81b1b57",
+          "B": "20371682",
+          "mesh": "58c9cd86"
+        }
+      },
+      {
+        "control": "table-y",
+        "before": {
+          "actual": 0,
+          "A": "370e6be9",
+          "B": "20371682",
+          "mesh": "9019ab77"
+        },
+        "eventSource": "authored PointerEvent + input via real UI handler; not native hardware",
+        "frames": [
+          {
+            "input": 2,
+            "actual": 0.00023333333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 844.8,
+            "frameWorkMs": 61.8,
+            "A": "decff037",
+            "B": "363d98b6",
+            "mesh": "30ca125d"
+          },
+          {
+            "input": 3,
+            "actual": 0.0007,
+            "beforePointerUp": true,
+            "inputToPaintMs": 970.1,
+            "frameWorkMs": 57,
+            "A": "3f4d5890",
+            "B": "3a93b0ed",
+            "mesh": "7fa2b85f"
+          },
+          {
+            "input": 4,
+            "actual": 0.0014,
+            "beforePointerUp": true,
+            "inputToPaintMs": 970.3,
+            "frameWorkMs": 44.9,
+            "A": "66f7a678",
+            "B": "bc824772",
+            "mesh": "cf3ca7cd"
+          },
+          {
+            "input": 5,
+            "actual": 0.002333333333333333,
+            "beforePointerUp": true,
+            "inputToPaintMs": 981.8,
+            "frameWorkMs": 43.3,
+            "A": "92628ce7",
+            "B": "c41e298d",
+            "mesh": "fbee0df2"
+          }
+        ],
+        "changedBeforeRelease": true,
+        "afterRelease": {
+          "actual": 0.0034999999999999996,
+          "A": "5dec89f",
+          "B": "17562894",
+          "mesh": "b883b4b"
+        }
+      }
+    ]
+  },
+  "renderSamplesMs": [
+    29.3,
+    21,
+    20,
+    14,
+    18.4,
+    72.4,
+    18.6,
+    15.4,
+    20.5,
+    18.1,
+    68.3,
+    17.7
+  ],
+  "medianRenderMs": 20,
+  "tests": [
+    {
+      "name": "Renderer draws non-empty current scene",
+      "pass": true
+    },
+    {
+      "name": "Overview floor does not occlude the far A C-arm rail",
+      "pass": true
+    },
+    {
+      "name": "Live UI collision stops safely and returns focused controls to actual",
+      "pass": true
+    },
+    {
+      "name": "A rotation changes A pixels and preserves B pixels",
+      "pass": true
+    },
+    {
+      "name": "B rotation changes B pixels and preserves A pixels",
+      "pass": true
+    },
+    {
+      "name": "Table shift changes both live projections",
+      "pass": true
+    },
+    {
+      "name": "LIH raw AND displayed pixels unchanged after table motion",
+      "pass": true
+    },
+    {
+      "name": "Camera orbit changes no acquired or preview image pixels",
+      "pass": true
+    },
+    {
+      "name": "Single A acquisition leaves B raster and counter untouched",
+      "pass": true
+    },
+    {
+      "name": "Real mask raster, subtraction and mask invalidation",
+      "pass": true
+    },
+    {
+      "name": "Roadmap is frozen raster, invalid after table motion",
+      "pass": true
+    },
+    {
+      "name": "Reset removes held pixels, masks and maps",
+      "pass": true
+    },
+    {
+      "name": "E-STOP blocks UI presets, direct mutation and irradiation",
+      "pass": true
+    },
+    {
+      "name": "Park B differs from Home and prevents paired exposure",
+      "pass": true
+    },
+    {
+      "name": "Center target projects to center of BOTH images",
+      "pass": true
+    },
+    {
+      "name": "Selected vessel affects both previews without modifying acquisition",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: aPrimary",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: aCran",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: bCran",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: bSid",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: bPrimary",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: table-x",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: table-z",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: aSid",
+      "pass": true
+    },
+    {
+      "name": "Input handler changes mesh and preview before pointerup: table-y",
+      "pass": true
+    },
+    {
+      "name": "EStop mid-held pointer: mesh, preview, actual pose freeze; unlock no replay",
+      "pass": true
+    },
+    {
+      "name": "LIH pixels stay frozen while live UI input changes actual pose",
+      "pass": true
+    },
+    {
+      "name": "Anatomy camera, group visibility and access selector do not move table or expose",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,3471 @@
+{
+  "version": "0.4.0",
+  "buildId": "7bec5272fdb914e87a8c2bc66af7255554889834e91ffc560387fcbe5d4a2857",
+  "recordedAt": "2026-10-31T13:47:56.998Z",
+  "renderer": "Canvas2D",
+  "reports": [
+    {
+      "control": "aPrimary",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 15359.899999999907,
+      "before": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "9019ab77",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 15388.200000000186,
+          "value": 3,
+          "trusted": true
+        },
+        {
+          "at": 15543.100000000093,
+          "value": 5,
+          "trusted": true
+        },
+        {
+          "at": 15689.80000000028,
+          "value": 8,
+          "trusted": true
+        },
+        {
+          "at": 16703.80000000028,
+          "value": 10,
+          "trusted": true
+        },
+        {
+          "at": 17724.399999999907,
+          "value": 13,
+          "trusted": true
+        },
+        {
+          "at": 18752.200000000186,
+          "value": 15,
+          "trusted": true
+        },
+        {
+          "at": 19773.600000000093,
+          "value": 18,
+          "trusted": true
+        },
+        {
+          "at": 20779,
+          "value": 20,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 15496.200000000186,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 3,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.0006425163909090773,
+              0.9999997935863224,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.000481887293181808,
+              -0.7499998451897418,
+              0
+            ],
+            "detectorA": [
+              -0.0002891323759090848,
+              0.449999907113845,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0.03681348000000321,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "738c2eb0",
+            "A": "8cee67f5",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 15671.700000000186,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 5,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.027524789651232725,
+              0.9996211212027561,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.020643592238424543,
+              -0.7497158409020671,
+              0
+            ],
+            "detectorA": [
+              -0.012386155343054725,
+              0.4498295045412402,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 1.577253480000013,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "6990081f",
+            "A": "2a1d423",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 15825.80000000028,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 8,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.06587776634106374,
+              0.9978277005084155,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.0494083247557978,
+              -0.7483707753813116,
+              0
+            ],
+            "detectorA": [
+              -0.029644994853478678,
+              0.4490224652287869,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 3.777253480000013,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "202858a4",
+            "A": "109ec917",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 16834.600000000093,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 10,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.10413362818994489,
+              0.9945633149679302,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.07810022114245867,
+              -0.7459224862259476,
+              0
+            ],
+            "detectorA": [
+              -0.046860132685475196,
+              0.4475534917355685,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 5.977253480000013,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "300e868e",
+            "A": "74e686c9",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 17872.700000000186,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 13,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.14223597966194346,
+              0.9898327768313228,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.10667698474645759,
+              -0.7423745826234921,
+              0
+            ],
+            "detectorA": [
+              -0.06400619084787455,
+              0.4454247495740952,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 8.177253480000013,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "3614a8a",
+            "A": "76151d47",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 18910.5,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 15,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.18012865152108598,
+              0.9836430597026521,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.13509648864081447,
+              -0.7377322947769891,
+              0
+            ],
+            "detectorA": [
+              -0.08105789318448868,
+              0.4426393768661934,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 10.377253480000014,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "dc02190e",
+            "A": "5dbe8f2a",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 19945,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 18,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.21775578363420223,
+              0.976003288259755,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.16331683772565167,
+              -0.7320024661948162,
+              0
+            ],
+            "detectorA": [
+              -0.097990102635391,
+              0.4392014797168897,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 12.577253480000014,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "33e02c23",
+            "A": "42f05ffc",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 20899.30000000028,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 20,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.2550619073181003,
+              0.966924724802946,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.19129643048857523,
+              -0.7251935436022094,
+              0
+            ],
+            "detectorA": [
+              -0.11477785829314513,
+              0.43511612616132567,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 14.777253480000013,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "5babef25",
+            "A": "ccddd486",
+            "B": "7bf8602d"
+          }
+        }
+      ],
+      "pointerUpAt": 20933.700000000186,
+      "endEvent": "pointerup",
+      "after": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": {
+          "aPrimary": 20,
+          "aCran": 0,
+          "bPrimary": 90,
+          "bCran": 0,
+          "aSid": 1.2,
+          "bSid": 1.25,
+          "bParkZ": 0,
+          "table": [
+            0,
+            0,
+            0
+          ]
+        },
+        "beamA": [
+          -0.2550619073181003,
+          0.966924724802946,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0.19129643048857523,
+          -0.7251935436022094,
+          0
+        ],
+        "detectorA": [
+          -0.11477785829314513,
+          0.43511612616132567,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 14.777253480000013,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8,
+      "releasePixels": {
+        "mesh": "5babef25",
+        "A": "ccddd486",
+        "B": "7bf8602d"
+      },
+      "afterRelease": {
+        "at": 21739.30000000028,
+        "moving": false,
+        "pose": {
+          "emergencyStop": false,
+          "collision": "",
+          "desiredPose": null,
+          "beamA": [
+            -0.3420201433256687,
+            0.9396926207859084,
+            0
+          ],
+          "beamB": [
+            -1,
+            6.123233995736766e-17,
+            0
+          ],
+          "sourceA": [
+            0.25651510749425155,
+            -0.7047694655894313,
+            0
+          ],
+          "detectorA": [
+            -0.1539090644965509,
+            0.42286167935365876,
+            0
+          ],
+          "sourceB": [
+            0.8,
+            -4.898587196589413e-17,
+            0
+          ],
+          "detectorB": [
+            -0.44999999999999996,
+            2.7554552980815445e-17,
+            0
+          ],
+          "aPrimary": 20,
+          "aSid": 1.2,
+          "bPrimary": 90,
+          "bSid": 1.25,
+          "table": [
+            0,
+            0,
+            0
+          ]
+        },
+        "pixels": {
+          "mesh": "231cae73",
+          "A": "9781ef4c",
+          "B": "7bf8602d"
+        }
+      }
+    },
+    {
+      "control": "aPrimary",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 51663.700000000186,
+      "before": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "9019ab77",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 51679.39999999991,
+          "value": 3,
+          "trusted": true
+        },
+        {
+          "at": 51813.10000000009,
+          "value": 5,
+          "trusted": true
+        },
+        {
+          "at": 51953.5,
+          "value": 8,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 51784.10000000009,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 3,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.0006425163909087973,
+              0.9999997935863224,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.000481887293181598,
+              -0.7499998451897418,
+              0
+            ],
+            "detectorA": [
+              -0.00028913237590895874,
+              0.449999907113845,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0.03681347999998716,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "738c2eb0",
+            "A": "8cee67f5",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 51930.10000000009,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 5,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.027524789651231604,
+              0.9996211212027563,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.020643592238423703,
+              -0.7497158409020672,
+              0
+            ],
+            "detectorA": [
+              -0.01238615534305422,
+              0.44982950454124027,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 1.577253479999949,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "6990081f",
+            "A": "2a1d423",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 52010.700000000186,
+          "pose": {
+            "emergencyStop": true,
+            "collision": "",
+            "desiredPose": null,
+            "beamA": [
+              -0.027524789651231604,
+              0.9996211212027563,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.020643592238423703,
+              -0.7497158409020672,
+              0
+            ],
+            "detectorA": [
+              -0.01238615534305422,
+              0.44982950454124027,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 1.577253479999949,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "9b0ab415",
+            "A": "2a1d423",
+            "B": "7bf8602d"
+          }
+        }
+      ],
+      "stopTriggeredAt": 51953.60000000009,
+      "stopPose": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": {
+          "aPrimary": 8,
+          "aCran": 0,
+          "bPrimary": 90,
+          "bCran": 0,
+          "aSid": 1.2,
+          "bSid": 1.25,
+          "bParkZ": 0,
+          "table": [
+            0,
+            0,
+            0
+          ]
+        },
+        "beamA": [
+          -0.027524789651231604,
+          0.9996211212027563,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0.020643592238423703,
+          -0.7497158409020672,
+          0
+        ],
+        "detectorA": [
+          -0.01238615534305422,
+          0.44982950454124027,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 1.577253479999949,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "stopSource": "QA calls the real E-STOP button during native pointer gesture",
+      "pointerUpAt": 57031.700000000186,
+      "endEvent": "pointerup",
+      "after": {
+        "emergencyStop": true,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          -0.027524789651231604,
+          0.9996211212027563,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0.020643592238423703,
+          -0.7497158409020672,
+          0
+        ],
+        "detectorA": [
+          -0.01238615534305422,
+          0.44982950454124027,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 1.577253479999949,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 3,
+      "releasePixels": {
+        "mesh": "9b0ab415",
+        "A": "2a1d423",
+        "B": "7bf8602d"
+      },
+      "afterRelease": {
+        "at": 58341.200000000186,
+        "moving": false,
+        "pose": {
+          "emergencyStop": true,
+          "collision": "",
+          "desiredPose": null,
+          "beamA": [
+            -0.027524789651231604,
+            0.9996211212027563,
+            0
+          ],
+          "beamB": [
+            -1,
+            6.123233995736766e-17,
+            0
+          ],
+          "sourceA": [
+            0.020643592238423703,
+            -0.7497158409020672,
+            0
+          ],
+          "detectorA": [
+            -0.01238615534305422,
+            0.44982950454124027,
+            0
+          ],
+          "sourceB": [
+            0.8,
+            -4.898587196589413e-17,
+            0
+          ],
+          "detectorB": [
+            -0.44999999999999996,
+            2.7554552980815445e-17,
+            0
+          ],
+          "aPrimary": 1.577253479999949,
+          "aSid": 1.2,
+          "bPrimary": 90,
+          "bSid": 1.25,
+          "table": [
+            0,
+            0,
+            0
+          ]
+        },
+        "pixels": {
+          "mesh": "9b0ab415",
+          "A": "2a1d423",
+          "B": "7bf8602d"
+        }
+      }
+    },
+    {
+      "control": "table-y",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 70637,
+      "before": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "9019ab77",
+        "A": "aabddf96",
+        "B": "43730815"
+      },
+      "inputs": [],
+      "frames": [],
+      "pointerUpAt": 70647.5,
+      "endEvent": "pointerup",
+      "after": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 0,
+      "releasePixels": {
+        "mesh": "9019ab77",
+        "A": "aabddf96",
+        "B": "43730815"
+      }
+    },
+    {
+      "control": "table-y",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 82194.3999999999,
+      "before": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "9019ab77",
+        "A": "aabddf96",
+        "B": "43730815"
+      },
+      "inputs": [
+        {
+          "at": 83206.8999999999,
+          "value": 1,
+          "trusted": true
+        },
+        {
+          "at": 85239.6000000001,
+          "value": 2,
+          "trusted": true
+        },
+        {
+          "at": 87271,
+          "value": 3,
+          "trusted": true
+        },
+        {
+          "at": 88287.5,
+          "value": 4,
+          "trusted": true
+        },
+        {
+          "at": 90322.1000000001,
+          "value": 5,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 83296.70000000019,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 0,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0.01,
+                0
+              ]
+            },
+            "beamA": [
+              0,
+              1,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0,
+              -0.75,
+              0
+            ],
+            "detectorA": [
+              0,
+              0.44999999999999996,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.008400000000000003,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "2c91cf0e",
+            "A": "aabddf96",
+            "B": "43730815"
+          }
+        },
+        {
+          "at": 84292.20000000019,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 0,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0.01,
+                0
+              ]
+            },
+            "beamA": [
+              0,
+              1,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0,
+              -0.75,
+              0
+            ],
+            "detectorA": [
+              0,
+              0.44999999999999996,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.01,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "652d870a",
+            "A": "aabddf96",
+            "B": "43730815"
+          }
+        },
+        {
+          "at": 85313.20000000019,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 0,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0.02,
+                0
+              ]
+            },
+            "beamA": [
+              0,
+              1,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0,
+              -0.75,
+              0
+            ],
+            "detectorA": [
+              0,
+              0.44999999999999996,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.018400000000000003,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "2193b5e4",
+            "A": "aabddf96",
+            "B": "43730815"
+          }
+        },
+        {
+          "at": 86316.1000000001,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 0,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0.02,
+                0
+              ]
+            },
+            "beamA": [
+              0,
+              1,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0,
+              -0.75,
+              0
+            ],
+            "detectorA": [
+              0,
+              0.44999999999999996,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.02,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "c0763440",
+            "A": "aabddf96",
+            "B": "43730815"
+          }
+        },
+        {
+          "at": 87351.70000000019,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 0,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0.03,
+                0
+              ]
+            },
+            "beamA": [
+              0,
+              1,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0,
+              -0.75,
+              0
+            ],
+            "detectorA": [
+              0,
+              0.44999999999999996,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.0284,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "870aef23",
+            "A": "aabddf96",
+            "B": "43730815"
+          }
+        },
+        {
+          "at": 88367.80000000028,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 0,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0.04,
+                0
+              ]
+            },
+            "beamA": [
+              0,
+              1,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0,
+              -0.75,
+              0
+            ],
+            "detectorA": [
+              0,
+              0.44999999999999996,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.04,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "cd78f1ee",
+            "A": "aabddf96",
+            "B": "43730815"
+          }
+        },
+        {
+          "at": 90397.1000000001,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 0,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0.05,
+                0
+              ]
+            },
+            "beamA": [
+              0,
+              1,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0,
+              -0.75,
+              0
+            ],
+            "detectorA": [
+              0,
+              0.44999999999999996,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.048400000000000006,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "49d78d43",
+            "A": "aabddf96",
+            "B": "43730815"
+          }
+        }
+      ],
+      "pointerUpAt": 90417.80000000028,
+      "endEvent": "pointerup",
+      "after": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": {
+          "aPrimary": 0,
+          "aCran": 0,
+          "bPrimary": 90,
+          "bCran": 0,
+          "aSid": 1.2,
+          "bSid": 1.25,
+          "bParkZ": 0,
+          "table": [
+            0,
+            0.05,
+            0
+          ]
+        },
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0.048400000000000006,
+          0
+        ]
+      },
+      "framesBeforeRelease": 7,
+      "releasePixels": {
+        "mesh": "49d78d43",
+        "A": "aabddf96",
+        "B": "43730815"
+      },
+      "afterRelease": {
+        "at": 90843.3999999999,
+        "moving": false,
+        "pose": {
+          "emergencyStop": false,
+          "collision": "",
+          "desiredPose": null,
+          "beamA": [
+            0,
+            1,
+            0
+          ],
+          "beamB": [
+            -1,
+            6.123233995736766e-17,
+            0
+          ],
+          "sourceA": [
+            0,
+            -0.75,
+            0
+          ],
+          "detectorA": [
+            0,
+            0.44999999999999996,
+            0
+          ],
+          "sourceB": [
+            0.8,
+            -4.898587196589413e-17,
+            0
+          ],
+          "detectorB": [
+            -0.44999999999999996,
+            2.7554552980815445e-17,
+            0
+          ],
+          "aPrimary": 0,
+          "aSid": 1.2,
+          "bPrimary": 90,
+          "bSid": 1.25,
+          "table": [
+            0,
+            0.05,
+            0
+          ]
+        },
+        "pixels": {
+          "mesh": "58787fe",
+          "A": "aabddf96",
+          "B": "43730815"
+        }
+      }
+    },
+    {
+      "control": "aPrimary",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 102689.80000000028,
+      "before": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "9019ab77",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [],
+      "frames": [],
+      "pointerUpAt": 102701.3999999999,
+      "endEvent": "pointerup",
+      "after": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 0,
+      "releasePixels": {
+        "mesh": "9019ab77",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      }
+    },
+    {
+      "control": "aPrimary",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 109184.80000000028,
+      "before": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": null,
+        "beamA": [
+          0,
+          1,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0,
+          -0.75,
+          0
+        ],
+        "detectorA": [
+          0,
+          0.44999999999999996,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "9019ab77",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 109199.30000000028,
+          "value": 9,
+          "trusted": true
+        },
+        {
+          "at": 109335.8999999999,
+          "value": 18,
+          "trusted": true
+        },
+        {
+          "at": 110350,
+          "value": 26,
+          "trusted": true
+        },
+        {
+          "at": 111366,
+          "value": 35,
+          "trusted": true
+        },
+        {
+          "at": 112384.1000000001,
+          "value": 43,
+          "trusted": true
+        },
+        {
+          "at": 113469.20000000019,
+          "value": 52,
+          "trusted": true
+        },
+        {
+          "at": 114415.30000000028,
+          "value": 61,
+          "trusted": true
+        },
+        {
+          "at": 115432.8999999999,
+          "value": 65,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 109315.20000000019,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 9,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.0006425163909087973,
+              0.9999997935863224,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.000481887293181598,
+              -0.7499998451897418,
+              0
+            ],
+            "detectorA": [
+              -0.00028913237590895874,
+              0.449999907113845,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 0.03681347999998716,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "738c2eb0",
+            "A": "8cee67f5",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 109444.20000000019,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 18,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.027524789651231604,
+              0.9996211212027563,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.020643592238423703,
+              -0.7497158409020672,
+              0
+            ],
+            "detectorA": [
+              -0.01238615534305422,
+              0.44982950454124027,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 1.577253479999949,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "6990081f",
+            "A": "2a1d423",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 110488.5,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 26,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.06587776634106261,
+              0.9978277005084156,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.049408324755796956,
+              -0.7483707753813117,
+              0
+            ],
+            "detectorA": [
+              -0.029644994853478174,
+              0.44902246522878697,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 3.777253479999949,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "202858a4",
+            "A": "109ec917",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 111470.80000000028,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 35,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.10413362818994376,
+              0.9945633149679303,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.07810022114245782,
+              -0.7459224862259477,
+              0
+            ],
+            "detectorA": [
+              -0.04686013268547469,
+              0.4475534917355686,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 5.977253479999949,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "300e868e",
+            "A": "74e686c9",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 112485.8999999999,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 43,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.14223597966194237,
+              0.9898327768313229,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.10667698474645679,
+              -0.7423745826234922,
+              0
+            ],
+            "detectorA": [
+              -0.06400619084787407,
+              0.4454247495740952,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 8.17725347999995,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "3614a8a",
+            "A": "76151d47",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 113590.8999999999,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 52,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.1801286515210849,
+              0.9836430597026523,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.13509648864081367,
+              -0.7377322947769892,
+              0
+            ],
+            "detectorA": [
+              -0.0810578931844882,
+              0.4426393768661935,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 10.37725347999995,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "dc02190e",
+            "A": "5dbe8f2a",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 114524,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 61,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.21775578363420117,
+              0.9760032882597552,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.16331683772565087,
+              -0.7320024661948165,
+              0
+            ],
+            "detectorA": [
+              -0.09799010263539051,
+              0.43920147971688983,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 12.57725347999995,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "33e02c23",
+            "A": "42f05ffc",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 115566.20000000019,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 65,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.25506190731809925,
+              0.9669247248029462,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.19129643048857442,
+              -0.7251935436022097,
+              0
+            ],
+            "detectorA": [
+              -0.11477785829314464,
+              0.4351161261613258,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 14.777253479999949,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "5babef25",
+            "A": "ccddd486",
+            "B": "7bf8602d"
+          }
+        }
+      ],
+      "pointerUpAt": 115588.70000000019,
+      "endEvent": "pointerup",
+      "after": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": {
+          "aPrimary": 65,
+          "aCran": 0,
+          "bPrimary": 90,
+          "bCran": 0,
+          "aSid": 1.2,
+          "bSid": 1.25,
+          "bParkZ": 0,
+          "table": [
+            0,
+            0,
+            0
+          ]
+        },
+        "beamA": [
+          -0.25506190731809925,
+          0.9669247248029462,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0.19129643048857442,
+          -0.7251935436022097,
+          0
+        ],
+        "detectorA": [
+          -0.11477785829314464,
+          0.4351161261613258,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 14.777253479999949,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8,
+      "releasePixels": {
+        "mesh": "5babef25",
+        "A": "ccddd486",
+        "B": "7bf8602d"
+      },
+      "afterRelease": {
+        "at": 125857,
+        "moving": false,
+        "pose": {
+          "emergencyStop": false,
+          "collision": "Detector A ↔ Detector B",
+          "desiredPose": null,
+          "beamA": [
+            -0.686799005310113,
+            0.7268473885933961,
+            0
+          ],
+          "beamB": [
+            -1,
+            6.123233995736766e-17,
+            0
+          ],
+          "sourceA": [
+            0.5150992539825847,
+            -0.5451355414450472,
+            0
+          ],
+          "detectorA": [
+            -0.3090595523895508,
+            0.32708132486702823,
+            0
+          ],
+          "sourceB": [
+            0.8,
+            -4.898587196589413e-17,
+            0
+          ],
+          "detectorB": [
+            -0.44999999999999996,
+            2.7554552980815445e-17,
+            0
+          ],
+          "aPrimary": 43.37725347999996,
+          "aSid": 1.2,
+          "bPrimary": 90,
+          "bSid": 1.25,
+          "table": [
+            0,
+            0,
+            0
+          ]
+        },
+        "pixels": {
+          "mesh": "f404815a",
+          "A": "1ee9439f",
+          "B": "7bf8602d"
+        }
+      }
+    },
+    {
+      "control": "aPrimary",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 166316.6000000001,
+      "before": {
+        "emergencyStop": false,
+        "collision": "Detector A ↔ Detector B",
+        "desiredPose": null,
+        "beamA": [
+          -0.686799005310113,
+          0.7268473885933961,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0.5150992539825847,
+          -0.5451355414450472,
+          0
+        ],
+        "detectorA": [
+          -0.3090595523895508,
+          0.32708132486702823,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 43.37725347999996,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "f404815a",
+        "A": "1ee9439f",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 166349,
+          "value": 40,
+          "trusted": true
+        },
+        {
+          "at": 166486,
+          "value": 37,
+          "trusted": true
+        },
+        {
+          "at": 166628.5,
+          "value": 35,
+          "trusted": true
+        },
+        {
+          "at": 167637.5,
+          "value": 32,
+          "trusted": true
+        },
+        {
+          "at": 168653.6000000001,
+          "value": 29,
+          "trusted": true
+        },
+        {
+          "at": 169670.8999999999,
+          "value": 26,
+          "trusted": true
+        },
+        {
+          "at": 170687.2000000002,
+          "value": 23,
+          "trusted": true
+        },
+        {
+          "at": 171703,
+          "value": 20,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 166461.6000000001,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 40,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.6863318521845447,
+              0.7272885181803246,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.5147488891384085,
+              -0.5454663886352434,
+              0
+            ],
+            "detectorA": [
+              -0.3088493334830451,
+              0.327279833181146,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 43.34044000000004,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "de6138e4",
+            "A": "ceff057a",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 166595.6000000001,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 37,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.6665324702494558,
+              0.7454759996828592,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.49989935268709185,
+              -0.5591069997621444,
+              0
+            ],
+            "detectorA": [
+              -0.2999396116122551,
+              0.3354641998572866,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 41.80000000000027,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "599e91c",
+            "A": "c15b7051",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 166745.1000000001,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 35,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.6374239897486933,
+              0.7705132427757863,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.47806799231152,
+              -0.5778849320818397,
+              0
+            ],
+            "detectorA": [
+              -0.28684079538691193,
+              0.3467309592491038,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 39.600000000000264,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "ecd1afd7",
+            "A": "c79e73fe",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 167752.7000000002,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 32,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.6073758397232903,
+              0.7944146205354153,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.4555318797924678,
+              -0.5958109654015615,
+              0
+            ],
+            "detectorA": [
+              -0.2733191278754806,
+              0.35748657924093685,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 37.40000000000026,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "99d9f5d4",
+            "A": "23306a5b",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 168767.80000000028,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 29,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.576432316169797,
+              0.8171448983351259,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.4323242371273477,
+              -0.6128586737513444,
+              0
+            ],
+            "detectorA": [
+              -0.2593945422764086,
+              0.3677152042508066,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 35.20000000000026,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "173360d",
+            "A": "b090c2dd",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 169781.5,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 26,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.5446390350150309,
+              0.8386705679454216,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.4084792762612731,
+              -0.6290029259590662,
+              0
+            ],
+            "detectorA": [
+              -0.24508756575676385,
+              0.3774017555754397,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 33.000000000000256,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "c47cf3b0",
+            "A": "3ef76b98",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 170807.1000000001,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 23,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.5120428648705754,
+              0.8589598969306621,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.38403214865293156,
+              -0.6442199226979965,
+              0
+            ],
+            "detectorA": [
+              -0.23041928919175889,
+              0.3865319536187979,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 30.800000000000257,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "973a4ef1",
+            "A": "f1cf71f5",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 171858.80000000028,
+          "pose": {
+            "emergencyStop": false,
+            "collision": "",
+            "desiredPose": {
+              "aPrimary": 20,
+              "aCran": 0,
+              "bPrimary": 90,
+              "bCran": 0,
+              "aSid": 1.2,
+              "bSid": 1.25,
+              "bParkZ": 0,
+              "table": [
+                0,
+                0,
+                0
+              ]
+            },
+            "beamA": [
+              -0.4786918579406107,
+              0.8779829754279784,
+              0
+            ],
+            "beamB": [
+              -1,
+              6.123233995736766e-17,
+              0
+            ],
+            "sourceA": [
+              0.359018893455458,
+              -0.6584872315709838,
+              0
+            ],
+            "detectorA": [
+              -0.21541133607327478,
+              0.39509233894259027,
+              0
+            ],
+            "sourceB": [
+              0.8,
+              -4.898587196589413e-17,
+              0
+            ],
+            "detectorB": [
+              -0.44999999999999996,
+              2.7554552980815445e-17,
+              0
+            ],
+            "aPrimary": 28.600000000000257,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "c47fdc6",
+            "A": "503957d9",
+            "B": "7bf8602d"
+          }
+        }
+      ],
+      "pointerUpAt": 171882.7000000002,
+      "endEvent": "pointerup",
+      "after": {
+        "emergencyStop": false,
+        "collision": "",
+        "desiredPose": {
+          "aPrimary": 20,
+          "aCran": 0,
+          "bPrimary": 90,
+          "bCran": 0,
+          "aSid": 1.2,
+          "bSid": 1.25,
+          "bParkZ": 0,
+          "table": [
+            0,
+            0,
+            0
+          ]
+        },
+        "beamA": [
+          -0.4786918579406107,
+          0.8779829754279784,
+          0
+        ],
+        "beamB": [
+          -1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sourceA": [
+          0.359018893455458,
+          -0.6584872315709838,
+          0
+        ],
+        "detectorA": [
+          -0.21541133607327478,
+          0.39509233894259027,
+          0
+        ],
+        "sourceB": [
+          0.8,
+          -4.898587196589413e-17,
+          0
+        ],
+        "detectorB": [
+          -0.44999999999999996,
+          2.7554552980815445e-17,
+          0
+        ],
+        "aPrimary": 28.600000000000257,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8,
+      "releasePixels": {
+        "mesh": "c47fdc6",
+        "A": "503957d9",
+        "B": "7bf8602d"
+      }
+    }
+  ],
+  "safetyUI": {
+    "resetWhileStopped": {
+      "disabled": true,
+      "angle": "2°"
+    },
+    "afterUnlock": {
+      "enabled": true,
+      "angle": "2°"
+    }
+  }
+}

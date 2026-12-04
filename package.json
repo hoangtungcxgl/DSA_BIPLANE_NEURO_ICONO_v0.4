@@ -1,0 +1,14 @@
+{
+  "name": "dsa-biplane-3d-virtual-lab",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained offline WebGL2 educational neuroangiography simulator",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node scripts/test.mjs",
+    "build": "node scripts/build.mjs",
+    "checkpoint": "node scripts/checkpoint.mjs",
+    "package": "python3 scripts/package.py"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "vessels": 126,
+  "nodes": 147,
+  "edges": 150,
+  "cycleRank": 4,
+  "accessSites": 4,
+  "targets": 10,
+  "routes": 40,
+  "validRoutes": 40,
+  "maxJunctionErrorMm": 0
+}

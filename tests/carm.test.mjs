@@ -1,0 +1,24 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {getGeometry,dist,FLOOR} from '../app/geometry.js';import {getCArmAssembly,tableAssembly,FLOOR_ANCHOR} from '../app/carm.js';import {collisionReason,checkPath,interpolatePose,boxesOverlap} from '../app/collision.js';import {initial,createStore} from '../app/state.js';
+const s=initial(),assembly=(p,x=s)=>getCArmAssembly(getGeometry(p,x));
+test('A C arc bulges headward; B arc bulges above head',()=>{assert.ok(assembly('A').crown[2]<-.8);assert.ok(assembly('B').crown[1]>1);});
+test('Fixed floor anchor and ceiling carriage do not follow angular crown motion',()=>{const t={...s,aPrimary:25,aCran:15,bPrimary:110,bCran:10};assert.deepEqual(assembly('A',t).pedestal,FLOOR_ANCHOR);assert.deepEqual(assembly('B',t).carriage,assembly('B').carriage);assert.ok(dist(assembly('A',t).crown,assembly('A').crown)>.1);});
+test('SID extension leaves every C rail point unchanged',()=>{for(const p of ['A','B']){const t={...s,aSid:1.44,bSid:1.49};assert.deepEqual(assembly(p,t).arc,assembly(p).arc);assert.notDeepEqual(assembly(p,t).detectorHousing,assembly(p).detectorHousing);}});
+test('Rigid C radius and link lengths preserved through angulation',()=>{for(const p of ['A','B'])for(const angle of [-25,0,25]){const g=getGeometry(p,{...s,aPrimary:angle,aCran:angle,bPrimary:90+angle,bCran:angle}),m=getCArmAssembly(g);const radius=dist(m.arc[0],g.isocenter);for(const v of m.arc)assert.ok(Math.abs(dist(v,g.isocenter)-radius)<1e-8);assert.ok(m.support.reachable);for(let i=1;i<3;i++)assert.ok(Math.abs(dist(m.support.points[i-1],m.support.points[i])-m.support.length)<1e-8);}});
+test('Table top translates; base fixed; column changes only height',()=>{const a=tableAssembly(s),b=tableAssembly({...s,table:[.1,.06,.1]});assert.deepEqual(a.base,b.base);assert.equal(a.column.center[0],b.column.center[0]);assert.equal(a.column.center[2],b.column.center[2]);assert.ok(Math.abs(b.column.size[1]-a.column.size[1]-.06)<1e-8);assert.notDeepEqual(a.top,b.top);});
+test('Default assembly has no detected collision',()=>assert.equal(collisionReason(s),null));
+test('Detector-detector collision returns named pair',()=>assert.match(collisionReason({...s,aPrimary:50}),/Detector A ↔ Detector B/));
+test('Detector B collision distinguishes tabletop and patient head',()=>{
+ assert.equal(collisionReason({...s,table:[.2,.12,0]}),'Detector B ↔ Mặt bàn');
+ const headPose={...s,bSid:1.15,bCran:-30,bPrimary:55,table:[.2,0,.35]};
+ assert.equal(collisionReason(headPose),'Detector B ↔ đầu bệnh nhân');
+ assert.ok(checkPath(s,headPose),'Motion must be blocked before entering a patient collision');
+ assert.equal(collisionReason(s),null);
+});
+test('Swept path samples detect blocked endpoint and do not assume safe interpolation',()=>{const hit=checkPath(s,{...s,aPrimary:65});assert.ok(hit&&hit.fraction<1);assert.match(hit.reason,/Detector/);});
+test('OBB SAT detects contact and separates rotated objects',()=>{const a={center:[0,0,0],size:[.2,.2,.2]},b={center:[.18,0,0],size:[.2,.2,.2]};assert.equal(boxesOverlap(a,b),true);assert.equal(boxesOverlap(a,{...b,center:[.5,0,0]}),false);});
+test('Full park and return trajectories keep sampled volumes clear',()=>{const st=createStore();for(const preset of ['park','neuro']){assert.ok(st.preset(preset));let n=0;while(st.get().moving&&n++<600){st.tick(.1);if(n%10===0)assert.equal(collisionReason(st.get()),null);}assert.ok(n<600);}assert.equal(st.get().bParkZ,0);});
+test('Park moves B along rail while floor A is invariant',()=>{const a=assembly('A'),b=assembly('B',{...s,bParkZ:-2.15});assert.equal(b.carriage[0],assembly('B').carriage[0]);assert.equal(b.carriage[1],assembly('B').carriage[1]);assert.equal(b.carriage[2],-2.15);assert.deepEqual(assembly('A',{...s,bParkZ:-2.15}),a);});
+import {Builder} from '../app/renderer.js';
+import {dot,sub} from '../app/geometry.js';
+test('Physical source/detector boxes have outward winding with face culling',()=>{for(const p of ['A','B'])for(const a of [0,20]){const g=getGeometry(p,{...s,aPrimary:a,bPrimary:90+a,aCran:10}),b=new Builder();b.box(g.detector,[.3,.4,.1],[1,1,1,1],g.axes);for(let i=0;i<b.opaque.length;i+=30){const pos=b.opaque.slice(i,i+3),n=b.opaque.slice(i+3,i+6);assert.ok(dot(sub(pos,g.detector),n)>0);}}});

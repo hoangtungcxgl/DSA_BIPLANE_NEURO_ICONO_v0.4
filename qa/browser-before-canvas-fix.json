@@ -1,0 +1,89 @@
+{
+  "version": "0.3.0",
+  "url": "http://terminal.local:4173/",
+  "renderer": "Canvas2D",
+  "webglVerified": false,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": [
+    1363,
+    936
+  ],
+  "renderSamplesMs": [
+    32.6,
+    20.2,
+    21.7,
+    18.7,
+    24.1,
+    18.1,
+    18,
+    19.4,
+    18.6,
+    61.6,
+    16.5,
+    17.1
+  ],
+  "medianRenderMs": 19.4,
+  "tests": [
+    {
+      "name": "Renderer draws non-empty current scene",
+      "pass": true
+    },
+    {
+      "name": "Overview floor does not occlude the far A C-arm rail",
+      "pass": false,
+      "error": "Error: Only 1/3 A rail samples visible"
+    },
+    {
+      "name": "A rotation changes A pixels and preserves B pixels",
+      "pass": true
+    },
+    {
+      "name": "B rotation changes B pixels and preserves A pixels",
+      "pass": true
+    },
+    {
+      "name": "Table shift changes both live projections",
+      "pass": true
+    },
+    {
+      "name": "LIH raw AND displayed pixels unchanged after table motion",
+      "pass": true
+    },
+    {
+      "name": "Camera orbit changes no acquired or preview image pixels",
+      "pass": true
+    },
+    {
+      "name": "Single A acquisition leaves B raster and counter untouched",
+      "pass": true
+    },
+    {
+      "name": "Real mask raster, subtraction and mask invalidation",
+      "pass": true
+    },
+    {
+      "name": "Roadmap is frozen raster, invalid after table motion",
+      "pass": true
+    },
+    {
+      "name": "Reset removes held pixels, masks and maps",
+      "pass": true
+    },
+    {
+      "name": "E-STOP blocks UI presets, direct mutation and irradiation",
+      "pass": true
+    },
+    {
+      "name": "Park B differs from Home and prevents paired exposure",
+      "pass": true
+    },
+    {
+      "name": "Center target projects to center of BOTH images",
+      "pass": true
+    },
+    {
+      "name": "Selected vessel affects both previews without modifying acquisition",
+      "pass": true
+    }
+  ]
+}

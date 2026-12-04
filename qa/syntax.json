@@ -1,0 +1,150 @@
+{
+  "at": "2026-10-31T13:43:59.526795+00:00",
+  "checks": [
+    {
+      "file": "app/anatomy.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/build-info.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/carm.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/collision.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/fallback.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/geometry.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/imaging.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/interaction-evidence.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/lessons.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/main.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/patient-scene.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/renderer.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/scene.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/selftest.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/state.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "app/vascular-data.js",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "scripts/anatomy-report.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "scripts/build.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "scripts/checkpoint.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "scripts/serve.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "scripts/test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "tests/carm.test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "tests/geometry.test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "tests/imaging_anatomy.test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "tests/lessons.test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "tests/live.test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "tests/state.test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "tests/vascular.test.mjs",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    {
+      "file": "RUN_ON_MAC.command",
+      "exitCode": 0,
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "file": "app/anatomy.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/build-info.js",
+    "status": "added"
+  },
+  {
+    "file": "app/collision.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/fallback.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/imaging.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/index.html",
+    "status": "modified"
+  },
+  {
+    "file": "app/interaction-evidence.js",
+    "status": "added"
+  },
+  {
+    "file": "app/main.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/patient-scene.js",
+    "status": "added"
+  },
+  {
+    "file": "app/renderer.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/scene.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/selftest.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/state.js",
+    "status": "modified"
+  },
+  {
+    "file": "app/styles.css",
+    "status": "modified"
+  },
+  {
+    "file": "app/vascular-data.js",
+    "status": "added"
+  },
+  {
+    "file": "scripts/anatomy-report.mjs",
+    "status": "added"
+  },
+  {
+    "file": "scripts/build.mjs",
+    "status": "modified"
+  },
+  {
+    "file": "scripts/checkpoint.mjs",
+    "status": "modified"
+  },
+  {
+    "file": "scripts/package.py",
+    "status": "modified"
+  },
+  {
+    "file": "tests/carm.test.mjs",
+    "status": "modified"
+  },
+  {
+    "file": "tests/live.test.mjs",
+    "status": "added"
+  },
+  {
+    "file": "tests/vascular.test.mjs",
+    "status": "added"
+  }
+]

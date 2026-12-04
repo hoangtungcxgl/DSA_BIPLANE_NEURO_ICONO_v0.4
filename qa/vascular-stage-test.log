@@ -1,0 +1,518 @@
+
+> dsa-biplane-3d-virtual-lab@0.4.0 test
+> node scripts/test.mjs
+
+TAP version 13
+# Subtest: A C arc bulges headward; B arc bulges above head
+ok 1 - A C arc bulges headward; B arc bulges above head
+  ---
+  duration_ms: 4.471681
+  type: 'test'
+  ...
+# Subtest: Fixed floor anchor and ceiling carriage do not follow angular crown motion
+ok 2 - Fixed floor anchor and ceiling carriage do not follow angular crown motion
+  ---
+  duration_ms: 2.147711
+  type: 'test'
+  ...
+# Subtest: SID extension leaves every C rail point unchanged
+ok 3 - SID extension leaves every C rail point unchanged
+  ---
+  duration_ms: 2.001811
+  type: 'test'
+  ...
+# Subtest: Rigid C radius and link lengths preserved through angulation
+ok 4 - Rigid C radius and link lengths preserved through angulation
+  ---
+  duration_ms: 1.567558
+  type: 'test'
+  ...
+# Subtest: Table top translates; base fixed; column changes only height
+ok 5 - Table top translates; base fixed; column changes only height
+  ---
+  duration_ms: 0.423076
+  type: 'test'
+  ...
+# Subtest: Default assembly has no detected collision
+ok 6 - Default assembly has no detected collision
+  ---
+  duration_ms: 17.078056
+  type: 'test'
+  ...
+# Subtest: Detector-detector collision returns named pair
+ok 7 - Detector-detector collision returns named pair
+  ---
+  duration_ms: 8.17828
+  type: 'test'
+  ...
+# Subtest: Patient/table displacement can hit B detector
+ok 8 - Patient/table displacement can hit B detector
+  ---
+  duration_ms: 2.261902
+  type: 'test'
+  ...
+# Subtest: Swept path samples detect blocked endpoint and do not assume safe interpolation
+ok 9 - Swept path samples detect blocked endpoint and do not assume safe interpolation
+  ---
+  duration_ms: 211.664616
+  type: 'test'
+  ...
+# Subtest: OBB SAT detects contact and separates rotated objects
+ok 10 - OBB SAT detects contact and separates rotated objects
+  ---
+  duration_ms: 0.594494
+  type: 'test'
+  ...
+# Subtest: Full park and return trajectories keep sampled volumes clear
+ok 11 - Full park and return trajectories keep sampled volumes clear
+  ---
+  duration_ms: 3043.86766
+  type: 'test'
+  ...
+# Subtest: Park moves B along rail while floor A is invariant
+ok 12 - Park moves B along rail while floor A is invariant
+  ---
+  duration_ms: 0.67844
+  type: 'test'
+  ...
+# Subtest: Physical source/detector boxes have outward winding with face culling
+ok 13 - Physical source/detector boxes have outward winding with face culling
+  ---
+  duration_ms: 0.706973
+  type: 'test'
+  ...
+# Subtest: mm RAS converts once to metres and is invertible
+ok 14 - mm RAS converts once to metres and is invertible
+  ---
+  duration_ms: 1.757534
+  type: 'test'
+  ...
+# Subtest: Neuro A posterior source, anterior detector; B R→L
+ok 15 - Neuro A posterior source, anterior detector; B R→L
+  ---
+  duration_ms: 0.229526
+  type: 'test'
+  ...
+# Subtest: Neuro axes intersect at isocenter and are perpendicular
+ok 16 - Neuro axes intersect at isocenter and are perpendicular
+  ---
+  duration_ms: 0.180521
+  type: 'test'
+  ...
+# Subtest: Obliques show actual angle rather than forcing 90 degrees
+ok 17 - Obliques show actual angle rather than forcing 90 degrees
+  ---
+  duration_ms: 0.139971
+  type: 'test'
+  ...
+# Subtest: Independent plane A changes no B coordinates
+ok 18 - Independent plane A changes no B coordinates
+  ---
+  duration_ms: 1.380577
+  type: 'test'
+  ...
+# Subtest: Independent plane B changes no A coordinates
+ok 19 - Independent plane B changes no A coordinates
+  ---
+  duration_ms: 0.230606
+  type: 'test'
+  ...
+# Subtest: DICOM positive primary places detector toward patient left
+ok 20 - DICOM positive primary places detector toward patient left
+  ---
+  duration_ms: 0.280943
+  type: 'test'
+  ...
+# Subtest: DICOM cranial positions detector toward head, source toward feet
+ok 21 - DICOM cranial positions detector toward head, source toward feet
+  ---
+  duration_ms: 0.205248
+  type: 'test'
+  ...
+# Subtest: Physical frames are orthonormal, determinant +1 at oblique positions
+ok 22 - Physical frames are orthonormal, determinant +1 at oblique positions
+  ---
+  duration_ms: 0.347843
+  type: 'test'
+  ...
+# Subtest: Projection centers actual isocenter for all sampled poses
+ok 23 - Projection centers actual isocenter for all sampled poses
+  ---
+  duration_ms: 0.55879
+  type: 'test'
+  ...
+# Subtest: Asymmetric phantom: R left of PA image; superior at top
+ok 24 - Asymmetric phantom: R left of PA image; superior at top
+  ---
+  duration_ms: 0.330557
+  type: 'test'
+  ...
+# Subtest: Lateral orientation: anterior left, posterior right
+ok 25 - Lateral orientation: anterior left, posterior right
+  ---
+  duration_ms: 0.236937
+  type: 'test'
+  ...
+# Subtest: SID moves only detector and increases magnification proportionally
+ok 26 - SID moves only detector and increases magnification proportionally
+  ---
+  duration_ms: 0.168223
+  type: 'test'
+  ...
+# Subtest: FOV and digital zoom do not move machine heads
+ok 27 - FOV and digital zoom do not move machine heads
+  ---
+  duration_ms: 0.189646
+  type: 'test'
+  ...
+# Subtest: A point on central ray stays centered while moved along beam
+ok 28 - A point on central ray stays centered while moved along beam
+  ---
+  duration_ms: 0.234443
+  type: 'test'
+  ...
+# Subtest: Nonaxial table displacement changes both independent projections
+ok 29 - Nonaxial table displacement changes both independent projections
+  ---
+  duration_ms: 0.247573
+  type: 'test'
+  ...
+# Subtest: Camera and zoom excluded from acquired-geometry registration signature
+ok 30 - Camera and zoom excluded from acquired-geometry registration signature
+  ---
+  duration_ms: 0.217577
+  type: 'test'
+  ...
+# Subtest: Table, SID, collimation, FOV and case invalidate registration
+ok 31 - Table, SID, collimation, FOV and case invalidate registration
+  ---
+  duration_ms: 0.273201
+  type: 'test'
+  ...
+# Subtest: Actual pixel subtraction cancels identical mask signal
+ok 32 - Actual pixel subtraction cancels identical mask signal
+  ---
+  duration_ms: 2.152808
+  type: 'test'
+  ...
+# Subtest: Additional contrast survives subtraction
+ok 33 - Additional contrast survives subtraction
+  ---
+  duration_ms: 0.217147
+  type: 'test'
+  ...
+# Subtest: Left M1 obstruction suppresses all downstream M2/M3 contrast, right preserved
+ok 34 - Left M1 obstruction suppresses all downstream M2/M3 contrast, right preserved
+  ---
+  duration_ms: 0.520073
+  type: 'test'
+  ...
+# Subtest: Smoothing preserves exact endpoints and dense finite trajectories
+ok 35 - Smoothing preserves exact endpoints and dense finite trajectories
+  ---
+  duration_ms: 1.117931
+  type: 'test'
+  ...
+# Subtest: ICA to M1 and M1 to M2 form continuous junctions
+ok 36 - ICA to M1 and M1 to M2 form continuous junctions
+  ---
+  duration_ms: 1.096739
+  type: 'test'
+  ...
+# Subtest: Both vertebrals join basilar with no catheter jump
+ok 37 - Both vertebrals join basilar with no catheter jump
+  ---
+  duration_ms: 0.277157
+  type: 'test'
+  ...
+# Subtest: Catheter fraction follows arc length, exact endpoints and finite path
+ok 38 - Catheter fraction follows arc length, exact endpoints and finite path
+  ---
+  duration_ms: 1.885315
+  type: 'test'
+  ...
+# Subtest: No contrast before injection; distal branches have delayed arrival
+ok 39 - No contrast before injection; distal branches have delayed arrival
+  ---
+  duration_ms: 0.321924
+  type: 'test'
+  ...
+# Subtest: Lesson 1 requires the correct equipment label after start
+ok 40 - Lesson 1 requires the correct equipment label after start
+  ---
+  duration_ms: 2.086708
+  type: 'test'
+  ...
+# Subtest: Lesson 2 passes only after selected target is centered and motion ends
+ok 41 - Lesson 2 passes only after selected target is centered and motion ends
+  ---
+  duration_ms: 55.377313
+  type: 'test'
+  ...
+# Subtest: Lesson 3 requires both physical table motion and correct image prediction
+ok 42 - Lesson 3 requires both physical table motion and correct image prediction
+  ---
+  duration_ms: 13.587065
+  type: 'test'
+  ...
+# Subtest: Lesson 4 accepts LAO20 CRA10 with B unchanged
+ok 43 - Lesson 4 accepts LAO20 CRA10 with B unchanged
+  ---
+  duration_ms: 143.102388
+  type: 'test'
+  ...
+# Subtest: Lesson 5 rejects isolated A acquisition and accepts a new paired capture
+ok 44 - Lesson 5 rejects isolated A acquisition and accepts a new paired capture
+  ---
+  duration_ms: 1.43655
+  type: 'test'
+  ...
+# Subtest: Lesson 6 requires completed Park B translation
+ok 45 - Lesson 6 requires completed Park B translation
+  ---
+  duration_ms: 1142.132164
+  type: 'test'
+  ...
+# Subtest: Lesson 7 needs an acquired roadmap that loses registration
+ok 46 - Lesson 7 needs an acquired roadmap that loses registration
+  ---
+  duration_ms: 11.52924
+  type: 'test'
+  ...
+# Subtest: Live starts in first tick; target distinct; no input-triggered ramp restart
+ok 47 - Live starts in first tick; target distinct; no input-triggered ramp restart
+  ---
+  duration_ms: 348.060301
+  type: 'test'
+  ...
+# Subtest: Rapid replacement and reversal converge only to newest target
+ok 48 - Rapid replacement and reversal converge only to newest target
+  ---
+  duration_ms: 302.448146
+  type: 'test'
+  ...
+# Subtest: Live path collision stops at verified pose, cancels target, accepts retreat
+ok 49 - Live path collision stops at verified pose, cancels target, accepts retreat
+  ---
+  duration_ms: 1161.758953
+  type: 'test'
+  ...
+# Subtest: EStop clears live, old stream and direct routes; unlock no replay
+ok 50 - EStop clears live, old stream and direct routes; unlock no replay
+  ---
+  duration_ms: 3.15163
+  type: 'test'
+  ...
+# Subtest: Live paired angles keep declared delta while independent A preserves B
+ok 51 - Live paired angles keep declared delta while independent A preserves B
+  ---
+  duration_ms: 233.00704
+  type: 'test'
+  ...
+# Subtest: Cancel and preset/live replacement use actual pose without delayed queue
+ok 52 - Cancel and preset/live replacement use actual pose without delayed queue
+  ---
+  duration_ms: 532.936862
+  type: 'test'
+  ...
+# Subtest: Invalid live target and motion metadata cannot bypass controller
+ok 53 - Invalid live target and motion metadata cannot bypass controller
+  ---
+  duration_ms: 0.553422
+  type: 'test'
+  ...
+# Subtest: Motion interpolates over time and reaches exact requested pose
+ok 54 - Motion interpolates over time and reaches exact requested pose
+  ---
+  duration_ms: 140.526228
+  type: 'test'
+  ...
+# Subtest: Unsafe motion rejected without moving to unsafe endpoint
+ok 55 - Unsafe motion rejected without moving to unsafe endpoint
+  ---
+  duration_ms: 164.264551
+  type: 'test'
+  ...
+# Subtest: E-STOP blocks presets, direct set, center, reset and exposure APIs
+ok 56 - E-STOP blocks presets, direct set, center, reset and exposure APIs
+  ---
+  duration_ms: 1.8688
+  type: 'test'
+  ...
+# Subtest: E-STOP cancels in-flight motion and no queued movement resumes
+ok 57 - E-STOP cancels in-flight motion and no queued movement resumes
+  ---
+  duration_ms: 1222.713129
+  type: 'test'
+  ...
+# Subtest: Camera remains usable under E-STOP
+ok 58 - Camera remains usable under E-STOP
+  ---
+  duration_ms: 0.450798
+  type: 'test'
+  ...
+# Subtest: Readonly state cannot be used as a bypass
+ok 59 - Readonly state cannot be used as a bypass
+  ---
+  duration_ms: 0.710027
+  type: 'test'
+  ...
+# Subtest: Home, Access and Park are distinct
+ok 60 - Home, Access and Park are distinct
+  ---
+  duration_ms: 2416.3516
+  type: 'test'
+  ...
+# Subtest: Parked B cannot expose; A remains available
+ok 61 - Parked B cannot expose; A remains available
+  ---
+  duration_ms: 902.830785
+  type: 'test'
+  ...
+# Subtest: Both acquire updates both counters and emits exactly one paired capture
+ok 62 - Both acquire updates both counters and emits exactly one paired capture
+  ---
+  duration_ms: 0.530097
+  type: 'test'
+  ...
+# Subtest: Single plane fluoro records only chosen plane
+ok 63 - Single plane fluoro records only chosen plane
+  ---
+  duration_ms: 0.733713
+  type: 'test'
+  ...
+# Subtest: Capture metadata remains immutable during table, camera, SID moves
+ok 64 - Capture metadata remains immutable during table, camera, SID moves
+  ---
+  duration_ms: 46.353402
+  type: 'test'
+  ...
+# Subtest: Injection has explicit mask event before image capture and shared time
+ok 65 - Injection has explicit mask event before image capture and shared time
+  ---
+  duration_ms: 1.068726
+  type: 'test'
+  ...
+# Subtest: Center selected target brings target to room isocenter
+ok 66 - Center selected target brings target to room isocenter
+  ---
+  duration_ms: 18.026563
+  type: 'test'
+  ...
+# Subtest: Roadmap requires acquired contrast and current registration
+ok 67 - Roadmap requires acquired contrast and current registration
+  ---
+  duration_ms: 11.541172
+  type: 'test'
+  ...
+# Subtest: Coordinated mode applies delta angles, preserving 90 degree primary offset
+ok 68 - Coordinated mode applies delta angles, preserving 90 degree primary offset
+  ---
+  duration_ms: 26.083536
+  type: 'test'
+  ...
+# Subtest: Cannot change plane midway through fluoroscopy
+ok 69 - Cannot change plane midway through fluoroscopy
+  ---
+  duration_ms: 0.323776
+  type: 'test'
+  ...
+# Subtest: Reset clears mask, frames, roadmap, counters and events
+ok 70 - Reset clears mask, frames, roadmap, counters and events
+  ---
+  duration_ms: 0.318309
+  type: 'test'
+  ...
+# Subtest: Malformed/nonfinite pose values rejected
+ok 71 - Malformed/nonfinite pose values rejected
+  ---
+  duration_ms: 0.243396
+  type: 'test'
+  ...
+# Subtest: Replay preview changes timeline without irradiation or new held image
+ok 72 - Replay preview changes timeline without irradiation or new held image
+  ---
+  duration_ms: 0.270987
+  type: 'test'
+  ...
+# Subtest: Graph uses explicit mm/RAS with every vessel metadata and positive taper
+ok 73 - Graph uses explicit mm/RAS with every vessel metadata and positive taper
+  ---
+  duration_ms: 2.164806
+  type: 'test'
+  ...
+# Subtest: Every edge meets shared nodes exactly and full graph is connected
+ok 74 - Every edge meets shared nodes exactly and full graph is connected
+  ---
+  duration_ms: 0.710829
+  type: 'test'
+  ...
+# Subtest: Typical arch has brachiocephalic then independent left CCA/subclavian origins
+ok 75 - Typical arch has brachiocephalic then independent left CCA/subclavian origins
+  ---
+  duration_ms: 0.227682
+  type: 'test'
+  ...
+# Subtest: Both arm chains and leg bifurcations meet; radial thumb side in supination
+ok 76 - Both arm chains and leg bifurcations meet; radial thumb side in supination
+  ---
+  duration_ms: 0.217788
+  type: 'test'
+  ...
+# Subtest: All four access sites reach all eight declared targets with no gaps or Willis shortcut
+ok 77 - All four access sites reach all eight declared targets with no gaps or Willis shortcut
+  ---
+  duration_ms: 14.940041
+  type: 'test'
+  ...
+# Subtest: ICA C1-C7 and vertebral V1-V4 are correctly segmented, no gaps
+ok 78 - ICA C1-C7 and vertebral V1-V4 are correctly segmented, no gaps
+  ---
+  duration_ms: 0.757489
+  type: 'test'
+  ...
+# Subtest: Circle communications use exact ACA/ICA/PCA nodes, MCA remains an outflow branch
+ok 79 - Circle communications use exact ACA/ICA/PCA nodes, MCA remains an outflow branch
+  ---
+  duration_ms: 0.261724
+  type: 'test'
+  ...
+# Subtest: Brain territories follow declared landmarks; M2 insular / M3 opercular not mislabeled
+ok 80 - Brain territories follow declared landmarks; M2 insular / M3 opercular not mislabeled
+  ---
+  duration_ms: 0.523267
+  type: 'test'
+  ...
+# Subtest: Shape-preserving samples stay inside each control interval bounds
+ok 81 - Shape-preserving samples stay inside each control interval bounds
+  ---
+  duration_ms: 4.598896
+  type: 'test'
+  ...
+# Subtest: Table preserves all body/vessel/catheter relationships without rescaling/rebuilding data
+ok 82 - Table preserves all body/vessel/catheter relationships without rescaling/rebuilding data
+  ---
+  duration_ms: 8.01213
+  type: 'test'
+  ...
+# Subtest: Femoral selection does not move table; centering cannot bypass travel
+ok 83 - Femoral selection does not move table; centering cannot bypass travel
+  ---
+  duration_ms: 1.652775
+  type: 'test'
+  ...
+# Subtest: M1 occlusion also suppresses new M4 cortical branches
+ok 84 - M1 occlusion also suppresses new M4 cortical branches
+  ---
+  duration_ms: 0.360742
+  type: 'test'
+  ...
+1..84
+# tests 84
+# suites 0
+# pass 84
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5105.071456

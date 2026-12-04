@@ -1,0 +1,18 @@
+[
+  {
+    "report": "browser-local.json",
+    "frames": 36,
+    "inputToPaintP50Ms": 967.15,
+    "inputToPaintP95Ms": 985.7,
+    "frameWorkP50Ms": 43.4,
+    "frameWorkP95Ms": 62.92
+  },
+  {
+    "report": "browser-offline.json",
+    "frames": 36,
+    "inputToPaintP50Ms": 955.5,
+    "inputToPaintP95Ms": 995.8,
+    "frameWorkP50Ms": 53.95,
+    "frameWorkP95Ms": 78.75
+  }
+]

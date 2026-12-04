@@ -1,0 +1,1201 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1520"><title>DSA BIPLANE NEURO LAB · v0.4</title><style>:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#dbe8f0;background:#070e17;font-synthesis:none;color-scheme:dark;font-size:13px}
+*{box-sizing:border-box}body{margin:0;min-width:320px}button,input,select{font:inherit}button{cursor:pointer;user-select:none;transition:background .16s,border .16s,transform .12s}button:disabled{opacity:.45;cursor:not-allowed}button:active{transform:translateY(1px)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #37d1e5;outline-offset:2px}
+#app{height:100dvh;display:flex;flex-direction:column;min-height:580px;overflow:hidden}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 20px;height:66px;flex-shrink:0;border-bottom:1px solid #1d3445;background:linear-gradient(100deg,#07111d,#0a1724 55%,#09121d)}
+.brand{display:flex;align-items:center;gap:11px;white-space:nowrap}.brandmark{font-size:26px;color:#27d5e7;background:#0a2d3b;border:1px solid #1e6074;width:41px;height:41px;display:grid;place-items:center;border-radius:11px}.brandline{font-size:18px;font-weight:800;letter-spacing:.7px;color:#f4faff}.brandline span{color:#44d6e7}.brandline em{font-size:9px;font-style:normal;letter-spacing:2px;border:1px solid #33637a;padding:4px 6px;border-radius:3px;vertical-align:middle;color:#78afc7}.brandsub{font-size:9px;letter-spacing:1.32px;color:#637f95;margin-top:4px;font-weight:700}.brandsub small{font-size:9px;color:#3c8191}.head-center{display:flex;align-items:center;gap:14px;font-size:10px;font-weight:700;letter-spacing:.9px;color:#668497;white-space:nowrap}.stat-online{color:#68d5bf;letter-spacing:.6px}.stat-online i{display:inline-block;width:6px;height:6px;background:#4fd0a5;border-radius:50%;margin-right:6px;box-shadow:0 0 10px #50d2ae}.headerdivider{height:16px;border-left:1px solid #31404b}.top-right{display:flex;align-items:center;gap:9px;white-space:nowrap}.meta-chip{font-size:11px;color:#b2cadb;border:1px solid #21394c;background:#101f2c;border-radius:6px;padding:9px}.dot{width:7px;height:7px;border-radius:50%;display:inline-block;margin-right:5px}.teal{background:#46d5a9}.topbtn{border:1px solid #2b4150;background:#13212e;color:#bed2df;padding:9px 12px;border-radius:7px}.topbtn:hover{background:#1d3445}.topbtn.reset{color:#b8e6ee;border-color:#215266}
+.tabs{height:44px;display:flex;gap:4px;align-items:end;padding:0 18px;background:#09131d;flex-shrink:0;border-bottom:1px solid #1a3240;overflow-x:auto}.tabs button{color:#7e9cac;background:transparent;border:0;border-bottom:2px solid transparent;padding:13px 16px 11px;white-space:nowrap;font-size:12px;font-weight:700}.tabs button.active{color:#81e6ef;border-color:#36cbd7;background:linear-gradient(0deg,rgba(36,163,180,.13),transparent)}.tabs button:hover{color:#e4f4f5}
+.workspace{flex:1;min-height:0;display:grid;grid-template-columns:minmax(270px,290px) minmax(350px,1fr) minmax(300px,340px);background:#07101a;overflow:hidden}
+.controls{background:#0b1722;border-right:1px solid #1e3646;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#274153 transparent;scrollbar-width:thin}.section{padding:17px 18px 20px;border-bottom:1px solid #203544}.section-heading{display:flex;justify-content:space-between;align-items:center;letter-spacing:1.25px;color:#73b8c7;font-weight:800;font-size:9.5px;margin-bottom:17px}.section-heading span:last-child{color:#5d8292;font-size:9px}.section-heading .faded{color:#58bc9e!important}.pill-switch{display:flex;border:1px solid #305364;background:#07121d;padding:4px;border-radius:8px;gap:4px;margin-bottom:19px}.pill-switch button{flex:1;border:0;background:transparent;color:#7191a4;font-size:11px;padding:9px 1px;border-radius:6px;font-weight:700}.pill-switch button.active{background:#123d50;color:#6ce6ee;box-shadow:inset 0 0 0 1px #236479}
+.smallhead{font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:space-between;color:#d6eaf4;letter-spacing:.7px;margin:5px 0 13px}.smallhead strong{font-family:ui-monospace,monospace;color:#4ad6d8;font-size:10px}.smallhead.second{padding-top:20px;margin-top:16px;border-top:1px dashed #294455}
+.controlrow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0 4px;font-size:11px;color:#89a4b5}.controlrow output{font-family:ui-monospace,SFMono-Regular,monospace;color:#e5f2f3;font-size:11px;font-weight:800;white-space:nowrap}input[type=range]{width:100%;height:6px;accent-color:#39c9d7;cursor:pointer;margin:8px 0 11px;display:block}input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:8px;background:#264257}input[type=range]::-webkit-slider-thumb{margin-top:-5px}.rangeends{display:flex;justify-content:space-between;font-size:9px;color:#5c7b8c;margin:-7px 0 16px}.inline-actions{display:flex;gap:6px;flex-wrap:wrap}.inline-actions button{background:#132533;color:#b2ccdb;border:1px solid #294759;border-radius:6px;padding:8px 9px;font-size:10px;font-weight:700}.inline-actions button:hover{background:#1c3c4e;border-color:#3d8194}.checkboxes{display:grid;grid-template-columns:1fr 1fr;gap:11px 5px}.checkboxes label{font-size:10.5px;color:#a2b9c6;display:flex;align-items:center;gap:7px;cursor:pointer}.checkboxes input{accent-color:#4bd7dd}
+.view-panel{position:relative;min-width:0;min-height:0;display:flex;flex-direction:column;background:linear-gradient(130deg,#0b1c2a,#06101a);border-right:1px solid #193344}.paneltop{display:flex;align-items:center;justify-content:space-between;height:80px;flex-shrink:0;padding:16px 21px 12px}.kicker{font-size:9px;color:#639cac;font-weight:800;letter-spacing:1.6px}.paneltop h1{font-size:17px;color:#e6f5fb;margin:6px 0 0;font-weight:750;letter-spacing:.05px}.scene-chip{font-size:9px;font-weight:800;letter-spacing:.9px;color:#64d3be;padding:8px 9px;border:1px solid #1b5157;border-radius:5px;background:#092c32;white-space:nowrap}.render-wrap{flex:1;min-height:120px;position:relative;margin:0 13px 0;border:1px solid #24465c;background:radial-gradient(circle at center,#153142,#07121f 76%);overflow:hidden;border-radius:9px}#lab-canvas{display:block;width:100%;height:100%;outline:none;touch-action:none;cursor:grab}#lab-canvas:active{cursor:grabbing}.scene-corner{position:absolute;pointer-events:none;color:#aacbd4;font-family:ui-monospace,monospace}.scene-corner.top-left{left:15px;top:14px}.scene-corner.bottom-left{left:15px;bottom:13px}.scene-corner.bottom-right{bottom:13px;right:14px;text-align:right}.scene-label{letter-spacing:1px;font-size:10px;font-weight:900;color:#aadbe6}.scene-muted{font-size:9px;color:#587f94;margin-top:6px}.axis-key{font-size:11px;color:#7ad9e1;letter-spacing:2px;background:#0b2030bb;width:max-content;padding:7px;border-radius:5px;margin-bottom:8px}.axis-key span:first-child{color:#f3ab8e}.axis-key span:nth-child(2){color:#78ddbe}#selected-label{font-size:10px;color:#e7c681;background:#0c1b27ad;padding:6px 8px;border-radius:4px}.live-dot{color:#66dccb;font-size:9px;letter-spacing:1px;font-weight:800}
+.presetbar{padding:13px 16px 12px;display:flex;flex-wrap:wrap;gap:7px;align-items:center;flex-shrink:0;border-bottom:1px solid #1c3342}.presetbar>span{margin-right:7px;font-size:9px;font-weight:800;color:#638697;letter-spacing:1px}.presetbar button{font-size:10px;color:#91b6c7;border:1px solid #2c4658;background:#112332;border-radius:5px;padding:8px 10px}.presetbar button.active{color:#c9f7f6;background:#15536b;border-color:#3189a2}.under-scene{padding:15px 17px 18px;flex-shrink:0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.metrics>div{background:#0b1d2b;border:1px solid #203e4d;border-radius:7px;padding:11px 12px}.metrics small{display:block;color:#6a95a7;font-size:9px;letter-spacing:1px;font-weight:800;margin-bottom:8px}.metrics b{font-family:ui-monospace,monospace;font-size:11px;color:#bce6eb;font-weight:600}
+.rightbar{background:#0a1723;overflow-y:auto;scrollbar-color:#2b4a5a transparent;scrollbar-width:thin;padding:17px 15px}.right-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.right-heading h2{font-size:15px;margin:6px 0 0;color:#e3eff6}.linked-tag{font-size:9px;font-weight:900;color:#60d5c3;letter-spacing:.6px;border:1px solid #24585b;background:#103034;padding:7px 9px;border-radius:5px}.monitor{background:#02080d;border:1px solid #315063;border-radius:7px;box-shadow:0 8px 20px #03090f;padding:8px;margin-bottom:13px}.monitor-title{height:27px;display:flex;align-items:center;gap:7px;font-size:10px;font-weight:900;letter-spacing:1px;color:#d6eaf3}.monitor-title span:last-child{font-size:9px;color:#618a9f;font-weight:700;margin-left:auto}.led{width:7px;height:7px;border-radius:50%;display:inline-block}.led.blue{background:#55a9ff;box-shadow:0 0 8px #2c8bff}.led.cyan{background:#56d7de;box-shadow:0 0 8px #24bac8}.monitor canvas{display:block;width:100%;aspect-ratio:1.5/1;border-radius:3px;image-rendering:auto;background:#050d12}.info-panel{background:#0d2030;border:1px solid #264355;border-radius:7px;padding:14px;margin:12px 0}.info-panel .section-heading{margin-bottom:10px}.info-panel select{width:100%;font-size:12px;background:#122c3e;color:#d5e9f1;border:1px solid #31596c;border-radius:5px;padding:9px}.info-panel p{line-height:1.55;font-size:11px;color:#91b0c1;margin:10px 0}.hint{color:#6b8c9e;line-height:1.4;font-size:10px}.case-list{display:flex;gap:5px;flex-wrap:wrap}.case-list button{font-size:10px;border:1px solid #305065;background:#0d1d2b;border-radius:5px;padding:7px;color:#95b5c7}.case-list button.active{background:#194c5e;color:#9ee5e8;border-color:#3b95ab}.primary{background:#126e81;color:#f0ffff;border:1px solid #289ab0;border-radius:6px;padding:10px;font-weight:800;font-size:11px}.primary:hover{background:#1d8193}.wide{width:100%}#case-feedback{color:#b6dda5;font-size:11px;margin-top:9px;line-height:1.5}
+.toolbar{height:79px;flex-shrink:0;display:flex;justify-content:space-between;align-items:center;gap:10px;background:#0b1925;border-top:1px solid #284b60;padding:0 18px}.toolgroup{display:flex;gap:8px;align-items:center}.toolgroup button{height:47px;padding:0 14px;color:#c0d8e5;background:#132b3b;border:1px solid #2b5167;border-radius:7px;white-space:nowrap;font-size:11px;font-weight:800}.toolgroup button:hover{border-color:#418fa2;background:#1b3d51}.toolgroup button.active{background:#125665;color:#9df1ed;border-color:#31b4b7}.toolgroup .main-action{padding:5px 18px;background:#125365;border-color:#2d93ae;color:#adf5f8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.main-action span{font-size:19px;display:inline;line-height:15px}.main-action small{font-size:8px;color:#70b8c3;margin-top:3px}.toolgroup .main-action.active{background:#a36a19;color:#fff7d7;border-color:#efb64b}.toolbar-safety{display:flex;gap:15px;align-items:center}.reading{padding:5px 10px;border-left:1px solid #294758;min-width:76px}.reading small{display:block;color:#7296a9;font-size:9px;font-weight:800;white-space:nowrap}.reading b{font-size:13px;color:#d6f4f7;font-family:ui-monospace,monospace;display:block;margin-top:5px}.emergency{border:1px solid #914149;border-radius:6px;color:#ffa0a6;background:#3c1d2a;padding:12px;font-size:11px;font-weight:900}.emergency.active{background:#ad3345;color:#fff}.subfooter{flex-shrink:0;min-height:24px;display:flex;justify-content:space-between;gap:12px;padding:6px 17px;background:#08111b;border-top:1px solid #182b3b;color:#53768c;font-size:9px;letter-spacing:.3px}.alert{position:fixed;left:50%;bottom:112px;transform:translateX(-50%);z-index:6;background:#153748;color:#e7f9f4;border:1px solid #3a93a1;border-radius:7px;max-width:min(650px,90vw);padding:12px 16px;font-size:12px;line-height:1.5;box-shadow:0 15px 45px #000b;display:none}.alert.visible{display:block}.alert.warning{background:#45301b;color:#ffe2aa;border-color:#b77734}
+dialog{max-width:min(640px,92vw);background:#0d2333;color:#bcd6e5;border:1px solid #37667a;box-shadow:0 30px 100px #000d;border-radius:12px;padding:25px;font-size:13px;line-height:1.6}dialog::backdrop{background:#01070de0}dialog h2{margin:0;color:#effaff;font-size:19px}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead button{border:0;background:#143345;color:#afd8e4;padding:7px 12px;border-radius:5px}dialog li{margin:6px 0}
+.workspace.angiography{grid-template-columns:minmax(240px,270px) minmax(200px,.65fr) minmax(370px,.9fr)}.workspace.angiography .rightbar .monitor canvas{aspect-ratio:1.3/1}.workspace.anatomy{grid-template-columns:minmax(240px,260px) minmax(380px,1fr) minmax(260px,300px)}.workspace.training,.workspace.exam{grid-template-columns:270px minmax(320px,1fr) minmax(330px,360px)}
+@media(max-width:1340px){.head-center{display:none}.workspace{grid-template-columns:250px minmax(300px,1fr) 290px}.controls .section{padding:14px}.rightbar{padding:12px}.toolbar{padding:0 10px}.toolgroup{gap:5px}.toolgroup button{padding:0 9px}.toolbar-safety{gap:4px}.reading{padding:5px 7px}}
+@media(max-width:980px){#app{height:auto;min-height:100dvh;overflow:visible}.topbar{height:59px}.brandline{font-size:15px}.top-right .meta-chip{display:none}.workspace,.workspace.angiography,.workspace.anatomy,.workspace.training,.workspace.exam{display:grid;grid-template-columns:minmax(0,1fr);overflow:visible}.controls{order:2;max-height:none;overflow:visible;border-right:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}.controls .section{border:1px solid #243746}.view-panel{order:0;min-height:570px}.rightbar{order:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;overflow:visible}.right-heading{grid-column:1/-1;margin:0}.monitor{margin:0}.info-panel{margin:0}.toolbar{height:auto;padding:12px;flex-wrap:wrap;justify-content:center}.subfooter{flex-wrap:wrap}.render-wrap{min-height:350px}}
+@media(max-width:610px){.topbar{padding:0 10px}.brandmark{display:none}.brandline{font-size:13px}.brandsub{font-size:7px;letter-spacing:.5px}.topbtn{font-size:10px;padding:7px}.topbtn.reset{display:none}.tabs{padding:0 5px}.tabs button{font-size:10px;padding:12px 9px}.paneltop{height:65px;padding:12px}.paneltop h1{font-size:15px}.scene-chip{display:none}.view-panel{min-height:520px}.render-wrap{min-height:310px;margin:0 7px}.presetbar{padding:9px}.presetbar>span{flex-basis:100%}.presetbar button{font-size:10px;padding:7px}.under-scene{padding:9px}.metrics{gap:5px}.metrics>div{padding:8px 5px}.metrics b{font-size:9px}.rightbar{grid-template-columns:1fr}.right-heading{grid-column:1}.controls{grid-template-columns:1fr}.toolgroup{flex-wrap:wrap;justify-content:center}.toolgroup button{height:39px}.toolbar-safety{flex-wrap:wrap;justify-content:center}.reading{min-width:auto}.subfooter{font-size:8px}.scene-muted{display:none}}
+
+.safety-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}.safety-metrics div{padding:9px 10px;border:1px solid #2a5362;border-radius:5px;background:#0b1b2a}.safety-metrics small{font-size:9px;color:#78a9bd;display:block}.safety-metrics b{font-family:ui-monospace,monospace;font-size:19px;color:#dbf5f3;display:block;margin-top:6px}
+
+/* v0.2 — distinguish X-ray generator/collimator heads from flat-panel detectors */
+.equipment-note{font-size:10px;line-height:1.5;padding:8px 10px;border-radius:6px;background:#122b3a;border:1px solid #23485d;color:#92b5c6;margin:6px 0 12px}
+.equipment-note b{display:block;color:#b8e7ee;letter-spacing:.4px}
+#equipment-labels{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.part-label{position:absolute;font-size:9px;letter-spacing:.35px;white-space:nowrap;padding:4px 6px;border-radius:4px;font-family:ui-monospace,monospace;font-weight:800;background:#0a1a29de;border:1px solid #315b74;box-shadow:0 2px 8px #01071177;transform:translate(-50%,-50%);}
+.part-label.source-a,.part-label.source-b{border-color:#e0ac56;color:#ffd38c}
+.part-label.detector-a,.part-label.detector-b{border-color:#5aacc0;color:#91edec}
+@media(max-width:610px){.part-label{font-size:8px;padding:3px 4px}}
+/* v0.3 */
+:root{font-size:13px}.workspace{grid-template-columns:272px minmax(360px,1fr) 322px}.section{padding:16px}.topbar{height:65px}.tabs{height:44px}.tabs .convention{margin:auto 12px auto auto;color:#86a7b4;font-size:10px;white-space:nowrap}.preset-system{display:flex;gap:5px;flex-wrap:wrap}.preset-system button,.small-button{padding:9px 10px;border:1px solid #31576a;background:#123043;color:#c9e7ef;border-radius:6px;font-size:11px}.preset-system .primary{background:#146171}.hint{display:block}.checkline{display:flex;gap:7px;align-items:center;color:#b6cbd4;font-size:11px;margin:12px 0;line-height:1.5}.checkline input{accent-color:#45cfcc}.plane-a{color:#82c6fc}.plane-b{color:#80ddd0}.section-heading{letter-spacing:1px;margin-bottom:12px}.section-heading span:last-child{font-size:8px}#motion-status{font:11px ui-monospace,monospace;color:#82d8c4;background:#102b31;border-radius:5px;padding:8px}#collision-status{color:#ffb394;font-size:11px;line-height:1.5;margin-top:7px}.paneltop{height:76px}.paneltop h1{font-size:20px;letter-spacing:-.3px}.scene-chip{font-size:17px;min-width:72px;text-align:center}.render-wrap{min-height:230px}.scene-muted{color:#87a2b0}.under-scene{padding:12px 15px}.metrics small{font-size:8px;letter-spacing:.5px}.metrics b{font-size:11px}.scene-note{font-size:10px;color:#91aab7;margin:9px 1px 0;line-height:1.5}.presetbar{padding:11px 14px;gap:5px}.presetbar button{padding:7px 8px}.rightbar{padding:14px}.monitor{padding:9px;margin-bottom:12px;box-shadow:none;border-color:#294555}.monitor canvas{aspect-ratio:1.22/1}.monitor-title{height:24px;font-size:11px}.monitor-title button{margin-left:auto;border:0;background:#142936;color:#8ec5d5;font-size:17px;border-radius:4px;line-height:20px}.image-status{font-size:9px;letter-spacing:.5px;color:#6fcfc4;padding:3px 0 7px;min-height:21px}.image-angles{font:600 10px ui-monospace,monospace;color:#c2dce8;padding-top:6px}.image-detail{font:9px ui-monospace,monospace;color:#8eaaba;margin-top:5px}.image-warning{color:#ffbf77;font-size:10px;line-height:1.45;margin-top:4px}.right-heading h2{font-size:17px}.rightbar .pill-switch{margin-bottom:12px}.rightbar .pill-switch button{font-size:10px;padding:9px 1px}.info-panel{padding:11px;background:#0c1e2a}.info-panel summary{cursor:pointer;font-size:12px;color:#bad3df;font-weight:650}.info-panel[open] summary{margin-bottom:10px}.info-panel p{font-size:11px}.info-panel select,select{background:#122b3a;border:1px solid #315669;color:#d4e7ee;border-radius:5px;padding:8px;font:inherit;max-width:100%}.compact .safety-metrics small{font-size:8px}.compact .safety-metrics b{font-size:14px}.toolbar{height:78px}.toolbar .toolgroup button{padding:0 12px;height:43px}.exposure-select{display:flex;flex-direction:column;gap:4px;margin-right:4px}.exposure-select label{font-size:8px;color:#7ea1b2;letter-spacing:.5px}.exposure-select select{font-size:11px;padding:6px 7px}.toolbar-safety{gap:8px}.reading{min-width:0}.reading small{font-size:8px}.subfooter{color:#7894a5;font-size:9px}.part-label{font-size:10px;letter-spacing:0;pointer-events:auto;cursor:pointer;box-shadow:0 2px 8px #0006}.part-label.iso{color:#ffe0a2;border-color:#9e7941;font-size:9px}.part-label.head-label{border-color:#7c8c9b;color:#cadce2;font-size:9px}#equipment-labels{pointer-events:none}.part-label[hidden]{display:none}.workspace.panel-hidden{grid-template-columns:0 minmax(400px,1fr) 322px}.workspace.panel-hidden .controls{visibility:hidden}.workspace.images{grid-template-columns:248px minmax(280px,.8fr) minmax(360px,1fr)}.workspace.anatomy{grid-template-columns:248px minmax(350px,1fr) 322px}.workspace.training{grid-template-columns:250px minmax(380px,1fr) 310px}.lesson-panel{margin:0 15px 12px;padding:12px;border:1px solid #2b5667;border-radius:8px;background:#112837;flex-shrink:0}.lesson-panel[hidden]{display:none}.lesson-panel p{font-size:11px;line-height:1.5;color:#b3d0dc}.lesson-panel select{font-size:11px}.lesson-panel .section-heading{margin-bottom:8px}#lesson-feedback{color:#9fdbbb}#prediction{display:none}#monitor-dialog{width:min(760px,95vw);max-width:760px}#large-monitor{width:100%;height:min(65vh,620px);display:block}#large-caption{font:12px ui-monospace,monospace}.selftest-panel{position:fixed;inset:8% 10%;background:#0a1c29;color:#cce8e3;z-index:20;overflow:auto;padding:20px;white-space:pre-wrap;border:1px solid #4bbfba}.scene-corner.bottom-right{font-size:8px;color:#77a5b7}.top-right .meta-chip{font-size:10px}.part-label.source-a,.part-label.source-b{background:#352c1ee8}.part-label.detector-a{background:#112d42e8}.part-label.detector-b{background:#143e39e8}.equipment-note{margin-top:10px}body.estopped .render-wrap{border:2px solid #b64b5a}body.estopped #motion-status{background:#53222d;color:#ffd5da}
+@media(max-width:1340px){.workspace{grid-template-columns:246px minmax(320px,1fr) 294px}.section{padding:13px}.rightbar{padding:11px}.paneltop h1{font-size:17px}.toolbar .toolgroup button{font-size:10px;padding:0 9px}.tabs .convention{display:none}.toolbar-safety{gap:2px}.reading{padding:5px 6px}.brandline{font-size:17px}}
+@media(max-width:1050px){.workspace,.workspace.images,.workspace.anatomy,.workspace.training{grid-template-columns:220px minmax(300px,1fr) 274px}.topbar{padding:0 14px}.brandline{font-size:15px}.paneltop{padding:12px}.paneltop h1{font-size:15px}.scene-chip{font-size:14px}.toolbar{flex-wrap:wrap;height:auto;min-height:78px;padding:9px}.toolbar .toolgroup button{height:39px}.metrics{grid-template-columns:1fr 1fr}.metrics>div:last-child{grid-column:1/-1}.metrics>div{padding:7px}.metrics small{margin-bottom:5px}.scene-note{display:none}.view-panel{min-height:0}}
+@media(max-width:980px){.workspace,.workspace.images,.workspace.anatomy,.workspace.training,.workspace.panel-hidden{display:grid;grid-template-columns:1fr;overflow:visible}.workspace.panel-hidden .controls{display:none}.view-panel{min-height:660px}.render-wrap{min-height:390px}.rightbar{grid-template-columns:repeat(2,minmax(0,1fr))}.rightbar>.pill-switch{grid-column:1/-1}.controls{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:repeat(3,1fr)}.metrics>div:last-child{grid-column:auto}.top-right .meta-chip{display:block}.toolbar{position:sticky;bottom:0;z-index:5;box-shadow:0 -5px 20px #0006}.subfooter{padding-bottom:12px}.lesson-panel{min-height:150px}.part-label{font-size:10px}.topbar{flex-wrap:wrap;min-height:65px;height:auto;padding:10px 13px}.monitor canvas{aspect-ratio:1.25}.scene-note{display:block}}
+@media(max-width:610px){.view-panel{min-height:590px}.render-wrap{min-height:335px}.controls,.rightbar{grid-template-columns:1fr}.top-right{gap:5px}.top-right .meta-chip{display:none}.brandline{font-size:14px}.topbar{flex-wrap:nowrap}.topbtn.reset{display:block}.brandsub{font-size:7px}.tabs button{font-size:10px}.paneltop h1{font-size:16px}.scene-chip{display:block}.toolbar-safety .reading{display:none}.toolbar{justify-content:space-between;gap:4px}.toolgroup{gap:5px}.toolbar .toolgroup button{padding:0 8px;font-size:10px}.exposure-select select{padding:3px}.exposure-select label{font-size:7px}.toolbar .main-action small{display:none}.toolbar .toolgroup .main-action{display:block}.emergency{padding:11px}.presetbar>span{flex-basis:auto}.rightbar>.pill-switch{grid-column:1}.metrics b{font-size:9px}.metrics small{font-size:7px}.metrics>div{padding:7px 5px}.scene-note{font-size:9px}.part-label{font-size:8px}.scene-corner.top-left{top:10px;left:11px}.lesson-panel{margin:0 9px 10px}.topbtn{padding:7px;font-size:9px}}
+@media(min-width:981px){.monitor canvas{aspect-ratio:1.42/1}.image-status{padding-bottom:4px}}
+
+.anatomy-tools{padding:12px 16px;background:#102733;border-bottom:1px solid #28404c}.anatomy-tools[hidden]{display:none}.anatomy-tools select{width:auto;max-width:185px}.anatomy-tools input[type=range]{width:80px}.anatomy-tools .hint{font-size:10px;margin:5px 0 0}.anatomy-tools .checkboxes{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.anatomy-tools label{font-size:11px}#vessel-search{width:100%;background:#0b1c27;color:#dceaf0;border:1px solid #2a414e;border-radius:6px;padding:8px;margin-bottom:7px}.anatomy .render-wrap{min-height:390px}#route-description{color:#abc6ce;font-size:11px}
+
+.diagnostic-log{position:fixed;right:20px;top:72px;z-index:15;background:#122734;border:1px solid #519a9c;padding:7px;max-width:520px;color:#c3e4df}.diagnostic-log pre{max-height:60vh;overflow:auto;font-size:10px}.anatomy .under-scene,.anatomy .presetbar{display:none}.anatomy .render-wrap{margin-bottom:14px;min-height:300px}.anatomy .paneltop{height:58px}.anatomy-tools{flex-shrink:0}.controlrow output{max-width:65%;font-size:10px;line-height:1.3;text-align:right}@media(max-width:980px){.anatomy .view-panel{min-height:800px}.anatomy .render-wrap{min-height:450px}}
+/* The full brand and both header actions wrap on narrow viewports. */
+@media(max-width:610px){.topbar{flex-wrap:wrap;gap:8px}.top-right{margin-left:auto}}
+</style></head><body>
+<div id="app">
+<header class="topbar"><div class="brand"><div class="brandmark">◎</div><div><div class="brandline">DSA <span>BIPLANE</span> <em>NEURO LAB</em></div><div class="brandsub">v0.4 · GIẢI PHẪU + ĐIỀU KHIỂN LIVE · MÔ PHỎNG GIÁO DỤC</div></div></div><div class="top-right"><span id="scene-status" class="meta-chip">Đang khởi tạo…</span><button id="btn-help" class="topbtn">Hướng dẫn</button><button id="btn-reset" class="topbtn">↺ Đặt lại</button></div></header>
+<nav class="tabs"><button data-focus="lab" class="active">Phòng can thiệp</button><button data-focus="images">Hai hình chiếu</button><button data-focus="anatomy">Mạng động mạch 3D</button><button data-focus="training">Bài tập thao tác</button><button id="btn-panel">Ẩn điều khiển</button><span class="convention">DICOM: +LAO / +CRANIAL</span></nav>
+<div class="workspace" id="workspace">
+<aside class="controls" id="controls">
+<section class="section"><div class="section-heading"><span>01 / VỊ TRÍ HỆ THỐNG</span><span>THAM SỐ ƯỚC LỆ</span></div><div class="preset-system"><button data-preset="neuro" class="primary">◎ Neuro / Home</button><button data-preset="access">Access</button><button data-preset="park">Park B</button></div><p class="hint">A: đế sàn · B: ray trần dọc bàn. Park B lùi về phía đầu; đây là quỹ đạo mô phỏng.</p><div id="motion-status" role="status">Sẵn sàng</div><div id="collision-status" role="alert"></div></section>
+<section class="section"><div class="smallhead"><span class="plane-a">BÌNH DIỆN A · FRONTAL</span><strong id="a-status">PA 0°</strong></div>
+<div class="controlrow"><label for="aPrimary">RAO ← góc chính → LAO</label><output id="aPrimary-output"></output></div><input id="aPrimary" data-motion="aPrimary" type="range" min="-65" max="65" step="1" value="0"><div class="rangeends"><span>−65° RAO</span><span>+65° LAO</span></div>
+<div class="controlrow"><label for="aCran">Caudal ← góc phụ → Cranial</label><output id="aCran-output"></output></div><input id="aCran" data-motion="aCran" type="range" min="-28" max="28" step="1" value="0">
+<div class="controlrow"><label for="aSid">SID · nguồn đến detector</label><output id="aSid-output"></output></div><input id="aSid" data-motion="aSid" type="range" min="1.12" max="1.45" step=".01" value="1.2">
+<div class="inline-actions"><button data-preset="rao">RAO 20°</button><button data-preset="lao">LAO 20°</button></div><p class="equipment-note"><b>Neuro: tia sau → trước (P→A)</b>Nguồn dưới đầu · detector trên đầu · cung mở về phía bàn.</p>
+<div class="smallhead second"><span class="plane-b">BÌNH DIỆN B · LATERAL</span><strong id="b-status">LAO 90°</strong></div>
+<div class="controlrow"><label for="bPrimary">Góc chính DICOM</label><output id="bPrimary-output"></output></div><input id="bPrimary" data-motion="bPrimary" type="range" min="55" max="125" step="1" value="90">
+<div class="controlrow"><label for="bCran">Caudal ← góc phụ → Cranial</label><output id="bCran-output"></output></div><input id="bCran" data-motion="bCran" type="range" min="-25" max="25" step="1" value="0">
+<div class="controlrow"><label for="bSid">SID · nguồn đến detector</label><output id="bSid-output"></output></div><input id="bSid" data-motion="bSid" type="range" min="1.16" max="1.50" step=".01" value="1.25">
+<p class="equipment-note"><b>Neuro: tia phải → trái (R→L)</b>Nguồn bên phải · detector bên trái bệnh nhân. Không phải cấu hình duy nhất của hãng.</p><label class="checkline"><input type="checkbox" data-toggle="syncAngles"> Phối hợp: cùng độ đổi góc A/B</label></section>
+<section class="section"><div class="section-heading"><span>02 / BÀN BỆNH NHÂN</span><span>ĐẾ CỐ ĐỊNH</span></div>
+<div class="controlrow"><label for="table-x">X: phải BN (−) / trái BN (+)</label><output id="table-x-output"></output></div><input id="table-x" data-table="0" type="range" min="-20" max="20" step="1" value="0">
+<div class="controlrow"><label for="table-y">Y: hạ (−) / nâng (+)</label><output id="table-y-output"></output></div><input id="table-y" data-table="1" type="range" min="-12" max="12" step="1" value="0">
+<div class="controlrow"><label for="table-z">Z: đầu (−) / chân (+)</label><output id="table-z-output"></output></div><input id="table-z" data-table="2" type="range" min="-27" max="27" step="1" value="0">
+<div class="inline-actions"><button id="btn-center-target">Đưa mạch chọn vào tâm</button><button data-preset="table">Willis về tâm</button></div></section>
+<section class="section"><div class="section-heading"><span>03 / TRƯỜNG THU & HIỂN THỊ</span></div>
+<div class="controlrow"><label for="aFov">FOV A tại detector</label><output id="aFov-output"></output></div><input id="aFov" data-input="aFov" type="range" min="20" max="32" value="32">
+<div class="controlrow"><label for="bFov">FOV B tại detector</label><output id="bFov-output"></output></div><input id="bFov" data-input="bFov" type="range" min="20" max="32" value="32">
+<div class="controlrow"><label for="collimation">Collimation · khẩu độ vuông</label><output id="collimation-output"></output></div><input id="collimation" data-input="collimation" type="range" min=".45" max="1" step=".05" value="1">
+<div class="controlrow"><label for="zoom">Zoom số · chỉ ảnh hiển thị</label><output id="zoom-output"></output></div><input id="zoom" data-input="zoom" type="range" min=".7" max="2.5" step=".1" value="1">
+<label class="checkline"><input type="checkbox" data-toggle="inverted"> Đảo thang xám</label><label class="checkline"><input type="checkbox" data-toggle="overlay3d"> Overlay 3D hiện thời (nét đứt)</label></section>
+<section class="section"><div class="section-heading"><span>04 / LỚP MÔ HÌNH 3D</span></div><div class="checkboxes"><label><input type="checkbox" data-toggle="showPatient" checked> Bệnh nhân</label><label><input type="checkbox" data-toggle="showSkull" checked> Sọ trong suốt</label><label><input type="checkbox" data-toggle="showVessels" checked> Cây mạch</label><label><input type="checkbox" data-toggle="showCatheter" checked> Catheter</label><label><input type="checkbox" data-toggle="showBeams" checked> Trục tia</label><label><input type="checkbox" data-toggle="showCone"> Chóp chùm tia</label><label><input type="checkbox" data-toggle="showLabels" checked> Nhãn thiết bị</label><label><input type="checkbox" data-toggle="showIsocenter" checked> Isocenter</label></div></section>
+</aside>
+<main class="view-panel"><section id="anatomy-tools" class="anatomy-tools" hidden>
+<div class="inline-actions"><label for="region-select">Vùng quan sát</label><select id="region-select" aria-label="Vùng giải phẫu"></select><button data-anatomy-view="front">Nhìn trước</button><button data-anatomy-view="side">Nhìn nghiêng</button><button data-anatomy-view="top">Nhìn từ đầu</button></div>
+<div id="region-toggles" class="checkboxes"></div><div class="inline-actions"><label class="checkline"><input type="checkbox" data-toggle="isolateVessel"> Cô lập mạch chọn</label><label for="tissueOpacity">Mờ mô</label><input id="tissueOpacity" data-input="tissueOpacity" type="range" min="0" max=".45" step=".01" value=".16"><label for="vesselScale">Phóng bán kính hiển thị</label><input id="vesselScale" data-input="vesselScale" type="range" min="1" max="2" step=".1" value="1"><span id="scale-label">1×</span></div>
+<p class="hint">Đỏ: não · Cam: cổ · Đỏ sẫm: chủ · Hồng: chi · Vàng: mạch chọn · Trắng: catheter. Cơ thể, sọ/não, cột sống, xương đòn, sườn I, chi và khung chậu là mốc giản lược. Tay ngửa, ngón cái ở phía ngoài. Đổi vùng chỉ đổi camera.</p></section><div class="paneltop"><div><span class="kicker">KHÔNG GIAN THIẾT BỊ / BỆNH NHÂN</span><h1 id="view-title">Hai bình diện. Một mục tiêu.</h1></div><span class="scene-chip" id="axis-angle">90.0°</span></div>
+<div class="render-wrap"><canvas id="lab-canvas" aria-label="Phòng DSA 3D: kéo xoay camera, cuộn phóng to"></canvas><div id="equipment-labels"></div><div class="scene-corner top-left"><div class="scene-label">NEURO BIPLANE</div><div class="scene-muted">Kéo để xoay · Cuộn để zoom · Shift+kéo để dời</div></div><div class="scene-corner bottom-left"><div id="selected-label"></div></div><div class="scene-corner bottom-right"><div id="perf-tag">HÌNH HỌC TRỰC TIẾP</div></div></div>
+<div class="presetbar"><span>GÓC NHÌN</span><button data-camera="room" class="active">Tổng quan</button><button data-camera="foot">Chân bàn</button><button data-camera="head">Đầu bàn</button><button data-camera="side">Nhìn ngang</button><button data-camera="top">Nhìn trên</button><button data-camera="source-a">Nguồn A</button><button data-camera="source-b">Nguồn B</button><button data-camera="iso">Isocenter</button></div>
+<div class="under-scene"><div class="metrics"><div><small>TRỤC TIA A / B</small><b id="metric-axes"></b></div><div><small>MỤC TIÊU → ISOCENTER</small><b id="metric-target"></b></div><div><small>BÀN X / Y / Z</small><b id="metric-table"></b></div></div><p class="scene-note">Nguồn: viền vàng · Detector: xanh · RAS bệnh nhân: +R phải, +A trước, +S đầu. Tọa độ phòng: mét.</p></div>
+<section class="lesson-panel" id="training-panel" hidden><div class="section-heading"><span>THỰC HÀNH / 7 BÀI</span><span id="lesson-score">0/7</span></div><select id="lesson-select" aria-label="Chọn bài tập"></select><p id="lesson-description"></p><div class="inline-actions"><button id="lesson-start">Bắt đầu bài</button><select id="prediction" aria-label="Dự đoán hướng ảnh"><option value="">Dự đoán ảnh A khi bàn +X…</option><option value="left">Mạch dịch sang trái ảnh</option><option value="right">Mạch dịch sang phải ảnh</option></select><button class="primary" id="lesson-check">Kiểm tra thao tác</button></div><p id="lesson-feedback" aria-live="polite"></p></section>
+</main>
+<aside class="rightbar"><div class="right-heading"><div><span class="kicker">CÙNG MÔ HÌNH MẠCH 3D</span><h2>Hai ảnh chiếu</h2></div><span class="linked-tag">A + B</span></div>
+<div class="pill-switch" id="view-picker"><button data-view="preview" class="active">Xem trước hình học</button><button data-view="acquired">Ảnh đã thu / LIH</button></div>
+<article class="monitor"><div class="monitor-title"><span class="led blue"></span>PLANE A <button data-enlarge="A" title="Phóng to monitor A">⛶</button></div><div class="image-status" id="status-a"></div><canvas id="monitor-a" aria-label="Ảnh chiếu A"></canvas><div class="image-angles" id="angles-a"></div><div class="image-detail" id="detail-a"></div><div class="image-warning" id="warning-a"></div></article>
+<article class="monitor"><div class="monitor-title"><span class="led cyan"></span>PLANE B <button data-enlarge="B" title="Phóng to monitor B">⛶</button></div><div class="image-status" id="status-b"></div><canvas id="monitor-b" aria-label="Ảnh chiếu B"></canvas><div class="image-angles" id="angles-b"></div><div class="image-detail" id="detail-b"></div><div class="image-warning" id="warning-b"></div></article>
+<details class="info-panel" open><summary>Mục tiêu giải phẫu</summary><input id="vessel-search" type="search" placeholder="Tìm tên mạch / ICA, M1, quay…" aria-label="Tìm mạch"><select id="vessel-select" aria-label="Chọn mạch máu"></select><p id="vessel-description"></p><button class="small-button" id="btn-focus-target">Cận cảnh mạch chọn</button></details>
+<details class="info-panel"><summary>Catheter & ca mô phỏng</summary><label for="access-select">Ngõ vào catheter</label><select id="access-select" aria-label="Ngõ vào catheter"></select><select id="catheter-select" aria-label="Chọn đường catheter"></select><div class="controlrow"><label for="catheterProgress">Tiến / lui catheter</label><output id="catheter-progress-output"></output></div><input id="catheterProgress" data-input="catheterProgress" type="range" min="0" max="1" step=".01" value=".88"><select id="case-select" aria-label="Chọn ca"><option value="1">01 · Cây mạch tổng hợp</option><option value="2">02 · Tắc M1 trái, không bàng hệ</option><option value="3">03 · Túi phình ACom tổng hợp</option></select><p id="route-description"></p><p id="case-description"></p><small class="hint">Catheter đi theo centerline; chưa mô phỏng lực hay thành mạch.</small></details>
+<details class="info-panel"><summary>Thuốc, mask & ảnh trừ</summary><div class="controlrow"><label for="contrastFrame">Thời điểm thuốc tổng hợp</label><output id="contrast-output"></output></div><input id="contrastFrame" data-input="contrastFrame" type="range" min="0" max="6" step=".05" value="0"><div class="inline-actions"><button id="btn-mask">Thu mask</button><button id="btn-clear-mask">Xóa mask</button><button id="btn-pause">Dừng chuỗi</button><button id="btn-replay">Phát lại xem trước</button><select id="playback-speed" aria-label="Tốc độ phát lại"><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div><label class="checkline">Ảnh thu <select id="mode-select"><option value="native">Native tổng hợp</option><option value="dsa">DSA · trừ raster với mask</option></select></label><p>Thanh thời gian là xem trước. Bấm Thu ảnh để lưu ở thời điểm đang chọn. Roadmap 2D lưu tại hình học đã thu; overlay 3D là lớp riêng.</p></details>
+<div class="info-panel compact"><div class="safety-metrics"><div><small>ẢNH THU A / B</small><b id="expo-counts">0 / 0</b></div><div><small>KHUNG FLUORO A / B</small><b id="frame-counts">0 / 0</b></div></div><p id="hold-note">Xem trước không tính số lần phát tia.</p></div>
+</aside>
+</div>
+<footer class="toolbar"><div class="toolgroup"><div class="exposure-select"><label for="plane-select">PLANE PHÁT TIA</label><select id="plane-select"><option value="Both">A + B</option><option value="A">Chỉ A</option><option value="B">Chỉ B</option></select></div><button id="btn-fluoro" class="main-action">◉ Fluoro<small>GIỮ SPACE / CHẠM</small></button><button id="btn-acquire">▣ Thu ảnh</button><button id="btn-contrast">◕ Bơm + DSA</button><button id="btn-roadmap">⌁ Roadmap 2D</button></div><div class="toolbar-safety"><div class="reading"><small>THỜI GIAN CHIẾU</small><b id="fluoro-time">00:00</b></div><div class="reading"><small>ĐIỂM GIẢ LẬP</small><b id="dose-index">0.0</b></div><button id="btn-stop" class="emergency">■ E-STOP</button></div></footer>
+<div class="subfooter"><span>Mô phỏng giáo dục; chưa xác thực để vận hành hoặc lập kế hoạch lâm sàng.</span><span>Giải phẫu tổng hợp · Điểm giả lập ≠ mGy / KAP</span></div>
+<div id="alert" class="alert" role="status"></div>
+<dialog id="help-dialog"><div class="modalhead"><h2>Bắt đầu trong 1 phút</h2><button data-close="help-dialog">×</button></div><ol><li>Chọn <b>Neuro / Home</b>. Nguồn A ở dưới đầu, detector A phía trên. Nguồn B bên phải, detector B bên trái.</li><li>Ở chế độ <b>Xem trước</b>, thử LAO/RAO và dịch bàn. Hai ảnh được chiếu riêng từ cùng cây mạch.</li><li><b>Thu ảnh</b> hoặc giữ Space để chiếu. Thả Space, ảnh cuối được giữ nguyên dù máy/bàn tiếp tục di chuyển.</li><li><b>Bơm + DSA</b> thu mask rồi chạy thuốc tổng hợp. Có phép trừ pixel raster; không phải mô phỏng vật lý tia X.</li><li>Lưu <b>Roadmap 2D</b> khi có thuốc. Đổi hình học làm roadmap mất đăng ký. Overlay 3D tái chiếu là tùy chọn riêng.</li><li><b>Park B</b> lùi cụm B dọc ray về phía đầu. <b>Access</b> đỗ B và nâng detector A. E-STOP khóa chuyển động và chiếu, vẫn xoay được camera.</li></ol><p><b>Quy ước:</b> primary dương LAO, secondary dương cranial theo DICOM. Nhãn hình chiếu là nhãn của mô phỏng, chưa đối chiếu console OEM. SID/SOD, cơ khí, tốc độ và giới hạn góc là tham số giáo dục.</p><p>Đọc GEOMETRY_REFERENCE.md và TEST_REPORT.md trong gói tải về để xem nguồn và giới hạn kiểm chứng.</p><button class="primary wide" data-close="help-dialog">Bắt đầu khám phá</button></dialog>
+<dialog id="monitor-dialog"><div class="modalhead"><h2 id="large-title">Monitor</h2><button data-close="monitor-dialog">×</button></div><canvas id="large-monitor"></canvas><p id="large-caption"></p></dialog>
+</div><script>
+(()=>{
+const __modules={};
+__modules["build-info"]=(()=>{
+// Generated from app source, excluding this file.
+const buildId='673130a99fbb842462c0c2f723732ebb2769da9b912daece84ca28182b1fd391';
+
+return {buildId};})();
+__modules["geometry"]=(()=>{
+/* Patient RAS in millimetres; right-handed room world in metres: (-R,+A,-S),
+ * so +X is patient left, +Y is anterior, +Z is inferior (-Z is superior).
+ * DICOM PS3.3 C.8.7.5: primary +LAO, secondary +cranial. */
+const add=(a,b)=>a.map((x,i)=>x+b[i]);
+const sub=(a,b)=>a.map((x,i)=>x-b[i]);
+const scale=(a,s)=>a.map(x=>x*s);
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const length=a=>Math.hypot(...a);
+const norm=a=>scale(a,1/(length(a)||1));
+const dist=(a,b)=>length(sub(a,b));
+const lerp=(a,b,t)=>add(a,scale(sub(b,a),t));
+const deg=n=>n*Math.PI/180;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const rasToWorld=([r,a,s])=>[-r/1000,a/1000,-s/1000];
+const worldToRAS=([x,y,z])=>[-1000*x,1000*y,-1000*z];
+const ISO=[0,0,0];
+const FLOOR=-1.12,CEILING=1.785; // 2.905 m room, reference planning p5; iso height assumed
+const PARAMS={A:{sod:.75,radius:.94},B:{sod:.80,radius:1.12}}; // educational assumptions, not OEM
+function getGeometry(plane,s){
+ const a=plane==='A', primary=a?s.aPrimary:s.bPrimary, secondary=a?s.aCran:s.bCran;
+ const p=deg(primary),c=deg(secondary);
+ const beam=[Math.sin(p)*Math.cos(c),Math.cos(p)*Math.cos(c),-Math.sin(c)];
+ const up=[-Math.sin(p)*Math.sin(c),-Math.cos(p)*Math.sin(c),-Math.cos(c)];
+ const right=norm(cross(up,beam));
+ const isocenter=a?[...ISO]:[0,0,s.bParkZ||0];
+ const sod=PARAMS[plane].sod,sid=a?s.aSid:s.bSid;
+ return {plane,primary,secondary,beam,right,up,axes:[right,up,beam],
+   displayRight:right,displayUp:up,
+   isocenter,source:add(isocenter,scale(beam,-sod)),detector:add(isocenter,scale(beam,sid-sod)),
+   sid,sod,sourceDistance:sod,detectorDistance:sid-sod,fov:(a?s.aFov:s.bFov)/100,
+   parked:!a&&Math.abs(s.bParkZ||0)>.01};
+}
+function projectWorld(point,g){
+ const sight=sub(point,g.source),depth=dot(sight,g.beam);
+ if(depth<=.001)return {visible:false,x:0,y:0,depth};
+ const hit=add(g.source,scale(sight,g.sid/depth)),v=sub(hit,g.detector);
+ return {visible:true,x:dot(v,g.displayRight),y:dot(v,g.displayUp),depth};
+}
+function toScreen(point,g,w,h,zoom=1){const p=projectWorld(point,g),f=Math.min(w,h)/g.fov*zoom;return {...p,x:w/2+p.x*f,y:h/2-p.y*f};}
+function angleBetween(a,b){return Math.acos(clamp(dot(a.beam,b.beam),-1,1))*180/Math.PI;}
+const angleText=(primary,secondary)=>`${Math.abs(primary)<.05?'PA 0°':(primary>0?'LAO ':'RAO ')+Math.abs(primary).toFixed(0)+'°'} · ${secondary>=0?'CRA':'CAU'} ${Math.abs(secondary).toFixed(0)}°`;
+function directionLabel(v){return [[-v[0],'R','L'],[v[1],'A','P'],[-v[2],'S','I']].sort((a,b)=>Math.abs(b[0])-Math.abs(a[0])).filter(a=>Math.abs(a[0])>.3).map(a=>a[a[0]>0?1:2]).join('');}
+function rotationMarker(g){return [directionLabel(scale(g.displayRight,-1)),directionLabel(g.displayRight),directionLabel(g.displayUp),directionLabel(scale(g.displayUp,-1))];}
+function geometrySignature(s,plane){const a=plane==='A';return JSON.stringify([a?s.aPrimary:s.bPrimary,a?s.aCran:s.bCran,a?s.aSid:s.bSid,a?s.aFov:s.bFov,a?0:s.bParkZ,...s.table,s.collimation,s.caseId]);}
+function lookAt(eye,target,up=[0,1,0]){const f=norm(sub(target,eye)),r=norm(cross(f,up)),u=cross(r,f);return {f,r,u};}
+function cameraEye(c){return add(c.target,[Math.sin(c.yaw)*Math.cos(c.pitch)*c.distance,Math.sin(c.pitch)*c.distance,Math.cos(c.yaw)*Math.cos(c.pitch)*c.distance]);}
+function cameraProject(p,c,w,h){const eye=cameraEye(c),axes=lookAt(eye,c.target),v=sub(p,eye),depth=dot(v,axes.f),f=h/(2*Math.tan(deg(48)/2));return {x:w/2+dot(v,axes.r)*f/Math.max(depth,.001),y:h/2-dot(v,axes.u)*f/Math.max(depth,.001),depth};}
+
+return {add,sub,scale,dot,cross,length,norm,dist,lerp,deg,clamp,rasToWorld,worldToRAS,ISO,FLOOR,PARAMS,getGeometry,projectWorld,toScreen,angleBetween,angleText,directionLabel,rotationMarker,geometrySignature,lookAt,cameraEye,cameraProject,CEILING};})();
+__modules["vascular-data"]=(()=>{
+/* Synthetic adult, supine, arms beside body, forearms supinated (palms anterior).
+ * All control coordinates and radii are millimetres in patient RAS, origin Willis.
+ * Schema and reference keys: ANATOMY_REFERENCE.md. No patient dataset/mesh used. */
+const vascularSchema={version:1,units:'mm',coordinates:'RAS',origin:'Willis target',patient:'synthetic adult',forearms:'supinated',source:'OpenStax 20.5; Neuroangio; see ANATOMY_REFERENCE.md'};
+const vascularData=[];
+function V(id,label,side,region,pointsMm,radiusMm,order=0,group='systemic',segment=''){
+ vascularData.push({id,label,term:segment||id,side,region,pointsMm,radiusMm:Array.isArray(radiusMm)?radiusMm:[radiusMm,radiusMm*.82],order,group,segment,branchType:['acom','pcom--1','pcom-1'].includes(id)?'communicating':'artery',reference:region==='brain'?'NEURO':'OPENSTAX',assumption:'Synthetic centerline and radii; not measured patient anatomy'});
+}
+V('aorta-asc','ĐM chủ lên','Giữa','arch',[[16,20,-430],[20,24,-395],[16,25,-360]],[14,13]);
+V('aortic','Cung động mạch chủ','Giữa','arch',[[16,25,-360],[4,20,-332],[-15,6,-324],[-32,-12,-330],[-44,-34,-355],[-42,-42,-390]],[13,11]);
+V('aorta-thoracic','ĐM chủ xuống ngực','Trái','arch',[[-42,-42,-390],[-30,-44,-470],[-18,-43,-555],[-10,-42,-635]],[11,9]);
+V('aorta-abdominal','ĐM chủ bụng → chia đôi L4','Giữa','pelvis',[[-10,-42,-635],[-8,-40,-685],[-6,-38,-735],[-4,-34,-795],[0,-28,-850]],[9,7]);
+V('celiac','ĐM thân tạng · giản lược','Giữa','pelvis',[[-8,-40,-685],[-3,-24,-690],[5,-13,-694]],[3.8,2.6],1,'visceral');
+V('sma','ĐM mạc treo tràng trên · giản lược','Giữa','pelvis',[[-6,-38,-735],[-1,-18,-748],[2,-8,-774]],[3.5,2.2],1,'visceral');
+V('brachio','Thân ĐM cánh tay đầu','Phải','arch',[[4,20,-332],[18,20,-305],[32,14,-280]],[7,6]);
+for(const [s,side]of [[-1,'Trái'],[1,'Phải']]){
+ const P=p=>[p[0]*s,p[1],p[2]], path=ps=>ps.map(P),id=x=>`${x}-${s}`,arm=s===1?'arm-right':'arm-left';
+ V(id('renal'),`ĐM thận ${side} · giản lược`,side,'pelvis',[[-6,-38,-735],P([24,-36,-733]),P([56,-32,-736]),P([72,-28,-740])],[3.1,2.2],1,'visceral');
+ const subPath=s===1?[[32,14,-280],[52,4,-264],[80,-4,-256],[110,-6,-260]]:[[-32,-12,-330],[-44,-4,-290],[-64,-2,-262],[-88,-4,-256],[-110,-6,-260]];
+ V(id('subclavian'),`ĐM dưới đòn ${side}`,side,arm,subPath,[5,4]);
+ V(id('axillary'),`ĐM nách ${side}`,side,arm,path([[110,-6,-260],[155,0,-285],[182,7,-325],[192,10,-360]]),[4,3.3]);
+ V(id('brachial'),`ĐM cánh tay ${side}`,side,arm,path([[192,10,-360],[204,14,-440],[214,20,-530],[222,24,-565]]),[3.3,2.4]);
+ V(id('radial'),`ĐM quay ${side} · phía ngón cái`,side,arm,path([[222,24,-565],[243,28,-625],[260,29,-720],[271,30,-808]]),[1.8,1.25]);
+ V(id('ulnar'),`ĐM trụ ${side} · phía ngón út`,side,arm,path([[222,24,-565],[210,19,-600],[222,26,-700],[235,28,-808]]),[2,1.4]);
+ V(id('radial-hand'),`ĐM quay vùng bàn tay ${side}`,side,arm,path([[271,30,-808],[277,18,-835],[266,12,-858]]),[1.25,.9]);
+ V(id('ulnar-hand'),`ĐM trụ vùng bàn tay ${side}`,side,arm,path([[235,28,-808],[237,29,-835],[243,27,-856]]),[1.4,1]);
+ vascularData.push({id:id('palmar-arch'),label:`Cung gan tay nông ${side}`,term:'Palmar arch',side,region:arm,pointsMm:path([[243,27,-856],[250,25,-870],[260,20,-868],[266,12,-858]]),radiusMm:[1,.85],order:2,group:'systemic',segment:'',branchType:'communicating',reference:'OPENSTAX',assumption:'Synthetic palmar arch; not used for catheter shortcut'});
+ V(id('digital-index'),`Nhánh ngón trỏ ${side}`,side,arm,path([[260,20,-868],[262,20,-892],[263,19,-918]]),[.65,.4]);
+ V(id('digital-mid'),`Nhánh ngón giữa ${side}`,side,arm,path([[250,25,-870],[250,25,-898],[250,24,-924]]),[.65,.4]);
+ V(id('iliac-common'),`ĐM chậu chung ${side}`,side,'pelvis',[[0,-28,-850],P([24,-15,-876]),P([43,0,-900])],[6,5]);
+ V(id('iliac-internal'),`ĐM chậu trong đoạn gần ${side}`,side,'pelvis',path([[43,0,-900],[38,-22,-926],[31,-32,-949]]),[3.5,2.6]);
+ V(id('iliac-external'),`ĐM chậu ngoài ${side}`,side,'pelvis',path([[43,0,-900],[62,18,-928],[76,28,-949]]),[4.7,4.3]);
+ V(id('femoral-common'),`ĐM đùi chung ${side}`,side,'pelvis',path([[76,28,-949],[79,27,-966],[82,22,-990]]),[4.3,4]);
+ V(id('femoral-deep'),`ĐM đùi sâu ${side}`,side,'pelvis',path([[82,22,-990],[105,-5,-1023],[108,-13,-1100]]),[3.1,2.2]);
+ V(id('femoral-superficial'),`ĐM đùi nông ${side}`,side,'pelvis',path([[82,22,-990],[87,20,-1070],[86,8,-1170],[73,-9,-1260]]),[3.6,2.8]);
+ V(id('popliteal'),`ĐM khoeo ${side}`,side,'pelvis',path([[73,-9,-1260],[69,-21,-1330],[70,-24,-1395]]),[2.8,2.3]);
+ V(id('tibial-ant'),`ĐM chày trước ${side}`,side,'pelvis',path([[70,-24,-1395],[81,2,-1448],[84,14,-1570],[82,25,-1675]]),[1.7,1.1]);
+ V(id('tibial-post'),`ĐM chày sau ${side}`,side,'pelvis',path([[70,-24,-1395],[65,-21,-1480],[62,-16,-1595],[64,-10,-1680]]),[1.8,1.15]);
+ const ccaOrigin=s===1?[32,14,-280]:[-15,6,-324];
+ V(id('cca'),`ĐM cảnh chung ${side}`,side,'neck',[ccaOrigin,P([28,10,-235]),P([26,9,-170]),P([27,10,-114])],[3.5,3.1]);
+ V(id('eca'),`ĐM cảnh ngoài ${side}`,side,'neck',path([[27,10,-114],[24,18,-96],[28,25,-75],[36,24,-52]]),[2.7,2],1,'external');
+ V(id('facial'),`ĐM mặt ${side}`,side,'neck',path([[24,18,-96],[38,44,-82],[46,58,-48],[32,74,-16]]),[1.4,.8],2,'external');
+ V(id('maxillary'),`ĐM hàm ${side}`,side,'neck',path([[36,24,-52],[38,42,-40],[30,58,-34]]),[1.6,1],2,'external');
+ V(id('temporal'),`ĐM thái dương nông ${side}`,side,'neck',path([[36,24,-52],[62,24,-18],[70,24,32],[64,26,68]]),[1.5,.7],2,'external');
+ V(id('occipital'),`ĐM chẩm ${side}`,side,'neck',path([[28,25,-75],[38,-22,-68],[46,-64,-40],[42,-84,-2]]),[1.4,.8],2,'external');
+ V(id('ica-cerv'),`ICA C1 cổ ${side}`,side,'neck',path([[27,10,-114],[32,2,-92],[30,-8,-68],[24,-14,-44]]),[2.8,2.5],1,'anterior','C1');
+ V(id('ica-pet'),`ICA C2 đá ${side}`,side,'brain',path([[24,-14,-44],[24,-13,-34],[18,-6,-30],[13,0,-29]]),[2.5,2.4],2,'anterior','C2');
+ V(id('ica-lac'),`ICA C3 lacerum ${side}`,side,'brain',path([[13,0,-29],[14,2,-25],[15,1,-21]]),[2.4,2.35],2,'anterior','C3');
+ V(id('ica-cav'),`ICA C4 xoang hang ${side}`,side,'brain',path([[15,1,-21],[16,-3,-17],[18,9,-15],[21,18,-12],[22,21,-7]]),[2.35,2.3],3,'anterior','C4');
+ V(id('ica-clin'),`ICA C5 clinoid ${side}`,side,'brain',path([[22,21,-7],[21,20,-4],[19,16,-2]]),[2.3,2.25],3,'anterior','C5');
+ V(id('ica-c6'),`ICA C6 mắt ${side}`,side,'brain',path([[19,16,-2],[18,10,-1],[19,5,1]]),[2.25,2.1],4,'anterior','C6');
+ V(id('ica-oph'),`ICA C7 thông / tận ${side}`,side,'brain',path([[19,5,1],[20,3,3],[21,1,5]]),[2.1,1.9],4,'anterior','C7');
+ V(id('oph'),`ĐM mắt ${side}`,side,'brain',path([[19,16,-2],[24,34,-2],[29,52,-1]]),[.9,.6],5,'anterior');
+ V(id('pcom'),`ĐM thông sau ${side}`,side,'brain',path([[19,5,1],[20,-8,-1],[21,-22,-4]]),[.8,.75],5,'anterior');
+ V(id('achoroid'),`ĐM mạch mạc trước ${side}`,side,'brain',path([[20,3,3],[24,-4,0],[28,-14,1],[29,-25,8]]),[.6,.4],5,'anterior');
+ V(id('m1'),`M1 ${side} — ĐM não giữa`,side,'brain',path([[21,1,5],[32,0,4],[43,2,5],[51,5,8]]),[1.8,1.5],5,'anterior','M1 sphenoidal');
+ V(id('m2sup'),`M2 đảo · nhánh trên ${side}`,side,'brain',path([[51,5,8],[53,12,22],[55,21,35],[57,26,43]]),[1.35,1],6,'anterior','M2 insular');
+ V(id('m2inf'),`M2 đảo · nhánh dưới ${side}`,side,'brain',path([[51,5,8],[54,-9,13],[57,-24,23],[60,-36,28]]),[1.25,.95],6,'anterior','M2 insular');
+ V(id('m3a'),`M3 nắp · nhánh trên ${side}`,side,'brain',path([[57,26,43],[65,28,45],[72,24,48]]),[1,.85],7,'anterior','M3 opercular');
+ V(id('m3b'),`M3 nắp · nhánh dưới ${side}`,side,'brain',path([[60,-36,28],[68,-39,32],[75,-35,37]]),[.95,.8],7,'anterior','M3 opercular');
+ V(id('m4frontal'),`M4 nhánh vỏ trán ${side}`,side,'brain',path([[72,24,48],[71,38,61],[64,44,77],[49,40,90]]),[.85,.45],8,'anterior','M4 cortical');
+ V(id('m4central'),`M4 nhánh trung tâm ${side}`,side,'brain',path([[72,24,48],[76,10,62],[68,4,86],[51,0,103]]),[.85,.45],8,'anterior','M4 cortical');
+ V(id('m4temporal'),`M4 nhánh thái dương ${side}`,side,'brain',path([[75,-35,37],[77,-20,14],[71,-13,-7],[60,-3,-16]]),[.8,.45],8,'anterior','M4 cortical');
+ V(id('m4parietal'),`M4 nhánh đỉnh ${side}`,side,'brain',path([[75,-35,37],[72,-46,56],[61,-51,77],[43,-47,92]]),[.8,.45],8,'anterior','M4 cortical');
+ V(id('a1'),`A1 ${side} — ĐM não trước`,side,'brain',path([[21,1,5],[12,9,6],[3.5,16,7]]),[1.4,1.25],5,'anterior','A1');
+ V(id('a2'),`A2 dưới gối thể chai ${side}`,side,'brain',path([[3.5,16,7],[4,28,14],[4.5,41,25],[5,46,37]]),[1.25,1.1],6,'anterior','A2');
+ V(id('a3'),`A3 quanh gối thể chai ${side}`,side,'brain',path([[5,46,37],[5,48,48],[5,40,59],[5,29,63]]),[1.1,1],7,'anterior','A3');
+ V(id('aca-dist'),`A4 quanh thể chai ${side}`,side,'brain',path([[5,29,63],[5,12,66],[5,-8,66],[5,-26,63]]),[1,.85],8,'anterior','A4 pericallosal');
+ V(id('a5'),`A5 quanh thể chai xa ${side}`,side,'brain',path([[5,-26,63],[5,-44,57],[5,-56,46],[5,-58,34]]),[.85,.5],9,'anterior','A5');
+ V(id('callosomarginal'),`ĐM bờ thể chai ${side}`,side,'brain',path([[5,46,37],[7,56,56],[8,45,82],[9,15,100],[10,-14,104]]),[.95,.5],8,'anterior');
+ V(id('frontopolar'),`ACA nhánh trán cực ${side}`,side,'brain',path([[4.5,41,25],[9,63,28],[14,75,41],[14,68,64]]),[.7,.4],7,'anterior');
+ V(id('lenticulo'),`Nhóm xuyên M1 ${side} · giản lược`,side,'brain',path([[32,0,4],[28,-1,16],[24,-2,30]]),[.3,.16],6,'anterior');
+ const v1Origin=s===1?[52,4,-264]:[-64,-2,-262];
+ V(id('vert-v1'),`ĐM đốt sống V1 ${side}`,side,'neck',[v1Origin,P([36,-16,-230]),P([25,-26,-194])],[1.9,1.8],0,'posterior','V1');
+ V(id('vert-v2'),`ĐM đốt sống V2 C6–C2 ${side}`,side,'neck',path([[25,-26,-194],[24,-29,-162],[23,-31,-128],[23,-34,-92]]),[1.8,1.7],1,'posterior','V2');
+ V(id('vert-v3'),`ĐM đốt sống V3 vòng C1 ${side}`,side,'neck',path([[23,-34,-92],[32,-40,-78],[34,-56,-68],[24,-60,-61],[14,-46,-55]]),[1.7,1.65],2,'posterior','V3');
+ V(id('vert'),`ĐM đốt sống V4 nội sọ ${side}`,side,'brain',path([[14,-46,-55],[13,-38,-42],[8,-32,-31],[0,-29,-26]]),[1.65,1.6],2,'posterior','V4');
+ V(id('pica'),`PICA ${side}`,side,'brain',path([[13,-38,-42],[16,-46,-47],[25,-62,-44],[36,-68,-32],[42,-55,-22]]),[.95,.55],3,'posterior');
+ V(id('aica'),`AICA ${side}`,side,'brain',[[0,-27,-16],P([17,-29,-18]),P([33,-36,-25]),P([42,-45,-22])],[.8,.5],4,'posterior');
+ V(id('sca'),`SCA ${side}`,side,'brain',[[0,-24,-3],P([16,-26,-4]),P([33,-35,-6]),P([41,-48,-7])],[.95,.55],5,'posterior');
+ V(id('p1'),`P1 ${side} — ĐM não sau`,side,'brain',[[0,-23,0],P([12,-25,-1]),P([21,-22,-4])],[1.5,1.35],5,'posterior','P1');
+ V(id('p2'),`P2 quanh trung não ${side}`,side,'brain',path([[21,-22,-4],[30,-29,0],[31,-43,7],[25,-55,9]]),[1.35,1.1],6,'posterior','P2');
+ V(id('p3'),`P3 bể củ não sinh tư ${side}`,side,'brain',path([[25,-55,9],[20,-65,13],[16,-72,19]]),[1.1,.9],7,'posterior','P3');
+ V(id('p4'),`P4 nhánh cựa ${side}`,side,'brain',path([[16,-72,19],[13,-85,21],[12,-96,29],[14,-101,42]]),[.9,.45],8,'posterior','P4 cortical');
+ V(id('parieto-occipital'),`PCA nhánh đỉnh–chẩm ${side}`,side,'brain',path([[16,-72,19],[15,-79,42],[17,-78,61],[19,-65,79]]),[.9,.45],8,'posterior');
+ V(id('pca-temporal'),`PCA nhánh thái dương dưới ${side}`,side,'brain',path([[31,-43,7],[40,-47,-5],[49,-39,-15],[57,-26,-14]]),[.8,.4],7,'posterior');
+}
+V('acom','ĐM thông trước','Giữa','brain',[[-3.5,16,7],[0,17,7],[3.5,16,7]],[.8,.8],6,'anterior','ACom');
+V('basilar','ĐM thân nền','Giữa','brain',[[0,-29,-26],[0,-27,-16],[0,-25,-8],[0,-24,-3],[0,-23,0]],[1.9,1.7],3,'posterior');
+V('pontine','Nhóm xuyên cầu não · giản lược','Giữa','brain',[[0,-25,-8],[0,-37,-9],[0,-44,-10]],[.35,.2],4,'posterior');
+const accessSites=[
+ {id:'femoral-right',name:'Đùi phải',pointMm:[79,27,-966],vessel:'femoral-common-1'},
+ {id:'femoral-left',name:'Đùi trái',pointMm:[-79,27,-966],vessel:'femoral-common--1'},
+ {id:'radial-right',name:'Quay phải',pointMm:[271,30,-808],vessel:'radial-1'},
+ {id:'radial-left',name:'Quay trái',pointMm:[-271,30,-808],vessel:'radial--1'}
+];
+const regions=[['all','Toàn mạng'],['brain','Não / Willis'],['neck','Cảnh–đốt sống'],['arch','Ngực / cung chủ'],['arm-right','Tay phải'],['arm-left','Tay trái'],['pelvis','Chậu–đùi']];
+
+return {vascularSchema,vascularData,accessSites,regions};})();
+__modules["anatomy"]=(()=>{
+const {rasToWorld,add,lerp,dist,clamp}=__modules["geometry"];
+const {vascularData,accessSites,regions,vascularSchema}=__modules["vascular-data"];
+// Shape-preserving Hermite interpolation (per-axis monotone tangents), no coordinate overshoot.
+function smooth(P,r){const out=[],n=P.length,d=P.slice(1).map((p,i)=>p.map((v,k)=>v-P[i][k]));
+ const tangents=P.map((p,i)=>p.map((_,k)=>i===0?d[0][k]:i===n-1?d[n-2][k]:d[i-1][k]*d[i][k]<=0?0:2*d[i-1][k]*d[i][k]/(d[i-1][k]+d[i][k])));
+ for(let i=0;i<n-1;i++){const count=Math.max(3,Math.min(18,Math.ceil(dist(P[i],P[i+1])/Math.max(2,Math.min(9,r*2)))));for(let j=0;j<count;j++){const t=j/count,t2=t*t,t3=t2*t;out.push(P[i].map((v,k)=>(2*t3-3*t2+1)*v+(t3-2*t2+t)*tangents[i][k]+(-2*t3+3*t2)*P[i+1][k]+(t3-t2)*tangents[i+1][k]));}}
+ out.push([...P.at(-1)]);return out;
+}
+function partialPolyline(points,f){if(!points.length)return [];const lengths=points.slice(1).map((p,i)=>dist(p,points[i])),total=lengths.reduce((a,b)=>a+b,0),limit=clamp(f,0,1)*total,out=[points[0]];let travelled=0;
+ for(let i=0;i<lengths.length;i++){if(travelled+lengths[i]>=limit){out.push(lerp(points[i],points[i+1],(limit-travelled)/(lengths[i]||1)));return out;}out.push(points[i+1]);travelled+=lengths[i];}return out;
+}
+function polylineAtFraction(points,f){return partialPolyline(points,f).at(-1);}
+const vessels=vascularData.map(v=>{const sampledMm=smooth(v.pointsMm,v.radiusMm[1]),points=sampledMm.map(rasToWorld),lens=[0];for(let i=1;i<points.length;i++)lens.push(lens.at(-1)+dist(points[i-1],points[i]));const radii= lens.map(l=>(v.radiusMm[0]+(v.radiusMm[1]-v.radiusMm[0])*l/lens.at(-1))/1000);return {...v,controls:v.pointsMm.map(rasToWorld),sampledMm,points,radii,radius:v.radiusMm[0]/1000,lengthMm:lens.at(-1)*1000,units:'mm'};});
+const vesselById=Object.fromEntries(vessels.map(v=>[v.id,v]));
+const graph={nodes:{},edges:[],adjacency:{},schema:vascularSchema};
+const nodeId=p=>p.join(','),ensure=p=>{const id=nodeId(p);if(!graph.nodes[id]){graph.nodes[id]={id,pointMm:[...p],point:rasToWorld(p)};graph.adjacency[id]=[];}return id;};
+// Every branch endpoint and access point splits its parent's centerline into true graph edges.
+for(const v of vessels){ensure(v.pointsMm[0]);ensure(v.pointsMm.at(-1));}for(const a of accessSites)ensure(a.pointMm);
+for(const v of vessels){const junctions=v.sampledMm.map((p,i)=>graph.nodes[nodeId(p)]?i:-1).filter(i=>i>=0);v.startNode=nodeId(v.pointsMm[0]);v.endNode=nodeId(v.pointsMm.at(-1));v.edgeIds=[];
+ for(let k=1;k<junctions.length;k++){const lo=junctions[k-1],hi=junctions[k],points=v.points.slice(lo,hi+1),id=v.id+':'+(k-1),startNode=nodeId(v.sampledMm[lo]),endNode=nodeId(v.sampledMm[hi]);const e={id,vesselId:v.id,startNode,endNode,points,pointsMm:v.sampledMm.slice(lo,hi+1),radii:v.radii.slice(lo,hi+1),lengthMm:points.slice(1).reduce((sum,p,i)=>sum+dist(points[i],p)*1000,0)};graph.edges.push(e);v.edgeIds.push(id);graph.adjacency[startNode].push({edge:e,reverse:false,to:endNode});graph.adjacency[endNode].push({edge:e,reverse:true,to:startNode});}
+}
+const vascularAccess=accessSites.map(a=>({...a,node:nodeId(a.pointMm)}));
+const anatomyRegions=regions;
+const namedTargets=[{id:'m1--1',name:'M1 trái'},{id:'m1-1',name:'M1 phải'},{id:'ica-oph--1',name:'ICA tận trái'},{id:'ica-oph-1',name:'ICA tận phải'},{id:'basilar',name:'Thân nền'},{id:'vert--1',name:'V4 trái'},{id:'vert-1',name:'V4 phải'},{id:'acom',name:'Thông trước'},{id:'a2--1',name:'ACA A2 trái'},{id:'a2-1',name:'ACA A2 phải'}];
+const routeCache=new Map();
+function catheterRoute(targetId,accessId='femoral-right'){
+ const key=accessId+'|'+targetId;if(routeCache.has(key))return routeCache.get(key);
+ const access=vascularAccess.find(a=>a.id===accessId),target=vesselById[targetId];if(!access||!target)return {points:[],edges:[],valid:false};
+ const goal=target.endNode,cost={[access.node]:0},previous={},pending=new Set([access.node]);
+ while(pending.size){let u=[...pending].reduce((a,b)=>cost[a]<cost[b]?a:b);pending.delete(u);if(u===goal)break;
+  for(const link of graph.adjacency[u]){const v=vesselById[link.edge.vesselId];if(v.branchType==='communicating'&&v.id!==targetId)continue;
+   // Routing is bidirectional; NOT a model of blood/contrast propagation.
+   const c=cost[u]+link.edge.lengthMm;if(c<(cost[link.to]??Infinity)){cost[link.to]=c;previous[link.to]={from:u,...link};pending.add(link.to);}}
+ }
+ if(!Number.isFinite(cost[goal]))return {points:[],edges:[],valid:false};
+ const edges=[];let u=goal;while(u!==access.node){const step=previous[u];if(!step)return {points:[],edges:[],valid:false};edges.unshift(step);u=step.from;}
+ const points=[];for(const step of edges){const p=step.reverse?[...step.edge.points].reverse():step.edge.points;for(const q of p)if(!points.length||dist(q,points.at(-1))>1e-12)points.push(q);}
+ const result={points,edges:edges.map(s=>({id:s.edge.id,vesselId:s.edge.vesselId,reverse:s.reverse})),valid:true,lengthMm:cost[goal]};routeCache.set(key,result);return result;
+}
+function catheterPolyline(targetId,progress=.5,table=[0,0,0],accessId='femoral-right'){return partialPolyline(catheterRoute(targetId,accessId).points,progress).map(p=>add(p,table));}
+function fullPoints(v,table){return v.points.map(p=>add(p,table));}
+function vesselCenter(id,table=[0,0,0]){const v=vesselById[id]||vessels[0];return add(polylineAtFraction(v.points,.5),table);}
+function syntheticAneurysm(table=[0,0,0]){return add(rasToWorld([0,19,10]),table);}
+const m1Occlusion='m1--1';
+const willisTarget=[0,0,0];
+function catheterTipInfo(s){
+ const accessId=s?.catheterAccess||'femoral-right',targetId=s?.catheterTarget||'m1--1',progress=clamp(s?.catheterProgress??.88,0,1);
+ const route=catheterRoute(targetId,accessId);
+ if(!route.valid||!route.edges.length)return null;
+ const limit=progress*route.lengthMm;let travelled=0,chosen=route.edges[0];
+ for(const step of route.edges){
+  const edge=graph.edges.find(e=>e.id===step.id);if(!edge)continue;
+  if(travelled+edge.lengthMm>=limit){chosen={...step,edge};break;}
+  travelled+=edge.lengthMm;chosen={...step,edge};
+ }
+ return {vesselId:chosen.vesselId,edge:chosen.edge,reverse:chosen.reverse,vessel:vesselById[chosen.vesselId]};
+}
+const selectiveCache=new Map();
+function selectiveContrastMap(s){
+ const tip=catheterTipInfo(s);
+ if(!tip)return new Map();
+ const key=`${tip.edge.id}|${s?.caseId||1}`;
+ if(selectiveCache.has(key))return selectiveCache.get(key);
+ const hops=new Map([[tip.vesselId,0]]);
+ const startNode=tip.vesselId==='aortic'?vesselById.aortic.startNode:tip.edge.startNode;
+ const distNode=new Map([[startNode,0]]),queue=[startNode];
+ while(queue.length){
+  const u=queue.shift(),d=distNode.get(u);
+  for(const link of graph.adjacency[u]||[]){
+   if(link.reverse)continue;
+   const v=vesselById[link.edge.vesselId];
+   if(!v||v.branchType==='communicating')continue;
+   const step=link.edge.vesselId===tip.vesselId?0:1,nd=d+step;
+   if(nd<(hops.get(v.id)??Infinity))hops.set(v.id,nd);
+   if(nd<(distNode.get(link.to)??Infinity)){distNode.set(link.to,nd);queue.push(link.to);}
+  }
+ }
+ for(const side of ['-1','1']){
+  const c6=hops.get('ica-c6-'+side);
+  if(c6!==undefined)hops.set('pcom-'+side,c6+1);
+ }
+ const a1L=hops.get('a1--1'),a1R=hops.get('a1-1');
+ if(a1L!==undefined||a1R!==undefined){
+  const base=Math.min(a1L??Infinity,a1R??Infinity);
+  hops.set('acom',base+1);
+ }
+ if(selectiveCache.size>48)selectiveCache.clear();
+ selectiveCache.set(key,hops);
+ return hops;
+}
+function contrastVesselPoints(v,caseId,table=[0,0,0]){if(caseId===2&&/^m[234].*--1$/.test(v.id))return [];const p=caseId===2&&v.id==='m1--1'?partialPolyline(v.points,.52):v.points;return p.map(x=>add(x,table));}
+function contrastOpacity(v,t){if(t<=0||!['brain','neck'].includes(v.region)||v.group==='external')return 0;const arrival=.12+v.order*.18;return clamp((t-arrival)/.45,0,1)*clamp((6-t)/1.7,0,1);}
+function selectiveContrastOpacity(v,s,hops=selectiveContrastMap(s)){
+ const t=s?.contrastFrame??0;if(t<=0)return 0;
+ const hop=hops.get(v.id);if(hop===undefined)return 0;
+ const arrival=.06+hop*.14;
+ return clamp((t-arrival)/.42,0,1)*clamp((6-t)/1.7,0,1);
+}
+function vesselVisible(v,s){return s.showVessels&&(!s.isolateVessel||v.id===s.selectedVessel)&&s.regionVisibility?.[v.region]!==false;}
+
+return {partialPolyline,polylineAtFraction,vessels,vesselById,graph,vascularAccess,anatomyRegions,namedTargets,catheterRoute,catheterPolyline,fullPoints,vesselCenter,syntheticAneurysm,m1Occlusion,willisTarget,catheterTipInfo,selectiveContrastMap,contrastVesselPoints,contrastOpacity,selectiveContrastOpacity,vesselVisible};})();
+__modules["carm"]=(()=>{
+/* Parameterized educational mechanism. Fixed-radius rigid C rails, telescopic
+ * detector, fixed floor anchor and longitudinal ceiling carriage. Two-link
+ * universal-joint supports use explicit fixed link lengths (not OEM IK). */
+const {add,sub,scale,norm,cross,dot,dist,PARAMS,FLOOR,CEILING}=__modules["geometry"];
+const FLOOR_ANCHOR=[0,FLOOR+.07,-1.38];
+const RAILS=[[-.37,CEILING-.04,-1.35],[.37,CEILING-.04,-1.35]];
+const at=(g,v)=>add(g.isocenter,v);
+function twoLink(start,end,L,hint){
+ const d=dist(start,end),axis=norm(sub(end,start));
+ const v=norm(sub(hint,scale(axis,dot(hint,axis))));
+ const elbow=add(add(start,scale(axis,d/2)),scale(v,Math.sqrt(Math.max(0,L*L-d*d/4))));
+ return {points:[start,elbow,end],length:L,reachable:d<=2*L+1e-8};
+}
+function getCArmAssembly(g){
+ const R=PARAMS[g.plane].radius,out=g.plane==='A'?g.up:scale(g.right,-1);
+ const normal=norm(cross(g.beam,out));
+ const arc=Array.from({length:49},(_,i)=>{const t=i*Math.PI/48;return at(g,add(scale(g.beam,-R*Math.cos(t)),scale(out,R*Math.sin(t))));});
+ const crown=arc[24],sourceHousing=add(g.source,scale(g.beam,-.085)),detectorHousing=add(g.detector,scale(g.beam,.045));
+ const carriage=[0,CEILING-.13,g.isocenter[2]];
+ const shoulder=g.plane==='A'?[0,-.55,-1.38]:[0,1.40,g.isocenter[2]];
+ const support=twoLink(shoulder,crown,g.plane==='A'?.61:.42,g.plane==='A'?[0,0,-1]:[0,0,-1]);
+ const parts=[
+  {name:`Nguồn ${g.plane}`,center:sourceHousing,size:[.29,.30,.23]},
+  {name:`Collimator ${g.plane}`,center:add(g.source,scale(g.beam,.07)),size:[.19,.20,.10]},
+  {name:`Detector ${g.plane}`,center:detectorHousing,size:[.36,.42,.09]},
+ ];
+ return {plane:g.plane,arc,arc1:arc.map(p=>add(p,scale(normal,.048))),arc2:arc.map(p=>add(p,scale(normal,-.048))),
+   sourceHousing,detectorHousing,detectorFace:g.detector,collimator:parts[1].center,
+   sourceAnchor:arc[0],detectorAnchor:arc.at(-1),crown,radial:out,normal,axes:g.axes,
+   pedestal:[...FLOOR_ANCHOR],carriage,shoulder,support,parts:parts.map(p=>({...p,axes:g.axes})),
+   detectorSlide:[arc.at(-1),add(detectorHousing,scale(g.beam,.05))],
+   sourceMount:[arc[0],add(sourceHousing,scale(g.beam,-.11))]};
+}
+function tableAssembly(s){const t=s.table;
+ return {base:{center:[0,FLOOR+.06,1.08],size:[.62,.12,.72]},
+   column:{center:[0,(FLOOR+.12+(-.19+t[1]))/2,1.08],size:[.26,(-.19+t[1])-(FLOOR+.12),.40]},
+   top:{center:add([0,-.17,1.02],t),size:[.50,.065,1.72]},
+   headrest:{center:add([0,-.135,-.025],t),size:[.23,.045,.37]},
+   head:{center:add([0,.005,-.018],t),radii:[.085,.105,.12]},
+   body:{center:add([0,.005,.73],t),size:[.39,.27,1.20]}};
+}
+
+return {FLOOR_ANCHOR,RAILS,twoLink,getCArmAssembly,tableAssembly};})();
+__modules["collision"]=(()=>{
+const {getGeometry,add,sub,scale,dot,cross,norm,dist,clamp,FLOOR}=__modules["geometry"];
+const {getCArmAssembly,tableAssembly}=__modules["carm"];
+const I=[[1,0,0],[0,1,0],[0,0,1]];
+const local=(p,b)=>(b.axes||I).map(v=>dot(sub(p,b.center),v));
+function pointBoxDistance(p,b){const v=local(p,b);return Math.hypot(...v.map((x,i)=>Math.max(0,Math.abs(x)-b.size[i]/2)));}
+function boxesOverlap(a,b,pad=.004){
+ const A=a.axes||I,B=b.axes||I,T=sub(b.center,a.center);
+ for(const n of [...A,...B,...A.flatMap(x=>B.map(y=>cross(x,y)))]){
+  if(dot(n,n)<1e-10)continue;
+  const u=norm(n),ra=A.reduce((s,v,i)=>s+Math.abs(dot(v,u))*a.size[i]/2,0),rb=B.reduce((s,v,i)=>s+Math.abs(dot(v,u))*b.size[i]/2,0);
+  if(Math.abs(dot(T,u))>ra+rb+pad)return false;
+ }return true;
+}
+function segmentDistance(p1,q1,p2,q2){
+ const d1=sub(q1,p1),d2=sub(q2,p2),r=sub(p1,p2),a=dot(d1,d1),e=dot(d2,d2),f=dot(d2,r);let s,t;
+ if(a<=1e-12&&e<=1e-12)return dist(p1,p2);
+ if(a<=1e-12){s=0;t=clamp(f/e,0,1);}else{const c=dot(d1,r);if(e<=1e-12){t=0;s=clamp(-c/a,0,1);}else{const b=dot(d1,d2),den=a*e-b*b;s=den!==0?clamp((b*f-c*e)/den,0,1):0;t=(b*s+f)/e;if(t<0){t=0;s=clamp(-c/a,0,1);}else if(t>1){t=1;s=clamp((b-c)/a,0,1);}}}
+ return dist(add(p1,scale(d1,s)),add(p2,scale(d2,t)));
+}
+function capsuleBox(c,b){
+ const a=local(c.a,b),z=local(c.b,b);
+ if(a.some((v,i)=>Math.min(v,z[i])>b.size[i]/2+c.r+.004||Math.max(v,z[i])<-b.size[i]/2-c.r-.004))return false;
+ // squared distance to convex box along segment is convex
+ let lo=0,hi=1;const f=t=>pointBoxDistance(add(c.a,scale(sub(c.b,c.a),t)),b);
+ for(let i=0;i<22;i++){const l=(2*lo+hi)/3,r=(lo+2*hi)/3;if(f(l)<f(r))hi=r;else lo=l;}
+ return Math.min(f(0),f(1),f((lo+hi)/2))<c.r+.004;
+}
+const volumeCache=new Map();
+function equipmentVolumes(s,plane){const key=JSON.stringify([plane,s.aPrimary,s.aCran,s.aSid,s.bPrimary,s.bCran,s.bSid,s.bParkZ]);if(volumeCache.has(key))return volumeCache.get(key);const g=getGeometry(plane,s),m=getCArmAssembly(g),caps=[];
+ for(const rail of [m.arc1,m.arc2])for(let i=1;i<rail.length;i++)caps.push({a:rail[i-1],b:rail[i],r:.049,name:`Cung ${plane}`});
+ for(const p of m.support.points)caps.push({a:p,b:p,r:.09,name:`Khớp đỡ ${plane}`});
+ for(let i=1;i<m.support.points.length;i++)caps.push({a:m.support.points[i-1],b:m.support.points[i],r:.066,name:`Giá đỡ ${plane}`});
+ caps.push({a:m.detectorSlide[0],b:m.detectorSlide[1],r:.045,name:`Thanh trượt detector ${plane}`});
+ caps.push({a:m.sourceMount[0],b:m.sourceMount[1],r:.06,name:`Giá nguồn ${plane}`});
+ const result={g,m,boxes:m.parts.map(b=>b.name.startsWith('Detector')?{...b,size:[.36,.42,.115]}:b),caps};volumeCache.set(key,result);if(volumeCache.size>24)volumeCache.delete(volumeCache.keys().next().value);return result;
+}
+function collisionReason(s){
+ const E=['A','B'].map(p=>equipmentVolumes(s,p)),t=tableAssembly(s);
+ const obstacles=[{...t.top,name:'Mặt bàn'},{...t.headrest,name:'Đỡ đầu'},{...t.body,name:'Thân bệnh nhân'},{...t.base,name:'Đế bàn'},{...t.column,name:'Cột bàn'},
+  {center:[0,-.77,-1.38],size:[.29,.58,.34],name:'Trụ sàn A'},
+  {center:[0,1.58,s.bParkZ],size:[.24,.25,.24],name:'Giá treo cố định B'}];
+ for(const e of E){
+  if(!e.m.support.reachable)return `Giới hạn khớp đỡ ${e.g.plane}`;
+  for(const b of e.boxes){
+   const extent=b.axes.reduce((sum,a,i)=>sum+Math.abs(a[1])*b.size[i]/2,0);
+   if(b.center[1]-extent<FLOOR+.006)return `${b.name} ↔ sàn`;
+   if(pointBoxDistance(t.head.center,b)<.122)return `${b.name} ↔ đầu bệnh nhân`;
+   for(const o of obstacles)if(boxesOverlap(b,o))return `${b.name} ↔ ${o.name}`;
+  }
+  for(const c of e.caps){
+   if(Math.min(c.a[1],c.b[1])-c.r<FLOOR+.006)return `${c.name} ↔ sàn`;
+   if(segmentDistance(c.a,c.b,t.head.center,t.head.center)<c.r+.122)return `${c.name} ↔ đầu bệnh nhân`;
+   for(const o of obstacles){if(o.name===`Trụ sàn ${e.g.plane}`||o.name===`Giá treo cố định ${e.g.plane}`)continue;if(capsuleBox(c,o))return `${c.name} ↔ ${o.name}`;}
+  }
+ }
+ const [a,b]=E;
+ for(const x of a.boxes)for(const y of b.boxes)if(boxesOverlap(x,y))return `${x.name} ↔ ${y.name}`;
+ for(const x of a.caps)for(const y of b.caps)if(!x.a.some((v,i)=>Math.min(v,x.b[i])-x.r>Math.max(y.a[i],y.b[i])+y.r+.004||Math.max(v,x.b[i])+x.r<Math.min(y.a[i],y.b[i])-y.r-.004)&&segmentDistance(x.a,x.b,y.a,y.b)<x.r+y.r+.004)return `${x.name} ↔ ${y.name}`;
+ for(const [u,v] of [[a,b],[b,a]])for(const c of u.caps)for(const box of v.boxes)if(capsuleBox(c,box))return `${c.name} ↔ ${box.name}`;
+ return null;
+}
+const MOTION_KEYS=['aPrimary','aCran','bPrimary','bCran','aSid','bSid','bParkZ','table'];
+function interpolatePose(a,b,t){const o={...a};for(const k of MOTION_KEYS)o[k]=k==='table'?a[k].map((v,i)=>v+(b[k][i]-v)*t):a[k]+(b[k]-a[k])*t;return o;}
+function checkPath(from,to){let n=1;for(const k of MOTION_KEYS){const diff=k==='table'?dist(from[k],to[k]):Math.abs(from[k]-to[k]);n=Math.max(n,Math.ceil(diff/(['aPrimary','aCran','bPrimary','bCran'].includes(k)?1:.006)));}
+ for(let i=1;i<=n;i++){const reason=collisionReason(interpolatePose(from,to,i/n));if(reason)return {reason,fraction:i/n,samples:n};}return null;
+}
+
+return {pointBoxDistance,boxesOverlap,segmentDistance,equipmentVolumes,collisionReason,MOTION_KEYS,interpolatePose,checkPath};})();
+__modules["state"]=(()=>{
+const {getGeometry,clamp,geometrySignature,dist}=__modules["geometry"];
+const {collisionReason,checkPath,interpolatePose,MOTION_KEYS}=__modules["collision"];
+const {vesselCenter}=__modules["anatomy"];
+const initial=()=>({
+ aPrimary:0,aCran:0,bPrimary:90,bCran:0,aSid:1.20,bSid:1.25,aFov:32,bFov:32,bParkZ:0,table:[0,0,0],
+ camera:{yaw:.86,pitch:.38,distance:4.65,target:[0,.22,.05]},
+ regionVisibility:{},isolateVessel:false,anatomyRegion:'all',tissueOpacity:.16,vesselScale:1,catheterAccess:'femoral-right',selectedVessel:'m1--1',catheterTarget:'m1--1',catheterProgress:.88,caseId:1,
+ showPatient:true,showSkull:true,showVessels:true,showCatheter:true,showBeams:true,showCone:false,showLabels:true,
+ showIsocenter:true,overlay3d:false,view:'preview',mode:'native',zoom:1,inverted:false,collimation:1,
+ planeSelected:'Both',syncAngles:false,fluoroscopy:false,fluoroSeconds:0,acquisitions:0,
+ exposures:{A:0,B:0},fluoroFrames:{A:0,B:0},doseIndex:0,
+ contrastFrame:0,contrastPlaying:false,playbackSpeed:1,contrastDuration:6,
+ holds:{A:null,B:null},masks:{A:null,B:null},roadmaps:{A:null,B:null},roadmap:false,
+ desiredPose:null,liveControl:false,emergencyStop:false,moving:false,motionLabel:'Sẵn sàng',collision:'',notice:'',
+ lesson:0,lessonBaseline:null,completed:[],actions:[],focus:'lab',revision:0
+});
+const limits={aPrimary:[-65,65],aCran:[-28,28],bPrimary:[55,125],bCran:[-25,25],aSid:[1.12,1.45],bSid:[1.16,1.50],bParkZ:[-2.15,0]};
+const displayKeys=new Set(['regionVisibility','isolateVessel','anatomyRegion','tissueOpacity','vesselScale','catheterAccess','camera','selectedVessel','catheterTarget','catheterProgress','caseId','showPatient','showSkull','showVessels','showCatheter','showBeams','showCone','showLabels','showIsocenter','overlay3d','view','mode','zoom','inverted','collimation','aFov','bFov','planeSelected','syncAngles','playbackSpeed','contrastFrame','focus','lesson','lessonBaseline']);
+const derive=s=>({...s,planes:{A:getGeometry('A',s),B:getGeometry('B',s)}});
+function freeze(o){if(o&&typeof o==='object'&&!Object.isFrozen(o)){Object.freeze(o);Object.values(o).forEach(freeze);}return o;}
+function createStore(){
+ let data=freeze(derive(initial())),queue=[],motion=null,live=null,frameClock=0,recordId=0;
+ const listeners=new Set(),events=new Set();
+ const emit=(type,planes,extra={})=>events.forEach(f=>f({type,planes,state:data,...extra}));
+ const update=patch=>{data=freeze(derive({...data,...patch,revision:data.revision+1}));listeners.forEach(f=>f(data));};
+ const note=notice=>{update({notice});return false;};
+ const activePlanes=()=>data.planeSelected==='Both'?['A','B']:[data.planeSelected];
+ const canExpose=()=>!data.emergencyStop&&!data.moving&&(!activePlanes().includes('B')||Math.abs(data.bParkZ)<.001);
+ function validate(pose){for(const k of Object.keys(limits)){if(!Number.isFinite(pose[k])||pose[k]<limits[k][0]||pose[k]>limits[k][1])return `${k}: ngoài giới hạn mô phỏng`;}
+  if(!Array.isArray(pose.table)||pose.table.length!==3||pose.table.some((n,i)=>!Number.isFinite(n)||Math.abs(n)>[.20,.12,.27][i]))return 'Bàn ngoài hành trình mô phỏng';return null;}
+ function recordAction(name){update({actions:[...data.actions.slice(-79),name]});}
+ function makeRecord(plane,type){return {id:++recordId,type,signature:geometrySignature(data,plane),contrastFrame:data.contrastFrame,selectedVessel:data.selectedVessel,geometry:{primary:data.planes[plane].primary,secondary:data.planes[plane].secondary,sid:data.planes[plane].sid,fov:data.planes[plane].fov},table:[...data.table],mode:data.mode};}
+ function expose(kind){if(!canExpose())return note(data.emergencyStop?'E-STOP: đang khóa phát tia.':data.moving?'Chờ chuyển động hoàn tất.':'Plane B đang đỗ: chọn Plane A hoặc đưa B về Neuro.');
+  const planes=activePlanes(),holds={...data.holds},exposures={...data.exposures},frames={...data.fluoroFrames};
+  for(const p of planes){holds[p]=makeRecord(p,kind);if(kind==='fluoro')frames[p]++;else exposures[p]++;}
+  update({holds,exposures,fluoroFrames:frames,view:'acquired',acquisitions:data.acquisitions+(kind==='acquire'?1:0),doseIndex:data.doseIndex+planes.length*(kind==='fluoro'?.06:3)});
+  emit('capture',planes,{kind});if(kind==='acquire')recordAction('acquire:'+planes.join(''));return true;
+ }
+ function beginNext(){if(!queue.length){motion=null;update({moving:false,motionLabel:Math.abs(data.bParkZ)>2?'B đã đỗ':'Sẵn sàng'});return;}
+  const item=queue.shift(),from=data,to={...data,...item.patch};let duration=.30;
+  for(const k of MOTION_KEYS){const delta=k==='table'?dist(from[k],to[k]):Math.abs(from[k]-to[k]);duration=Math.max(duration,delta/(['aPrimary','aCran','bPrimary','bCran'].includes(k)?22:k==='bParkZ'?.65:.14));}
+  motion={from,to,elapsed:0,duration};update({moving:true,motionLabel:item.label,fluoroscopy:false,contrastPlaying:false});
+ }
+ function moveSequence(steps,label){if(data.emergencyStop)return note('E-STOP: đang khóa mọi chuyển động.');
+  let start=data;const cleaned=[];
+  for(const step of steps){const patch={};for(const k of MOTION_KEYS)if(k in step)patch[k]=step[k];const to={...start,...patch},invalid=validate(to);if(invalid)return note(invalid);
+   const hit=checkPath(start,to);if(hit){update({collision:hit.reason,notice:'CHẶN: '+hit.reason+' trên đường chuyển động.'});return false;}
+   if(MOTION_KEYS.some(k=>JSON.stringify(start[k])!==JSON.stringify(to[k])))cleaned.push({patch,label});start=to;
+  }
+  queue=cleaned;motion=null;live=null;update({desiredPose:null,liveControl:false,collision:'',notice:label,fluoroscopy:false});recordAction(label);beginNext();return true;
+ }
+ const poseOf=s=>Object.fromEntries(MOTION_KEYS.map(k=>[k,k==='table'?[...s.table]:s[k]]));
+ const axes=['aPrimary','aCran','bPrimary','bCran','aSid','bSid','bParkZ','tx','ty','tz'];
+ const values=s=>[s.aPrimary,s.aCran,s.bPrimary,s.bCran,s.aSid,s.bSid,s.bParkZ,...s.table];
+ function follow(dt){
+  if(!live||data.emergencyStop||dt<=0)return;
+  const current=values(data),target=values(live.target),next=[...current];let settled=true;
+  if(!data.moving&&current.every((x,i)=>Math.abs(x-target[i])<1e-8)&&live.velocity.every(v=>Math.abs(v)<1e-8)){if(!live.open){live=null;update({liveControl:false,desiredPose:null});}return;}
+  for(let i=0;i<axes.length;i++){
+   const maxSpeed=i<4?22:i===6?.65:.14,accel=maxSpeed*6,error=target[i]-current[i];
+   // Braking distance bounds desired speed. Velocity survives incoming targets.
+   const wanted=Math.sign(error)*Math.min(maxSpeed,Math.sqrt(2*accel*Math.abs(error)));
+   live.velocity[i]+=clamp(wanted-live.velocity[i],-accel*dt,accel*dt);
+   const step=live.velocity[i]*dt;
+   if(Math.sign(step)===Math.sign(error)&&Math.abs(step)>=Math.abs(error)){next[i]=target[i];live.velocity[i]=0;}
+   else next[i]+=step;
+   if(Math.abs(target[i]-next[i])>1e-8||Math.abs(live.velocity[i])>1e-8)settled=false;
+  }
+  const patch=Object.fromEntries(axes.slice(0,7).map((k,i)=>[k,next[i]]));patch.table=next.slice(7);
+  const invalid=validate({...data,...patch}),hit=invalid||checkPath(data,{...data,...patch})?.reason;
+  if(hit){live=null;queue=[];motion=null;update({moving:false,liveControl:false,desiredPose:null,collision:hit,motionLabel:'Dừng tại tư thế an toàn',notice:'CHẶN: '+hit});emit('liveBlocked',[],{reason:hit});return;}
+  update({...patch,moving:!settled,liveControl:!settled||live.open,desiredPose:poseOf(live.target),collision:'',motionLabel:settled?'Sẵn sàng':'Đang bám điều khiển'});
+  if(settled&&!live.open){live=null;update({liveControl:false,desiredPose:null});}
+ }
+ const api={
+ get:()=>data,
+ liveTarget(patch){
+  if(data.emergencyStop)return note('E-STOP: đang khóa mọi chuyển động.');
+  const previous=live?.target||data,allowed=Object.fromEntries(Object.entries(patch).filter(([k])=>MOTION_KEYS.includes(k)));
+  if(data.syncAngles)for(const [a,b]of [['aPrimary','bPrimary'],['aCran','bCran']]){
+   if(a in allowed&&!(b in allowed))allowed[b]=previous[b]+allowed[a]-previous[a];
+   if(b in allowed&&!(a in allowed))allowed[a]=previous[a]+allowed[b]-previous[b];
+  }
+  const target={...poseOf(previous),...allowed},invalid=validate(target);if(invalid)return note(invalid);
+  if(!live)live={target,velocity:Array(10).fill(0),open:true};else live.target=target;
+  queue=[];motion=null;update({desiredPose:poseOf(target),liveControl:true,moving:true,fluoroscopy:false,contrastPlaying:false,collision:'',motionLabel:'Đang bám điều khiển'});return true;
+ },
+ commitLive(){if(live)live.open=false;},
+ cancelLive(reason='Đã hủy điều khiển khi mất tương tác'){
+  if(!live)return false;live=null;queue=[];motion=null;update({desiredPose:null,liveControl:false,moving:false,motionLabel:'Đã dừng',notice:reason});return true;
+ },subscribe(fn){listeners.add(fn);return()=>listeners.delete(fn);},onEvent(fn){events.add(fn);return()=>events.delete(fn);},notify:note,
+ set(patch){
+  if(Object.keys(patch).some(k=>MOTION_KEYS.includes(k)))return api.move(patch);
+  if(Object.keys(patch).some(k=>!displayKeys.has(k)))return false;
+  if(data.emergencyStop&&Object.keys(patch).some(k=>['aFov','bFov','collimation','catheterProgress','catheterTarget','catheterAccess'].includes(k)))return note('E-STOP: điều khiển này đang khóa.');
+  if('planeSelected'in patch&&(data.fluoroscopy||data.moving))return note('Ngắt chiếu trước khi đổi plane.');
+  if('contrastFrame'in patch)patch={...patch,contrastFrame:clamp(patch.contrastFrame,0,6)};
+  if('aFov'in patch)patch={...patch,aFov:clamp(patch.aFov,20,32)};if('bFov'in patch)patch={...patch,bFov:clamp(patch.bFov,20,32)};
+  if('collimation'in patch)patch={...patch,collimation:clamp(patch.collimation,.45,1)};
+  if('caseId'in patch){api.stopFluoro();emit('clear',['A','B']);update({...patch,holds:{A:null,B:null},masks:{A:null,B:null},roadmaps:{A:null,B:null},roadmap:false,contrastFrame:0,contrastPlaying:false,view:'preview'});return true;}
+  update(patch);return true;
+ },
+ move(patch){const allowed=Object.fromEntries(Object.entries(patch).filter(([k])=>MOTION_KEYS.includes(k)));
+  if(data.syncAngles){if('aPrimary'in allowed&&!('bPrimary'in allowed))allowed.bPrimary=data.bPrimary+allowed.aPrimary-data.aPrimary;if('bPrimary'in allowed&&!('aPrimary'in allowed))allowed.aPrimary=data.aPrimary+allowed.bPrimary-data.bPrimary;
+   if('aCran'in allowed&&!('bCran'in allowed))allowed.bCran=data.bCran+allowed.aCran-data.aCran;if('bCran'in allowed&&!('aCran'in allowed))allowed.aCran=data.aCran+allowed.bCran-data.bCran;}
+  return moveSequence([allowed],'Đang di chuyển');
+ },
+ preset(name){
+  const neutral={aPrimary:0,aCran:0,bPrimary:90,bCran:0};
+  if(name==='park')return moveSequence([{bSid:1.50},{bPrimary:90,bCran:0},{bParkZ:-2.15}], 'Park B · lùi về phía đầu');
+  if(name==='access')return moveSequence([{bSid:1.50},{bPrimary:90,bCran:0},{bParkZ:-2.15},{aSid:1.45,aPrimary:0,aCran:0}], 'Access · mở vùng tiếp cận');
+  if(name==='neuro')return moveSequence([{aSid:1.45,bSid:1.50},{...neutral},{table:[0,0,0]},{bParkZ:0},{aSid:1.20,bSid:1.25}], 'Neuro · hai bình diện');
+  if(name==='lao')return moveSequence([{aPrimary:20,aCran:0}], 'A · LAO 20°');
+  if(name==='rao')return moveSequence([{aPrimary:-20,aCran:0}], 'A · RAO 20°');
+  if(name==='table')return moveSequence([{table:[0,0,0]}],'Bàn về mục tiêu Willis');return false;
+ },
+ centerTarget(){return api.move({table:vesselCenter(data.selectedVessel).map(v=>-v)});},
+ startFluoro(){if(!canExpose())return expose('fluoro');update({fluoroscopy:true,view:'acquired'});frameClock=0;return expose('fluoro');},
+ stopFluoro(){if(data.fluoroscopy)update({fluoroscopy:false,notice:'LIH · giữ nguyên ảnh cuối đã thu.'});},
+ acquire(){return expose('acquire');},
+ mask(){if(!canExpose())return note('Không thể thu mask khi E-STOP, đang di chuyển hoặc B đang đỗ.');
+  const planes=activePlanes(),masks={...data.masks},exposures={...data.exposures};
+  for(const p of planes){masks[p]=makeRecord(p,'mask');exposures[p]++;}
+  update({masks,exposures,doseIndex:data.doseIndex+planes.length*3,notice:'Đã thu mask nền tổng hợp (không thuốc).'});emit('mask',planes);recordAction('mask');return true;
+ },
+ clearMask(){update({masks:{A:null,B:null},notice:'Đã xóa mask A/B.'});emit('clearMask',['A','B']);},
+ inject(){if(!canExpose())return note('Chưa thể bắt đầu chuỗi: kiểm tra E-STOP, chuyển động và Plane B.');
+  update({contrastFrame:0,contrastPlaying:false});if(!api.mask())return false;update({mode:'dsa',contrastPlaying:true,fluoroscopy:true,view:'acquired',notice:'Chuỗi tổng hợp: mask → thuốc → trừ ảnh.'});frameClock=0;return expose('fluoro');
+ },
+ replay(){update({contrastFrame:0,contrastPlaying:true,fluoroscopy:false,view:'preview',notice:'Phát lại mô hình thuốc · không phát tia, không thu ảnh mới.'});},
+ pause(){update({contrastPlaying:false,fluoroscopy:false,notice:'Đã dừng chuỗi · giữ ảnh thu gần nhất.'});},
+ roadmap(){if(data.roadmap){update({roadmap:false});return true;}const planes=activePlanes(),maps={...data.roadmaps};
+  for(const p of planes){const h=data.holds[p];if(!h||(h.contrastFrame<.5||h.contrastFrame>5.4)||h.signature!==geometrySignature(data,p))return note('Thu ảnh có thuốc ở hình học hiện tại trước khi lưu roadmap 2D.');maps[p]={...h};}
+  update({roadmaps:maps,roadmap:true,notice:'Đã lưu raster roadmap 2D; đổi hình học sẽ mất đăng ký.'});emit('roadmap',planes);recordAction('roadmap');return true;
+ },
+ emergency(){const on=!data.emergencyStop;queue=[];motion=null;live=null;update({desiredPose:null,liveControl:false,emergencyStop:on,moving:false,fluoroscopy:false,contrastPlaying:false,motionLabel:on?'E-STOP':'Đã mở khóa',notice:on?'E-STOP · khóa chuyển động và phát tia.':'Đã mở khóa mô phỏng.'});},
+ reset(){if(data.emergencyStop)return note('Mở E-STOP trước khi reset.');queue=[];motion=null;live=null;frameClock=0;recordId=0;data=freeze(derive(initial()));emit('clear',['A','B']);listeners.forEach(f=>f(data));return true;},
+ complete(id){if(!data.completed.includes(id))update({completed:[...data.completed,id]});},action:recordAction,
+ tick(dt){dt=clamp(dt,0,.1);
+  if(live)follow(dt);
+  if(motion&&!data.emergencyStop){motion.elapsed+=dt;const f=clamp(motion.elapsed/motion.duration,0,1),t=f*f*(3-2*f);const pose=interpolatePose(motion.from,motion.to,t);update(Object.fromEntries(MOTION_KEYS.map(k=>[k,pose[k]])));if(f>=1)beginNext();}
+  if(data.contrastPlaying){const n=Math.min(6,data.contrastFrame+dt*data.playbackSpeed);update({contrastFrame:n});if(n>=6)update({contrastPlaying:false,fluoroscopy:false});}
+  if(data.fluoroscopy&&!data.emergencyStop){update({fluoroSeconds:data.fluoroSeconds+dt});frameClock+=dt;if(frameClock>=1/8){frameClock=0;expose('fluoro');}}
+ }
+ };return api;
+}
+const store=createStore();
+const tick=dt=>store.tick(dt);
+
+return {initial,createStore,store,tick};})();
+__modules["patient-scene"]=(()=>{
+const {vessels,catheterPolyline,syntheticAneurysm,vesselVisible}=__modules["anatomy"];
+const regionColors={brain:[.97,.31,.28,1],neck:[1,.48,.28,1],arch:[.90,.20,.25,1],'arm-right':[.98,.42,.39,1],'arm-left':[.98,.42,.39,1],pelvis:[.91,.32,.43,1]};
+function patientKey(s){return JSON.stringify([s.showPatient,s.showSkull,s.showVessels,s.showCatheter,s.selectedVessel,s.isolateVessel,s.regionVisibility,s.tissueOpacity,s.vesselScale,s.caseId,s.catheterTarget,s.catheterAccess,s.catheterProgress]);}
+let cacheKey='',cache=[];
+function patientScene(s){const key=patientKey(s);if(key===cacheKey)return cache;
+ const list=[],sphere=(center,radii,color)=>list.push({kind:'sphere',center,radii,color,patient:true}),tube=(points,r,color,radii)=>list.push({kind:'tube',points,r,color,radii,patient:true});
+ const tissue=[.50,.71,.74,s.tissueOpacity],bone=[.77,.82,.77,Math.min(.34,s.tissueOpacity+ .12)];
+ if(s.showPatient){
+  sphere([0,.005,-.018],[.087,.112,.12],s.showSkull?bone:[.80,.65,.55,.85]);
+  sphere([0,-.006,.145],[.048,.05,.08],tissue);sphere([0,-.012,.425],[.174,.11,.22],tissue);sphere([0,-.012,.67],[.147,.1,.16],tissue);sphere([0,-.012,.862],[.15,.1,.13],tissue);
+  for(const sign of [-1,1]){
+   sphere([sign*.093,-.018,1.124],[.076,.084,.18],tissue);sphere([sign*.09,-.018,1.49],[.058,.068,.23],tissue);
+   sphere([sign*.196,-.002,.417],[.038,.041,.145],tissue);sphere([sign*.239,.006,.69],[.034,.034,.13],tissue);sphere([sign*.256,.012,.858],[.039,.024,.056],tissue);
+   sphere([sign*.037,-.012,-.045],[.043,.077,.066],[.70,.65,.78,s.tissueOpacity*.5]);
+   // Clavicle, first rib, arm bones, pelvis ring: schematic landmarks only.
+   tube([[sign*.013,.04,.241],[sign*.065,.035,.244],[sign*.115,.018,.26]],.004,bone);
+   tube([[sign*.022,-.025,.26],[sign*.081,-.015,.274],[sign*.108,.02,.29],[sign*.025,.065,.29]],.003,bone);
+   tube([[sign*.19,-.005,.32],[sign*.213,-.006,.55]],.006,bone);
+   tube([[sign*.227,.002,.57],[sign*.267,.006,.803]],.004,bone);tube([[sign*.211,-.004,.57],[sign*.236,.003,.803]],.004,bone);
+   tube([[sign*.04,-.035,.82],[sign*.13,-.025,.84],[sign*.12,.029,.91],[sign*.01,.045,.956]],.006,bone);
+   // Same craniocaudal level as the EIA/CFA junction, 10 mm ANTERIOR.
+   // Synthetic landmark clearance, not a patient measurement; artery passes behind it.
+   tube([[sign*.125,.050,.930],[sign*.076,.038,.949],[sign*.007,.021,.976]],.0018,[.75,.83,.58,.65]);
+   list.at(-1).landmark=`inguinal-${sign}`;
+   // Inferior teres-major level: schematic band, not a muscle reconstruction.
+   tube([[sign*.173,.010,.360],[sign*.192,.010,.360],[sign*.215,.010,.360]],.0018,[.75,.83,.58,.55]);
+  }
+  sphere([0,-.045,.016],[.017,.018,.035],[.62,.71,.77,.25]);sphere([0,-.062,.04],[.052,.031,.029],[.62,.71,.77,.20]);
+  for(let i=0;i<7;i++)sphere([0,-.046,.068+i*.023],[.017,.014,.008],bone);
+  tube([[0,-.045,.23],[0,-.055,.55],[0,-.056,.82]],.009,bone);
+ }
+ if(s.showVessels)for(const v of vessels)if(vesselVisible(v,s)){
+  const factor=s.vesselScale||1;tube(v.points,v.radius*factor,s.selectedVessel===v.id?[1,.77,.28,1]:regionColors[v.region],v.radii.map(x=>x*factor));
+ }
+ if(s.caseId===3)sphere(syntheticAneurysm(),[.004,.005,.004],[1,.67,.26,1]);
+ if(s.showCatheter){const p=catheterPolyline(s.catheterTarget,s.catheterProgress,[0,0,0],s.catheterAccess);if(p.length){tube(p,.00065,[1,.96,.82,1]);sphere(p.at(-1),[.0015,.0015,.0015],[1,.77,.28,1]);}}
+ cacheKey=key;cache=list;return list;
+}
+
+return {regionColors,patientKey,patientScene};})();
+__modules["scene"]=(()=>{
+const {patientScene,patientKey}=__modules["patient-scene"];
+/* Shared primitive scene consumed by BOTH renderers. No renderer owns geometry. */
+const {add,scale,FLOOR,CEILING,ISO}=__modules["geometry"];
+const {getCArmAssembly,tableAssembly,RAILS}=__modules["carm"];
+const {vessels,fullPoints,catheterPolyline,syntheticAneurysm,vesselCenter}=__modules["anatomy"];
+const colors={white:[.89,.93,.96,1],gray:[.52,.63,.70,1],dark:[.10,.19,.25,1],blue:[.24,.68,.91,1],mint:[.31,.83,.75,1],gold:[1,.67,.26,1]};
+function sceneKey(s){return JSON.stringify([s.focus,patientKey(s),s.aPrimary,s.aCran,s.bPrimary,s.bCran,s.aSid,s.bSid,s.bParkZ,s.table,s.selectedVessel,s.caseId,s.catheterProgress,s.catheterTarget,s.showVessels,s.showPatient,s.showSkull,s.showCatheter,s.showBeams,s.showCone,s.showIsocenter,s.aFov,s.bFov,s.collimation]);}
+function buildScene(s){const list=[];if(s.focus==='anatomy')return patientScene(s).map(o=>({...o,offset:s.table}));
+ const box=(center,size,color,axes)=>list.push({kind:'box',center,size,color,axes});
+ const tube=(points,r,color)=>list.push({kind:'tube',points,r,color});
+ const sphere=(center,radii,color)=>list.push({kind:'sphere',center,radii,color});
+ const quad=(points,color)=>list.push({kind:'quad',points,color});
+ box([0,FLOOR-.045,.15],[6.5,.09,7], [.10,.17,.23,1]);
+ list.at(-1).renderLayer='floor';
+ for(let x=-3;x<=3;x+=.5)tube([[x,FLOOR+.002,-3.3],[x,FLOOR+.002,3.5]],.0018,[.21,.32,.40,1]);
+ for(let z=-3;z<=3.5;z+=.5)tube([[-3.2,FLOOR+.002,z],[3.2,FLOOR+.002,z]],.0018,[.21,.32,.40,1]);
+ for(const primitive of list.slice(1))primitive.renderLayer='floor-grid';
+ // No ceiling slab: rail positions remain visible from above.
+ for(const c of RAILS){box(c,[.095,.095,4.5],colors.gray);box(add(c,[0,.047,0]),[.19,.025,4.5],colors.white);}
+ const table=tableAssembly(s);
+ box(table.base.center,table.base.size,colors.white);
+ box(table.column.center,table.column.size,colors.gray);
+ box(table.top.center,table.top.size,[.19,.29,.34,1]);
+ box(add(table.top.center,[0,.043,0]),[.49,.026,1.70],[.34,.47,.53,1]);
+ box(table.headrest.center,table.headrest.size,[.33,.47,.52,1]);
+ for(const plane of ['A','B']){
+  const g=s.planes[plane],m=getCArmAssembly(g),col=plane==='A'?colors.blue:colors.mint;
+  tube(m.arc1,.049,colors.white);tube(m.arc2,.049,colors.gray);
+  for(const i of [2,10,20,30,40,46])tube([m.arc1[i],m.arc2[i]],.031,colors.gray);
+  tube(m.support.points,.066,colors.white);for(const p of m.support.points)sphere(p,[.09,.09,.09],colors.gray);
+  tube(m.sourceMount,.048,colors.white);
+  // A long outer track with a sliding inner rod: fixed C rail does not deform with SID.
+  tube(m.detectorSlide,.032,colors.gray);
+  tube([m.detectorSlide[0],add(m.detectorSlide[0],scale(g.beam,-.20))],.051,colors.white);
+  box(m.sourceHousing,[.29,.30,.23],colors.white,m.axes);
+  box(add(m.sourceHousing,scale(g.beam,-.12)),[.24,.25,.018],colors.gold,m.axes);
+  box(m.collimator,[.19,.20,.10],colors.gray,m.axes);
+  box(add(m.collimator,scale(g.beam,.055)),[.145,.15,.016],colors.dark,m.axes);
+  box(m.detectorHousing,[.36,.42,.09],colors.white,m.axes);
+  box(add(g.detector,scale(g.beam,-.004)),[.32,.38,.012],colors.dark,m.axes);
+  box(add(add(g.detector,scale(g.up,-.20)),scale(g.beam,-.011)),[.32,.020,.017],col,m.axes);
+  box(m.crown,[.23,.18,.17],colors.white,m.axes);
+  if(plane==='A'){
+   box(m.pedestal,[.55,.14,.62],colors.white);
+   box([0,-.79,-1.38],[.27,.51,.32],colors.gray);
+   sphere(m.shoulder,[.12,.12,.12],colors.white);
+  }else{
+   box(m.carriage,[.85,.15,.42],colors.white);
+   box(add(m.carriage,[0,-.17,0]),[.22,.22,.25],colors.gray);
+  }
+  if(!g.parked&&s.showBeams)tube([g.source,g.detector],.0026,[...col.slice(0,3),.68]);
+  if(!g.parked&&s.showCone){
+   const f=g.fov*s.collimation/2;
+   const corners=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([x,y])=>add(g.detector,add(scale(g.right,x*f),scale(g.up,y*f))));
+   for(let i=0;i<4;i++){quad([g.source,corners[i],corners[(i+1)%4],g.source],[...col.slice(0,3),.065]);tube([g.source,corners[i]],.001,[...col.slice(0,3),.34]);}
+  }
+ }
+ if(s.showIsocenter){for(const v of [[.032,0,0],[0,.032,0],[0,0,.032]])tube([scale(v,-1),v],.0015,[.97,.83,.30,1]);sphere(ISO,[.003,.003,.003],colors.gold);}
+ // A small console outside the head and central beam area.
+ box([1.75,.35,.95],[.78,.48,.07],colors.dark);
+ box([1.75,.35,.908],[.71,.40,.012],[.10,.33,.41,1]);
+ tube([[1.75,FLOOR+.05,1],[1.75,.35,1]],.035,colors.gray);
+ box([1.75,FLOOR+.03,1],[.44,.05,.39],colors.gray);
+ return [...list,...patientScene(s).map(o=>({...o,offset:s.table}))];
+}
+
+return {colors,sceneKey,buildScene};})();
+__modules["renderer"]=(()=>{
+const {patientKey}=__modules["patient-scene"];
+const {add,sub,scale,cross,norm,lookAt,dist,cameraEye}=__modules["geometry"];
+const {buildScene,sceneKey}=__modules["scene"];
+const VS=`#version 300 es
+precision highp float;
+in vec3 pos;in vec3 normal;in vec4 col;
+uniform vec3 eye,vr,vu,vf,offset;uniform float fov,aspect;
+out vec3 vNorm;out vec4 vCol;out float depth;
+void main(){vec3 a=pos+offset-eye;float z=dot(a,vf);depth=z;float f=1.0/tan(radians(fov)*.5);gl_Position=vec4(dot(a,vr)*f/aspect,dot(a,vu)*f,(70.1/69.9)*z-(14.0/69.9),z);vNorm=normal;vCol=col;}`;
+const FS=`#version 300 es
+precision highp float;in vec3 vNorm;in vec4 vCol;in float depth;
+out vec4 frag;
+void main(){if(depth<=.10)discard;float diffuse=abs(dot(normalize(vNorm),normalize(vec3(.48,.83,1.0))));float shade=.48+.52*diffuse;frag=vec4(vCol.rgb*shade,vCol.a);}`;
+const palette={steel:[.88,.92,.95,1],steel2:[.63,.73,.80,1],panel:[.19,.28,.36,1],xray:[.34,.75,.97,1],source:[.96,.96,.92,1],floor:[.087,.139,.21,1],wall:[.13,.20,.28,1],table:[.72,.83,.88,1],blanket:[.27,.42,.54,1],skin:[.78,.66,.59,1],vessel:[.89,.38,.36,1],selected:[1,.79,.33,1],wire:[.92,.96,.99,1]};
+class Builder{
+ constructor(){this.opaque=[];this.transparent=[];}
+ tri(a,b,c,color){const n=norm(cross(sub(b,a),sub(c,a)));const dest=color[3]===1?this.opaque:this.transparent;for(const p of [a,b,c])dest.push(...p,...n,...color);}
+ quad(a,b,c,d,color){this.tri(a,b,c,color);this.tri(a,c,d,color);}
+ box(center,sz,color,axes=[[1,0,0],[0,1,0],[0,0,1]]){
+  const [x,y,z]=axes.map((a,i)=>scale(a,sz[i]*.5));
+  const v=(sx,sy,sz0)=>add(center,add(add(scale(x,sx),scale(y,sy)),scale(z,sz0)));
+  const a=v(-1,-1,-1),b=v(1,-1,-1),c=v(1,1,-1),d=v(-1,1,-1);
+  const e=v(-1,-1,1),f=v(1,-1,1),g=v(1,1,1),h=v(-1,1,1);
+  for(const q of [[a,d,c,b],[e,f,g,h],[a,b,f,e],[d,h,g,c],[a,e,h,d],[b,c,g,f]])this.quad(...q,color);
+ }
+ tube(pts,r,color,sides=8,radii){
+  if(pts.length<2)return;let previous=[0,1,0];const rings=pts.map((p,i)=>{
+   const axis=norm(sub(pts[Math.min(pts.length-1,i+1)],pts[Math.max(0,i-1)]));
+   let t=sub(previous,scale(axis,previous.reduce((v,x,k)=>v+x*axis[k],0)));
+   if(Math.hypot(...t)<.001)t=cross(axis,Math.abs(axis[1])<.85?[0,1,0]:[1,0,0]);
+   t=norm(t);previous=t;const u=norm(cross(axis,t)),radius=radii?.[i]??r;
+   return Array.from({length:sides},(_,j)=>add(p,add(scale(t,Math.cos(j*2*Math.PI/sides)*radius),scale(u,Math.sin(j*2*Math.PI/sides)*radius))));
+  });
+  for(let i=1;i<rings.length;i++)for(let j=0;j<sides;j++){const k=(j+1)%sides;this.quad(rings[i-1][j],rings[i-1][k],rings[i][k],rings[i][j],color);}
+ }
+ sphere(center,radii,color,lat=9,lon=15){for(let i=0;i<lat;i++)for(let j=0;j<lon;j++){
+  const point=(t,p)=>add(center,[radii[0]*Math.sin(t)*Math.cos(p),radii[1]*Math.cos(t),radii[2]*Math.sin(t)*Math.sin(p)]);
+  const t0=i*Math.PI/lat,t1=(i+1)*Math.PI/lat,p0=j*2*Math.PI/lon,p1=(j+1)*2*Math.PI/lon;
+  this.quad(point(t0,p0),point(t0,p1),point(t1,p1),point(t1,p0),color);
+ }}
+}
+function compile(gl,type,src){const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh;}
+class LabRenderer{
+ constructor(canvas){this.canvas=canvas;const gl=this.gl=canvas.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});if(!gl)throw Error('WebGL2 unavailable');
+ const p=this.program=gl.createProgram();gl.attachShader(p,compile(gl,gl.VERTEX_SHADER,VS));gl.attachShader(p,compile(gl,gl.FRAGMENT_SHADER,FS));gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+ this.vao=gl.createVertexArray();gl.bindVertexArray(this.vao);this.buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,this.buffer);
+ for(const [name,size,offset] of [['pos',3,0],['normal',3,3],['col',4,6]]){const l=gl.getAttribLocation(p,name);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,size,gl.FLOAT,false,40,offset*4);}
+ this.u=Object.fromEntries(['eye','vr','vu','vf','fov','aspect','offset'].map(k=>[k,gl.getUniformLocation(p,k)]));this.key='';this.patientKey='';this.patientBuffer=gl.createBuffer();this.frames=0;
+ }
+ render(s){const gl=this.gl,c=this.canvas,dpr=Math.min(devicePixelRatio||1,2),w=Math.max(1,Math.round(c.clientWidth*dpr)),h=Math.max(1,Math.round(c.clientHeight*dpr));if(c.width!==w||c.height!==h){c.width=w;c.height=h;}
+ const key=sceneKey(s);gl.bindVertexArray(this.vao);
+ const pkey=patientKey(s),scene=key!==this.key||pkey!==this.patientKey?buildScene(s):null;
+ const upload=(items,buffer)=>{const b=new Builder();for(const o of items){
+  if(o.kind==='box')b.box(o.center,o.size,o.color,o.axes);if(o.kind==='tube')b.tube(o.points,o.r,o.color,8,o.radii);
+  if(o.kind==='sphere')b.sphere(o.center,o.radii,o.color,8,12);if(o.kind==='quad')b.quad(...o.points,o.color);
+ }gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([...b.opaque,...b.transparent]),gl.DYNAMIC_DRAW);return [b.opaque.length/10,b.transparent.length/10];};
+ if(key!==this.key){[this.opaqueCount,this.transparentCount]=upload(scene.filter(o=>!o.patient),this.buffer);this.key=key;}
+ if(pkey!==this.patientKey){[this.patientOpaque,this.patientTransparent]=upload(scene.filter(o=>o.patient),this.patientBuffer);this.patientKey=pkey;}
+
+ gl.viewport(0,0,w,h);gl.clearColor(.044,.085,.12,1);gl.enable(gl.DEPTH_TEST);gl.enable(gl.CULL_FACE);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(this.program);
+ const eye=cameraEye(s.camera),v=lookAt(eye,s.camera.target);for(const k of ['eye','vr','vu','vf'])gl.uniform3fv(this.u[k],k==='eye'?eye:k==='vr'?v.r:k==='vu'?v.u:v.f);
+ gl.uniform1f(this.u.fov,48);gl.uniform1f(this.u.aspect,w/h);const bind=buffer=>{gl.bindBuffer(gl.ARRAY_BUFFER,buffer);for(const [name,size,offset]of [['pos',3,0],['normal',3,3],['col',4,6]]){const l=gl.getAttribLocation(this.program,name);gl.vertexAttribPointer(l,size,gl.FLOAT,false,40,offset*4);}};
+ const renderPart=(buffer,offset,start,count)=>{bind(buffer);gl.uniform3fv(this.u.offset,offset);gl.drawArrays(gl.TRIANGLES,start,count);};
+ renderPart(this.buffer,[0,0,0],0,this.opaqueCount);renderPart(this.patientBuffer,s.table,0,this.patientOpaque);
+ gl.disable(gl.CULL_FACE);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);
+ renderPart(this.buffer,[0,0,0],this.opaqueCount,this.transparentCount);renderPart(this.patientBuffer,s.table,this.patientOpaque,this.patientTransparent);
+ gl.depthMask(true);gl.disable(gl.BLEND);this.frames++;
+ }
+}
+
+return {Builder,LabRenderer};})();
+__modules["fallback"]=(()=>{
+const {add,scale,cameraProject,cameraEye,lookAt,FLOOR,sub,cross,norm,dot}=__modules["geometry"];
+const {buildScene,sceneKey}=__modules["scene"];
+/* Same primitive centers, axes, sizes and C rail points as WebGL. CPU painter
+ * sorting is approximate at intersecting transparent surfaces. */
+class FallbackRenderer{
+ constructor(canvas){this.canvas=canvas;this.ctx=canvas.getContext('2d');if(!this.ctx)throw Error('Canvas2D unavailable');this.key='';this.frames=0;}
+ render(s){const c=this.canvas,ctx=this.ctx,dpr=Math.min(devicePixelRatio||1,2),w=Math.max(1,c.clientWidth),h=Math.max(1,c.clientHeight);if(c.width!==Math.round(w*dpr)||c.height!==Math.round(h*dpr)){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);}ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#0b1822';ctx.fillRect(0,0,w,h);
+ const key=sceneKey(s);if(key!==this.key){this.scene=buildScene(s);this.key=key;}
+ let offset=[0,0,0];const eye=cameraEye(s.camera),axes=lookAt(eye,s.camera.target),f=h/(2*Math.tan(48*Math.PI/360));
+ const P=p=>{const x=p[0]+offset[0]-eye[0],y=p[1]+offset[1]-eye[1],z=p[2]+offset[2]-eye[2],depth=x*axes.f[0]+y*axes.f[1]+z*axes.f[2],d=Math.max(depth,.001);return {x:w/2+(x*axes.r[0]+y*axes.r[1]+z*axes.r[2])*f/d,y:h/2-(x*axes.u[0]+y*axes.u[1]+z*axes.u[2])*f/d,depth};},items=[];
+ // From above the floor, every equipment surface is above the ground plane.
+ // A large floor face's mean depth cannot order it against small far objects.
+ // Draw floor, then its grid, then depth-sorted equipment. Below-floor camera
+ // views retain ordinary depth sorting rather than forcing a background floor.
+ const aboveFloor=eye[1]>=FLOOR;let layer=2;const light=norm([.48,.83,1]);
+ const poly=(ps,col)=>{const q=ps.map(P);if(q.some(p=>p.depth<.06))return;
+  const n=norm(cross(sub(ps[1],ps[0]),sub(ps[2],ps[0]))),shade=.54+.46*Math.abs(dot(n,light));
+  items.push({layer,depth:q.reduce((a,p)=>a+p.depth,0)/q.length,draw(){ctx.beginPath();q.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();ctx.fillStyle=`rgba(${col.slice(0,3).map(x=>Math.round(x*shade*255)).join(',')},${col[3]})`;ctx.fill();}});
+ };
+ for(const o of this.scene){
+  offset=o.offset||[0,0,0];
+  layer=aboveFloor?(o.renderLayer==='floor'?0:o.renderLayer==='floor-grid'?1:2):2;
+  if(o.kind==='box'){
+   const [x,y,z]=(o.axes||[[1,0,0],[0,1,0],[0,0,1]]).map((a,i)=>scale(a,o.size[i]/2));const v=(a,b,d)=>add(o.center,add(add(scale(x,a),scale(y,b)),scale(z,d)));
+   const cs=[v(-1,-1,-1),v(1,-1,-1),v(1,1,-1),v(-1,1,-1),v(-1,-1,1),v(1,-1,1),v(1,1,1),v(-1,1,1)];
+   for(const f of [[0,3,2,1],[4,5,6,7],[0,1,5,4],[3,7,6,2],[0,4,7,3],[1,2,6,5]])poly(f.map(i=>cs[i]),o.color);
+  }else if(o.kind==='tube'){
+   const q=o.points.map(P);for(let i=1;i<q.length;i++){const a=q[i-1],b=q[i];if(a.depth<.06||b.depth<.06||Math.max(a.x,b.x)<-8||Math.min(a.x,b.x)>w+8||Math.max(a.y,b.y)<-8||Math.min(a.y,b.y)>h+8)continue;const depth=(a.depth+b.depth)/2;
+    items.push({layer,depth,draw(){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.lineWidth=Math.max(.65,((o.radii?.[i-1]??o.r)+(o.radii?.[i]??o.r))*.5*h/(Math.tan(48*Math.PI/360)*depth));ctx.lineCap='round';ctx.strokeStyle=`rgba(${o.color.slice(0,3).map(x=>Math.round(x*255)).join(',')},${o.color[3]})`;ctx.stroke();}});
+   }
+  }else if(o.kind==='sphere'){
+   const p=(t,f)=>add(o.center,[o.radii[0]*Math.sin(t)*Math.cos(f),o.radii[1]*Math.cos(t),o.radii[2]*Math.sin(t)*Math.sin(f)]);
+   const center=P(o.center),radius=Math.max(...o.radii)*f/Math.max(center.depth,.06);if(center.x+radius<0||center.x-radius>w||center.y+radius<0||center.y-radius>h)continue;const lat=radius<15?4:7,lon=radius<15?8:12;for(let i=0;i<lat;i++)for(let j=0;j<lon;j++)poly([p(i*Math.PI/lat,j*2*Math.PI/lon),p(i*Math.PI/lat,(j+1)*2*Math.PI/lon),p((i+1)*Math.PI/lat,(j+1)*2*Math.PI/lon),p((i+1)*Math.PI/lat,j*2*Math.PI/lon)],o.color);
+  }else if(o.kind==='quad')poly(o.points,o.color);
+ }
+ items.sort((a,b)=>a.layer-b.layer||b.depth-a.depth);items.forEach(o=>o.draw());this.frames++;
+ }
+}
+
+return {FallbackRenderer};})();
+__modules["imaging"]=(()=>{
+const {toScreen,rotationMarker,geometrySignature,angleText,add,clamp}=__modules["geometry"];
+const {vessels,contrastVesselPoints,selectiveContrastMap,selectiveContrastOpacity,catheterPolyline,syntheticAneurysm,vesselById}=__modules["anatomy"];
+const {tableAssembly}=__modules["carm"];
+const SIZE=448;
+function surface(){const c=document.createElement('canvas');c.width=c.height=SIZE;return c;}
+function line(ctx,pts,g,width,color){if(pts.length<2)return;ctx.beginPath();pts.forEach((p,i)=>{const q=toScreen(p,g,SIZE,SIZE);if(!q.visible)return;if(i)ctx.lineTo(q.x,q.y);else ctx.moveTo(q.x,q.y);});ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke();}
+function syntheticRaster(s,plane,{mask=false,vesselsOnly=false,preview=false}={}){
+ const c=surface(),ctx=c.getContext('2d',{willReadFrequently:true}),g=s.planes[plane],f=SIZE*s.collimation/2;
+ ctx.fillStyle='#080f14';ctx.fillRect(0,0,SIZE,SIZE);ctx.save();ctx.beginPath();ctx.rect(SIZE/2-f,SIZE/2-f,2*f,2*f);ctx.clip();
+ if(vesselsOnly){ctx.clearRect(0,0,SIZE,SIZE);}else{
+  ctx.fillStyle='#1b252c';ctx.fillRect(0,0,SIZE,SIZE);
+  // Projected synthetic ellipsoid rings, not a CT-derived skull or attenuation model.
+  const head=tableAssembly(s).head;
+  for(const axes of [[0,1],[0,2],[1,2]]){const pts=[];for(let j=0;j<=80;j++){const v=[0,0,0],t=j*Math.PI/40;v[axes[0]]=head.radii[axes[0]]*Math.cos(t);v[axes[1]]=head.radii[axes[1]]*Math.sin(t);pts.push(add(head.center,v));}line(ctx,pts,g,10,'#45515a');line(ctx,pts,g,3,'#63717a');}
+  for(const x of [-.018,.018])line(ctx,[[x,-.018,.10],[x,-.018,.23]].map(p=>add(p,s.table)),g,5,'#42515a');
+ }
+ const hops=selectiveContrastMap(s);
+ if(!mask)for(const v of vessels){const alpha=preview?(s.contrastFrame>0?Math.max(.20,selectiveContrastOpacity(v,s,hops)):1):selectiveContrastOpacity(v,s,hops);if(alpha<=.005)continue;const pts=contrastVesselPoints(v,s.caseId,s.table);
+  const selected=s.selectedVessel===v.id,rMid=(v.radii[0]+v.radii.at(-1))*.5,width=Math.max(.9,2*rMid*SIZE/g.fov*g.sid/g.sod);
+  line(ctx,pts,g,width,preview&&selected?'#ffca72':`rgba(223,233,235,${alpha})`);
+ }
+ if(!mask&&s.caseId===3&&(preview||(hops.has('acom')&&s.contrastFrame>1))){const p=toScreen(syntheticAneurysm(s.table),g,SIZE,SIZE),rPx=clamp(3.6e-3*SIZE/g.fov*g.sid/g.sod,3,9);ctx.fillStyle='#cad5d7';ctx.beginPath();ctx.ellipse(p.x,p.y,rPx,rPx*1.12,0,0,Math.PI*2);ctx.fill();}
+ if(!vesselsOnly&&s.showCatheter){line(ctx,catheterPolyline(s.catheterTarget,s.catheterProgress,s.table,s.catheterAccess),g,2.0,'#b1ac8f');}
+ ctx.restore();return c;
+}
+function subtractPixels(current,mask){const out=new Uint8ClampedArray(current.length);for(let i=0;i<current.length;i+=4){const n=clamp(22+(current[i]-mask[i])*1.65,0,255);out[i]=n;out[i+1]=n;out[i+2]=n;out[i+3]=255;}return out;}
+function pixelHash(data){let h=2166136261;for(let i=0;i<data.length;i++)h=Math.imul(h^data[i],16777619);return (h>>>0).toString(16);}
+class ImagingSession{
+ constructor(store){this.frames={A:null,B:null};this.masks={A:null,B:null};this.maps={A:null,B:null};this.cache={};this.captures=0;this.unsubscribe=store.onEvent(e=>this.event(e));}
+ event({type,planes,state:s,kind}){
+  for(const p of planes){
+   if(type==='clear'){this.frames[p]=this.masks[p]=this.maps[p]=null;this.cache={};}
+   if(type==='clearMask')this.masks[p]=null;
+   if(type==='mask')this.masks[p]={canvas:syntheticRaster(s,p,{mask:true}),signature:geometrySignature(s,p)};
+   if(type==='capture'){const canvas=this.render(s,p,false);this.frames[p]={canvas,state:s,signature:geometrySignature(s,p),kind,subtracted:s.mode==='dsa'&&this.maskValid(s,p),warning:s.mode==='dsa'&&!this.maskValid(s,p)?'Lần thu này không có mask phù hợp → lưu ảnh native':''};this.captures++;}
+   if(type==='roadmap'&&this.frames[p])this.maps[p]={canvas:syntheticRaster(this.frames[p].state,p,{vesselsOnly:true}),signature:this.frames[p].signature};
+  }
+ }
+ render(s,p,preview){let raw=syntheticRaster(s,p,{preview});
+  if(!preview&&s.mode==='dsa'&&this.maskValid(s,p)){
+   const ctx=raw.getContext('2d'),d=ctx.getImageData(0,0,SIZE,SIZE),m=this.masks[p].canvas.getContext('2d').getImageData(0,0,SIZE,SIZE);
+   const sub=subtractPixels(d.data,m.data);
+   for(let i=0;i<sub.length;i+=4){const v=clamp(Math.round(204-(sub[i]-22)*.96),14,210);sub[i]=v;sub[i+1]=v;sub[i+2]=v;}
+   d.data.set(sub);ctx.putImageData(d,0,0);
+  }return raw;
+ }
+ maskValid(s,p){return this.masks[p]?.signature===geometrySignature(s,p);}
+ roadmapValid(s,p){return this.maps[p]?.signature===geometrySignature(s,p);}
+ hash(p){const f=this.frames[p];return f?pixelHash(f.canvas.getContext('2d').getImageData(0,0,SIZE,SIZE).data):null;}
+ draw(canvas,plane,s){const ctx=canvas.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2),w=Math.max(1,canvas.clientWidth),h=Math.max(1,canvas.clientHeight);
+ if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);}ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#050b10';ctx.fillRect(0,0,w,h);
+ let record=this.frames[plane],raw,frameState=s,status;
+ if(s.view==='preview'){
+  const key=JSON.stringify([geometrySignature(s,plane),s.contrastFrame,s.selectedVessel,s.catheterProgress,s.catheterTarget,s.catheterAccess,s.showCatheter]);
+  if(this.cache[plane]?.key!==key)this.cache[plane]={key,canvas:this.render(s,plane,true)};raw=this.cache[plane].canvas;status='XEM TRƯỚC · KHÔNG PHÁT TIA';
+ }else if(record){raw=record.canvas;frameState=record.state;status=s.fluoroscopy&&(s.planeSelected===plane||s.planeSelected==='Both')?'ĐANG THU · 8 FPS MÔ PHỎNG':'LIH · ẢNH ĐÃ LƯU';}
+ else status='CHƯA THU ẢNH PLANE '+plane;
+ const side=Math.min(w,h),zoom=s.zoom;
+ ctx.save();ctx.beginPath();ctx.rect((w-side)/2,(h-side)/2,side,side);ctx.clip();if(s.inverted)ctx.filter='invert(1)';
+ if(raw)ctx.drawImage(raw,(w-side*zoom)/2,(h-side*zoom)/2,side*zoom,side*zoom);ctx.filter='none';
+ if(s.roadmap&&this.roadmapValid(s,plane)&&(!record||s.view==='preview'||record.signature===this.maps[plane].signature)){ctx.globalAlpha=.42;ctx.globalCompositeOperation='screen';ctx.drawImage(this.maps[plane].canvas,(w-side*zoom)/2,(h-side*zoom)/2,side*zoom,side*zoom);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';}
+ if(s.overlay3d){ // Explicit live 3D overlay, deliberately separate from held raster.
+  ctx.strokeStyle='#38ebdc';ctx.lineWidth=1.3;ctx.setLineDash([3,2]);const v=vessels.find(v=>v.id===s.selectedVessel);if(v){ctx.beginPath();v.points.forEach((p,i)=>{const q=toScreen(add(p,s.table),s.planes[plane],side,side,zoom);const x=q.x+(w-side)/2,y=q.y+(h-side)/2;i?ctx.lineTo(x,y):ctx.moveTo(x,y);});ctx.stroke();}ctx.setLineDash([]);
+ }
+ ctx.restore();
+ const g=frameState.planes[plane],markers=rotationMarker(g);ctx.font='bold 10px system-ui';ctx.fillStyle='#b7ced9';ctx.textAlign='left';ctx.fillText(markers[0],7,h/2);ctx.textAlign='right';ctx.fillText(markers[1],w-7,h/2);ctx.textAlign='center';ctx.fillText(markers[2],w/2,13);ctx.fillText(markers[3],w/2,h-7);
+ if(raw){ctx.strokeStyle='#4bada88a';ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(w/2-7,h/2);ctx.lineTo(w/2+7,h/2);ctx.moveTo(w/2,h/2-7);ctx.lineTo(w/2,h/2+7);ctx.stroke();}
+ const selected=vesselById[s.selectedVessel],inField=selected?.points.some(p=>{const q=toScreen(add(p,s.table),s.planes[plane],SIZE,SIZE);return q.visible&&Math.abs(q.x-SIZE/2)<=SIZE*s.collimation/2&&Math.abs(q.y-SIZE/2)<=SIZE*s.collimation/2;});
+ if(s.view==='preview'&&!inField)status+=' · MẠCH CHỌN NGOÀI TRƯỜNG THU';
+ return {status,angles:angleText(g.primary,g.secondary),detail:`${s.view==='preview'?'3D preview':record?.subtracted?'DSA chọn lọc':'Native'} · SID ${(g.sid*100).toFixed(0)} cm · FOV detector ${(g.fov*100).toFixed(0)} cm · ${zoom.toFixed(1)}×`,mask:s.view==='preview'?'':record?.warning||(s.mode==='dsa'&&!this.maskValid(s,plane)?'Mask hiện tại thiếu / mất đăng ký; ảnh LIH không đổi':''),roadmap:s.roadmap&&!this.roadmapValid(s,plane)?'Roadmap 2D mất đăng ký — thu lại':'',overlay:s.overlay3d?'Overlay 3D hiện thời':''};
+ }
+}
+
+return {SIZE,syntheticRaster,subtractPixels,pixelHash,ImagingSession};})();
+__modules["lessons"]=(()=>{
+const {vesselCenter}=__modules["anatomy"];
+const {dist,geometrySignature}=__modules["geometry"];
+const lessons=[
+ ['Nhận diện thiết bị','Bấm đúng nhãn Nguồn A trên mô hình. Đầu phát tia khác detector thu nhận ảnh.'],
+ ['Đưa mục tiêu vào tâm','Chọn M1 trái rồi dịch bàn để mục tiêu trùng isocenter trên cả hai bình diện. Đưa mạch chọn vào tâm cũng là một lệnh dịch bàn hợp lệ.'],
+ ['Dự đoán ảnh khi dịch bàn','Ở Neuro, dịch bàn ít nhất 2 cm sang −X (bên phải bệnh nhân). Chọn dự đoán hướng mạch trên ảnh A. B giữ lateral: dịch gần theo trục tia chủ yếu đổi độ phóng đại.'],
+ ['LAO / cranial','Đặt A ở LAO 20°, cranial 10°. Giữ nguyên góc B; tắt phối hợp nếu đang bật.'],
+ ['Thu hai bình diện','Chọn plane A + B và Thu ảnh sau khi máy dừng. Mỗi plane phải có ảnh thu mới.'],
+ ['Đỗ bình diện B','Dùng Park B và chờ kết thúc. Cụm nguồn–detector B phải ra khỏi vùng đầu, không chỉ đổi góc về 0°.'],
+ ['Roadmap mất đăng ký','Về Neuro. Trong Thuốc, mask & ảnh trừ, chọn thời điểm thuốc 2,5 s → Thu ảnh → Roadmap 2D. Sau đó dịch bàn vài cm và nhận biết cảnh báo mất đăng ký.']
+];
+function evaluateLesson(index,s,b,prediction){
+ if(!b)return [false,'Bấm Bắt đầu bài để ghi lại trạng thái ban đầu.'];
+ let ok=false,reason='';
+ if(index===0){ok=s.actions.slice(b.actions.length).includes('identify:Nguồn A');reason='Nguồn A là cụm vỏ dày dưới đầu ở Neuro. Nhãn vàng; detector là tấm phẳng phía trên.';}
+ if(index===1){ok=s.selectedVessel==='m1--1'&&dist(vesselCenter(s.selectedVessel,s.table),[0,0,0])<.002&&!s.moving&&Math.abs(s.bParkZ)<.001;reason='Tâm mạch M1 cần cách isocenter dưới 2 mm trong mô hình và B phải ở vị trí làm việc.';}
+ if(index===2){ok=s.table[0]-b.table[0]<=-.019&&prediction==='left'&&Math.abs(s.aPrimary)<1&&!s.moving;reason='Ảnh A theo quy ước hiển thị R bên trái: bệnh nhân dịch sang phải (−X) thì mạch dịch trái ảnh. Camera phòng không đổi quy tắc này.';}
+ if(index===3){ok=Math.abs(s.aPrimary-20)<.1&&Math.abs(s.aCran-10)<.1&&Math.abs(s.bPrimary-b.bPrimary)<.1&&Math.abs(s.bCran-b.bCran)<.1&&!s.moving;reason='DICOM +primary là LAO; +secondary là cranial. Góc B cần giữ độc lập.';}
+ if(index===4){ok=s.actions.slice(b.actions.length).includes('acquire:AB')&&s.exposures.A>b.exposures.A&&s.exposures.B>b.exposures.B;reason='Chỉ chế độ A + B mới ghi ảnh đồng thời trên cả hai plane. Xem trước không được tính.';}
+ if(index===5){ok=s.bParkZ<=-2.14&&!s.moving;reason='Park B dịch xe treo 2,15 m về phía đầu trong mô hình; Home vẫn ở isocenter.';}
+ if(index===6){ok=s.roadmap&&['A','B'].some(p=>s.roadmaps[p]&&s.roadmaps[p].signature!==geometrySignature(s,p));reason='Roadmap 2D là raster đã thu. Đổi bàn, góc, SID, FOV hoặc collimation sẽ mất đăng ký; cần thu lại.';}
+ return [ok,(ok?'✓ Đạt. ':'Chưa đạt. ')+reason];
+}
+
+return {lessons,evaluateLesson};})();
+__modules["selftest"]=(()=>{
+const {buildId}=__modules["build-info"];
+const {collisionReason}=__modules["collision"];
+const {pixelHash,syntheticRaster,SIZE}=__modules["imaging"];
+const {geometrySignature,getGeometry,dist,projectWorld,cameraProject}=__modules["geometry"];
+const {getCArmAssembly}=__modules["carm"];
+const {vesselCenter}=__modules["anatomy"];
+async function run({store:st,imaging:im,renderer,canvas,draw}){
+ const tests=[],renderDiagnostics={},assert=(v,msg)=>{if(!v)throw Error(msg||'Assertion failed');};
+ const test=(name,fn)=>{try{const details=fn();tests.push({name,pass:true,...details});}catch(e){tests.push({name,pass:false,error:String(e)});}};
+ const settle=()=>{let n=0;while(st.get().moving&&n++<700)st.tick(.1);assert(n<700,'Motion timed out');};
+ const hash=c=>pixelHash(c.getContext('2d').getImageData(0,0,c.width,c.height).data);
+ const preview=p=>hash(syntheticRaster(st.get(),p,{preview:true}));
+ const reset=()=>{if(st.get().emergencyStop)st.emergency();st.reset();};
+ reset();
+ test('Renderer draws non-empty current scene',()=>{renderer.render(st.get());assert(canvas.width>100&&canvas.height>100);if(!renderer.gl){const d=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data;let max=0;for(let i=0;i<d.length;i+=4)max=Math.max(max,d[i]);assert(max>180,'No equipment drawn');}else assert(renderer.gl.getError()===0,'WebGL error');});
+ test('Overview floor does not occlude the far A C-arm rail',()=>{
+  if(renderer.gl)return {skipped:true,reason:'Canvas2D-specific regression; GPU requires separate validation.'};
+  const s=st.get(),m=getCArmAssembly(s.planes.A),ctx=canvas.getContext('2d');renderer.render(s);
+  const scene=renderer.scene,read=()=>ctx.getImageData(0,0,canvas.width,canvas.height).data;
+  const actual=read();let reference,legacy;
+  try{
+   // The same equipment without ground is an occlusion reference. Keep normal
+   // foreground equipment: a rail hidden by another part must remain hidden.
+   renderer.scene=scene.filter(o=>!o.renderLayer);renderer.render(s);reference=read();
+   // Negative control reproduces the old single mean-depth queue without
+   // restoring an old source file or changing any equipment geometry.
+   renderer.scene=scene.map(({renderLayer,...o})=>o);renderer.render(s);legacy=read();
+  }finally{renderer.scene=scene;renderer.render(s);}
+  const samples=[15,24,33].map(i=>{
+   const p=cameraProject(m.arc1[i],s.camera,canvas.clientWidth,canvas.clientHeight);
+   const cx=Math.round(p.x*canvas.width/canvas.clientWidth),cy=Math.round(p.y*canvas.height/canvas.clientHeight);
+   let best=-1,offset=-1,x=0,y=0;
+   for(let dy=-3;dy<=3;dy++)for(let dx=-3;dx<=3;dx++){
+    const px=cx+dx,py=cy+dy;if(px<0||py<0||px>=canvas.width||py>=canvas.height)continue;
+    const j=(py*canvas.width+px)*4,score=Math.min(...reference.slice(j,j+3));
+    if(score>best){best=score;offset=j;x=px;y=py;}
+   }
+   assert(best>90,`A rail sample ${i} is not a visible opaque reference pixel`);
+   const rgb=a=>Array.from(a.slice(offset,offset+3)),expected=rgb(reference);
+   const delta=a=>Math.max(...rgb(a).map((v,k)=>Math.abs(v-expected[k])));
+   return {railIndex:i,x,y,referenceRGB:expected,actualRGB:rgb(actual),legacyRGB:rgb(legacy),actualDelta:delta(actual),legacyDelta:delta(legacy)};
+  });
+  renderDiagnostics.floorOcclusion={samples,matchingSamples:samples.filter(p=>p.actualDelta<=3).length,legacyMatchingSamples:samples.filter(p=>p.legacyDelta<=3).length};
+  assert(samples.every(p=>p.actualDelta<=3),'Floor occludes A rail: '+JSON.stringify(samples));
+  assert(samples.some(p=>p.legacyDelta>20),'Regression fixture no longer reproduces the original ground occlusion');
+ });
+ test('Live UI collision stops safely and returns focused controls to actual',()=>{
+  for(const [id,value]of [['aPrimary','65'],['table-x','20']]){
+   reset();const e=document.getElementById(id);e.focus();e.value=value;
+   try{e.dispatchEvent(new Event('input',{bubbles:true}));for(let i=0;i<500&&st.get().moving;i++){st.tick(1/60);assert(!collisionReason(st.get()),'Unsafe intermediate pose');}assert(!st.get().moving&&!!st.get().collision,'Unsafe target was not blocked');const actual=id==='aPrimary'?st.get().aPrimary:st.get().table[0]*100;assert(Math.abs(Number(e.value)-actual)<1.01,'Thumb did not return to actual (range step rounding)');assert(!st.get().desiredPose);}
+   finally{e.blur();}
+  }reset();
+ });
+ test('A rotation changes A pixels and preserves B pixels',()=>{const a=preview('A'),b=preview('B');st.move({aPrimary:20});settle();assert(preview('A')!==a);assert(preview('B')===b);});
+ test('B rotation changes B pixels and preserves A pixels',()=>{reset();const a=preview('A'),b=preview('B');st.move({bPrimary:110});settle();assert(preview('A')===a);assert(preview('B')!==b);});
+ test('Table shift changes both live projections',()=>{reset();const a=preview('A'),b=preview('B');st.move({table:[.03,.02,.02]});settle();assert(preview('A')!==a&&preview('B')!==b);});
+ test('LIH raw AND displayed pixels unchanged after table motion',()=>{reset();st.set({contrastFrame:2.5});st.acquire();const a=im.hash('A'),b=im.hash('B'),c=document.getElementById('monitor-a');im.draw(c,'A',st.get());const displayed=hash(c);st.move({table:[.03,.02,0]});settle();im.draw(c,'A',st.get());assert(im.hash('A')===a&&im.hash('B')===b);assert(hash(c)===displayed,'Displayed LIH changed');});
+ test('Camera orbit changes no acquired or preview image pixels',()=>{reset();st.acquire();const a=im.hash('A'),live=preview('A');st.set({camera:{...st.get().camera,yaw:2.1}});assert(im.hash('A')===a&&preview('A')===live);});
+ test('Single A acquisition leaves B raster and counter untouched',()=>{reset();st.acquire();const b=im.hash('B');st.set({planeSelected:'A',contrastFrame:3});st.acquire();assert(im.hash('B')===b);assert(st.get().exposures.A===2&&st.get().exposures.B===1);});
+ test('Real mask raster, subtraction and mask invalidation',()=>{reset();st.mask();st.set({mode:'dsa',contrastFrame:2.5});st.acquire();const subtracted=im.hash('A');assert(im.maskValid(st.get(),'A'));st.set({mode:'native'});st.acquire();assert(im.hash('A')!==subtracted);st.move({aSid:1.3});settle();assert(!im.maskValid(st.get(),'A'));st.clearMask();assert(!im.masks.A&&!im.masks.B);});
+ test('Roadmap is frozen raster, invalid after table motion',()=>{reset();st.set({contrastFrame:2.5});st.acquire();assert(st.roadmap());assert(im.roadmapValid(st.get(),'A'));const before=hash(im.maps.A.canvas);st.move({table:[.025,0,0]});settle();assert(!im.roadmapValid(st.get(),'A'));assert(hash(im.maps.A.canvas)===before);});
+ test('Reset removes held pixels, masks and maps',()=>{reset();assert(!im.frames.A&&!im.frames.B&&!im.masks.A&&!im.maps.A);});
+ test('E-STOP blocks UI presets, direct mutation and irradiation',()=>{reset();document.getElementById('btn-stop').click();const before=JSON.stringify(st.get().table);document.querySelector('[data-preset="access"]').click();document.getElementById('btn-center-target').click();st.set({aPrimary:30});st.acquire();assert(st.get().aPrimary===0&&JSON.stringify(st.get().table)===before&&st.get().acquisitions===0&&st.get().emergencyStop);});
+ test('Park B differs from Home and prevents paired exposure',()=>{reset();st.preset('park');settle();assert(st.get().bParkZ===-2.15);assert(!st.acquire());st.preset('neuro');settle();assert(st.get().bParkZ===0&&st.acquire());});
+ test('Center target projects to center of BOTH images',()=>{reset();st.centerTarget();settle();const target=vesselCenter(st.get().selectedVessel,st.get().table);for(const p of ['A','B']){const q=projectWorld(target,st.get().planes[p]);assert(Math.hypot(q.x,q.y)<1e-8);}});
+ test('Selected vessel affects both previews without modifying acquisition',()=>{reset();st.acquire();const saved=im.hash('A'),a=preview('A'),b=preview('B');st.set({selectedVessel:'basilar'});assert(preview('A')!==a&&preview('B')!==b&&im.hash('A')===saved);});
+ const testAsync=async(name,fn)=>{try{const details=await fn();tests.push({name,pass:true,...details});}catch(e){tests.push({name,pass:false,error:String(e)});}};
+ const nextFrame=()=>new Promise(resolve=>requestAnimationFrame(resolve));
+ renderDiagnostics.liveGestures=[];
+ for(const fixture of [{id:'aPrimary',values:[5,10,15,20],value:s=>s.aPrimary,changes:['A']},{id:'aCran',values:[2,3,4,5],value:s=>s.aCran,changes:['A']},{id:'bCran',values:[2,3,4,5],value:s=>s.bCran,changes:['B']},{id:'bSid',values:[1.28,1.31,1.34,1.37],value:s=>s.bSid,changes:['B']},{id:'bPrimary',values:[95,100,105,110],value:s=>s.bPrimary,changes:['B']},{id:'table-x',values:[1,2,3,4],value:s=>s.table[0],changes:['A','B']},{id:'table-z',values:[1,2,3,4],value:s=>s.table[2],changes:['A','B']},{id:'aSid',values:[1.23,1.26,1.29,1.32],value:s=>s.aSid,changes:['A']},{id:'table-y',values:[2,3,4,5],value:s=>s.table[1],changes:['A','B']}]){
+  await testAsync('Input handler changes mesh and preview before pointerup: '+fixture.id,async()=>{
+   reset();const e=document.getElementById(fixture.id);e.focus();draw();const startPose=fixture.value(st.get()),a=preview('A'),b=preview('B'),mesh=renderer.gl?null:hash(canvas),counter=st.get().doseIndex;let pointerUp=false,frames=[];
+   e.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerId:44,pointerType:'mouse',buttons:1}));
+   try{for(const value of fixture.values){e.value=value;const inputAt=performance.now();e.dispatchEvent(new Event('input',{bubbles:true}));await nextFrame();const before=performance.now();st.tick(1/60);draw();frames.push({input:value,actual:fixture.value(st.get()),beforePointerUp:!pointerUp,inputToPaintMs:+(performance.now()-inputAt).toFixed(2),frameWorkMs:+(performance.now()-before).toFixed(2),A:preview('A'),B:preview('B'),mesh:renderer.gl?'GPU':hash(canvas)});}
+    assert(fixture.value(st.get())!==startPose,'No actual motion before release');assert(frames.every(f=>f.beforePointerUp));if(fixture.changes.includes('A'))assert(frames.some(f=>f.A!==a));else assert(frames.every(f=>f.A===a),'Independent A changed');if(fixture.changes.includes('B'))assert(frames.some(f=>f.B!==b));else assert(frames.every(f=>f.B===b),'Independent B changed');if(mesh)assert(frames.some(f=>f.mesh!==mesh),'Mesh pixels unchanged');assert(st.get().doseIndex===counter,'Preview exposed');
+    renderDiagnostics.liveGestures.push({control:fixture.id,before:{actual:startPose,A:a,B:b,mesh},eventSource:'authored PointerEvent + input via real UI handler; not native hardware',frames,changedBeforeRelease:true});
+   }finally{pointerUp=true;e.dispatchEvent(new PointerEvent('pointerup',{bubbles:true,pointerId:44}));e.dispatchEvent(new Event('change',{bubbles:true}));st.tick(1/60);draw();const r=renderDiagnostics.liveGestures.at(-1);if(r?.control===fixture.id)r.afterRelease={actual:fixture.value(st.get()),A:preview('A'),B:preview('B'),mesh:renderer.gl?'GPU':hash(canvas)};e.blur();}
+  });
+ }
+ test('EStop mid-held pointer: mesh, preview, actual pose freeze; unlock no replay',()=>{
+  reset();const e=document.getElementById('aPrimary');e.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerId:46,pointerType:'mouse',buttons:1}));
+  e.value=20;e.dispatchEvent(new Event('input',{bubbles:true}));st.tick(.05);draw();assert(st.get().aPrimary>0);
+  document.getElementById('btn-stop').click();draw();const actual=st.get().aPrimary,mesh=renderer.gl?null:hash(canvas),a=preview('A'),b=preview('B');
+  for(const value of [30,-20,65]){e.value=value;e.dispatchEvent(new Event('input',{bubbles:true}));st.tick(.1);draw();assert(st.get().aPrimary===actual&&!st.get().desiredPose);assert(preview('A')===a&&preview('B')===b);if(mesh)assert(hash(canvas)===mesh);}
+  assert(!st.reset(),'Reset bypassed EStop');document.getElementById('btn-stop').click();st.tick(.1);assert(st.get().aPrimary===actual&&!st.get().moving);e.dispatchEvent(new PointerEvent('pointerup',{bubbles:true,pointerId:46}));st.tick(.1);assert(st.get().aPrimary===actual);assert(st.reset());
+ });
+ test('LIH pixels stay frozen while live UI input changes actual pose',()=>{reset();st.set({contrastFrame:2.5});st.acquire();const a=im.hash('A'),b=im.hash('B'),c=document.getElementById('monitor-a');im.draw(c,'A',st.get());const displayed=hash(c),e=document.getElementById('table-y');e.value=5;e.dispatchEvent(new Event('input',{bubbles:true}));st.tick(.05);im.draw(c,'A',st.get());assert(st.get().table[1]>0&&im.hash('A')===a&&im.hash('B')===b&&hash(c)===displayed);st.cancelLive();});
+ test('Anatomy camera, group visibility and access selector do not move table or expose',()=>{reset();document.querySelector('[data-focus="anatomy"]').click();document.querySelector('[data-anatomy-view="top"]').click();assert(st.get().camera.yaw===Math.PI,'Head view incorrectly looks from feet');const r=document.getElementById('region-select');r.value='pelvis';r.dispatchEvent(new Event('change',{bubbles:true}));assert(st.get().camera.target[2]>.5);assert(st.get().table.every(v=>v===0));const v=document.getElementById('vessel-select');v.value='femoral-common-1';v.dispatchEvent(new Event('change',{bubbles:true}));const meta=im.draw(document.getElementById('monitor-a'),'A',st.get());assert(meta.status.includes('NGOÀI TRƯỜNG'));const access=document.getElementById('access-select');access.value='radial-left';access.dispatchEvent(new Event('change',{bubbles:true}));assert(st.get().catheterAccess==='radial-left');assert(st.get().doseIndex===0);});
+ reset();const samples=[];for(let i=0;i<12;i++){st.set({camera:{...st.get().camera,yaw:.86+i*.04}});const start=performance.now();renderer.render(st.get());samples.push(performance.now()-start);}reset();renderer.render(st.get());
+ return {version:'0.4.0',buildId,recordedAt:new Date().toISOString(),url:location.protocol+'//'+location.host+location.pathname,renderer:renderer.gl?'WebGL2':'Canvas2D',webglVerified:!!renderer.gl,userAgent:navigator.userAgent,viewport:[innerWidth,innerHeight],renderDiagnostics,renderSamplesMs:samples.map(x=>+x.toFixed(2)),medianRenderMs:+samples.sort((a,b)=>a-b)[6].toFixed(2),tests};
+}
+
+return {run};})();
+__modules["interaction-evidence"]=(()=>{
+const {buildId}=__modules["build-info"];
+const {pixelHash}=__modules["imaging"];
+// Opt-in diagnostic DOM report. Records actual native or authored UI events;
+// Read-only unless the explicit QA E-STOP checkbox is armed; it invokes the real button.
+function createInteractionEvidence(store,canvas,enabled){
+ if(!enabled)return {frame(){}};
+ const details=document.createElement('details');details.className='diagnostic-log';const summary=document.createElement('summary');summary.textContent='Bằng chứng tương tác (QA)';const pre=document.createElement('pre');pre.id='interaction-evidence';const armLabel=document.createElement('label'),arm=document.createElement('input');arm.type='checkbox';arm.id='qa-arm-estop';armLabel.append(arm,document.createTextNode('QA: bấm E-STOP ở input thứ 3 của lượt kéo tiếp theo'));details.append(summary,armLabel,pre);document.body.append(details);
+ const reports=[];let active=null;const pose=s=>({emergencyStop:s.emergencyStop,collision:s.collision,desiredPose:s.desiredPose,beamA:s.planes.A.beam,beamB:s.planes.B.beam,sourceA:s.planes.A.source,detectorA:s.planes.A.detector,sourceB:s.planes.B.source,detectorB:s.planes.B.detector,aPrimary:s.aPrimary,aSid:s.aSid,bPrimary:s.bPrimary,bSid:s.bSid,table:[...s.table]});
+ const pixels=c=>{try{return pixelHash(c.getContext('2d').getImageData(0,0,c.width,c.height).data);}catch{return 'GPU: use frame/pose evidence';}};
+ const snapshot=()=>({mesh:pixels(canvas),A:pixels(document.getElementById('monitor-a')),B:pixels(document.getElementById('monitor-b'))});
+ for(const el of document.querySelectorAll('[data-motion],[data-table]')){
+  el.addEventListener('pointerdown',e=>{active={control:el.id,pointerType:e.pointerType,trusted:e.isTrusted,pointerDownAt:performance.now(),before:pose(store.get()),beforePixels:snapshot(),inputs:[],frames:[]};});
+  el.addEventListener('input',e=>{if(active){active.inputs.push({at:performance.now(),value:Number(el.value),trusted:e.isTrusted});if(arm.checked&&active.inputs.length===3){active.stopTriggeredAt=performance.now();active.stopPose=pose(store.get());active.stopSource='QA calls the real E-STOP button during native pointer gesture';document.getElementById('btn-stop').click();arm.checked=false;}}});
+ }
+ const end=e=>{if(!active)return;active.pointerUpAt=performance.now();active.endEvent=e.type;active.after=pose(store.get());active.framesBeforeRelease=active.frames.length;active.releasePixels=snapshot();reports.push(active);active=null;pre.textContent=JSON.stringify({version:'0.4.0',buildId,recordedAt:new Date().toISOString(),renderer:canvas.getContext('2d')?'Canvas2D':'WebGL2',reports},null,2);};
+ document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);
+ return {frame(s){if(!active){const r=reports.at(-1);if(r&&(!r.afterRelease||(!s.moving&&r.afterRelease.moving))){r.afterRelease={at:performance.now(),moving:s.moving,pose:pose(s),pixels:snapshot()};pre.textContent=JSON.stringify({version:'0.4.0',buildId,recordedAt:new Date().toISOString(),renderer:canvas.getContext('2d')?'Canvas2D':'WebGL2',reports},null,2);}return;}if(!active.inputs.length)return;active.frames.push({at:performance.now(),pose:pose(s),pixels:snapshot()});if(active.frames.length>120)active.frames.shift();}};
+}
+
+return {createInteractionEvidence};})();
+__modules["main"]=(()=>{
+const {createInteractionEvidence}=__modules["interaction-evidence"];
+const {store,tick}=__modules["state"];
+const {LabRenderer}=__modules["renderer"];
+const {FallbackRenderer}=__modules["fallback"];
+const {ImagingSession}=__modules["imaging"];
+const {vessels,vesselById,vesselCenter,namedTargets,anatomyRegions,vascularAccess,catheterRoute,catheterTipInfo,vesselVisible}=__modules["anatomy"];
+const {angleBetween,angleText,cameraProject,clamp,dist,add,geometrySignature}=__modules["geometry"];
+const {getCArmAssembly}=__modules["carm"];
+const {lessons,evaluateLesson}=__modules["lessons"];
+const $=id=>document.getElementById(id),txt=(id,t)=>{const el=$(id);if(el&&el.textContent!==String(t))el.textContent=t;};
+const params=new URLSearchParams(location.search),imaging=new ImagingSession(store);
+let renderer,canvas=$('lab-canvas'),last=performance.now(),renderAt=0,lastRevision=-1,toastTimer,fluoroTimer,down,largePlane='A',lessonBaseline=null;
+try{if(params.has('fallback'))throw Error('Chế độ fallback được yêu cầu');renderer=new LabRenderer(canvas);txt('scene-status','WebGL2 · GPU');}
+catch(e){const c=canvas.cloneNode();canvas.replaceWith(c);canvas=c;renderer=new FallbackRenderer(canvas);txt('scene-status','Canvas2D · CPU');$('scene-status').title=String(e);}
+const cameras={
+ room:{yaw:.86,pitch:.38,distance:4.65,target:[0,.22,.05]},foot:{yaw:0,pitch:.18,distance:4.50,target:[0,.24,0]},
+ head:{yaw:Math.PI,pitch:.20,distance:4.70,target:[0,.22,-.20]},side:{yaw:-Math.PI/2,pitch:.06,distance:4.75,target:[0,.23,.03]},
+ top:{yaw:0,pitch:1.535,distance:5.70,target:[0,.10,-.24]},
+ 'source-a':{yaw:.83,pitch:-.16,distance:2.45,target:[0,-.28,-.10]},'source-b':{yaw:-1.15,pitch:.28,distance:3.0,target:[-.15,.24,0]},
+ iso:{yaw:.7,pitch:.32,distance:.65,target:[0,.01,-.02]}
+};
+function cameraPreset(name){store.set({camera:{...cameras[name]}});document.querySelectorAll('[data-camera]').forEach(e=>e.classList.toggle('active',e.dataset.camera===name));}
+function toast(message){txt('alert',message);$('alert').classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('alert').classList.remove('visible'),4800);}
+// One input stream, latest target only; release commits without restarting motion.
+for(const e of document.querySelectorAll('[data-motion],[data-table]')){
+ const rollback=()=>{e.value=e.dataset.motion?store.get()[e.dataset.motion]:store.get().table[+e.dataset.table]*100;};
+ e.addEventListener('input',()=>{
+  const s=store.get();let patch;
+  if(e.dataset.motion)patch={[e.dataset.motion]:Number(e.value)};
+  else{const table=[...(s.desiredPose?.table||s.table)];table[+e.dataset.table]=Number(e.value)/100;patch={table};}
+  if(!store.liveTarget(patch))rollback();
+ });
+ e.addEventListener('change',()=>store.commitLive());
+ e.addEventListener('pointerup',()=>store.commitLive());
+ e.addEventListener('pointercancel',()=>{store.cancelLive();rollback();});
+ e.addEventListener('blur',()=>{store.cancelLive();rollback();});
+}
+store.onEvent(e=>{if(e.type==='liveBlocked')for(const el of document.querySelectorAll('[data-motion],[data-table]'))el.value=el.dataset.motion?store.get()[el.dataset.motion]:store.get().table[+el.dataset.table]*100;});
+for(const e of document.querySelectorAll('[data-input]'))e.addEventListener('input',()=>{if(e.dataset.input==='contrastFrame'){store.pause();store.set({view:'preview'});}store.set({[e.dataset.input]:Number(e.value)});});
+for(const e of document.querySelectorAll('[data-toggle]'))e.addEventListener('change',()=>store.set({[e.dataset.toggle]:e.checked}));
+for(const e of document.querySelectorAll('[data-preset]'))e.addEventListener('click',()=>store.preset(e.dataset.preset));
+for(const e of document.querySelectorAll('[data-camera]'))e.addEventListener('click',()=>cameraPreset(e.dataset.camera));
+for(const e of document.querySelectorAll('[data-view]'))e.addEventListener('click',()=>{store.stopFluoro();store.set({view:e.dataset.view});});
+for(const e of document.querySelectorAll('[data-focus]'))e.addEventListener('click',()=>{const f=e.dataset.focus;store.set({focus:f});if(f==='anatomy')anatomyCamera('front');if(f==='lab')cameraPreset('room');});
+$('btn-panel').onclick=()=>{$('workspace').classList.toggle('panel-hidden');txt('btn-panel',$('workspace').classList.contains('panel-hidden')?'Hiện điều khiển':'Ẩn điều khiển');lastRevision=-1;};
+$('btn-reset').onclick=()=>{clearTimeout(fluoroTimer);if(store.reset()){lessonBaseline=null;txt('lesson-feedback','');cameraPreset('room');}};
+$('btn-center-target').onclick=()=>store.centerTarget();
+$('btn-focus-target').onclick=()=>store.set({camera:{...cameras.iso,target:vesselCenter(store.get().selectedVessel,store.get().table),distance:.50}});
+$('btn-help').onclick=()=>$('help-dialog').showModal();for(const e of document.querySelectorAll('[data-close]'))e.onclick=()=>$(e.dataset.close).close();
+$('btn-acquire').onclick=()=>store.acquire();$('btn-contrast').onclick=()=>store.inject();$('btn-roadmap').onclick=()=>store.roadmap();$('btn-mask').onclick=()=>store.mask();$('btn-clear-mask').onclick=()=>store.clearMask();
+$('btn-pause').onclick=()=>store.pause();$('btn-replay').onclick=()=>store.replay();$('playback-speed').onchange=e=>store.set({playbackSpeed:Number(e.target.value)});
+$('btn-stop').onclick=()=>{clearTimeout(fluoroTimer);store.emergency();};
+$('btn-fluoro').onclick=()=>{if(store.get().fluoroscopy){clearTimeout(fluoroTimer);store.stopFluoro();}else if(store.startFluoro()){clearTimeout(fluoroTimer);fluoroTimer=setTimeout(()=>{store.stopFluoro();store.notify('Đã ngắt fluoro cảm ứng sau 8 giây.');},8000);}};
+window.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!['INPUT','BUTTON','SELECT','TEXTAREA'].includes(document.activeElement?.tagName)){e.preventDefault();store.startFluoro();}});
+window.addEventListener('keyup',e=>{if(e.code==='Space'){e.preventDefault();store.stopFluoro();}});
+window.addEventListener('blur',()=>{store.stopFluoro();store.cancelLive();});document.addEventListener('visibilitychange',()=>{if(document.hidden){store.stopFluoro();store.cancelLive();}});
+for(const v of vessels){const o=document.createElement('option');o.value=v.id;o.textContent=v.label;$('vessel-select').append(o);}
+$('vessel-select').onchange=e=>store.set({selectedVessel:e.target.value});
+$('vessel-search').addEventListener('input',()=>{const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d'),q=norm($('vessel-search').value);for(const option of $('vessel-select').options)option.hidden=!norm(option.textContent+' '+option.value).includes(q);});
+for(const a of vascularAccess){const o=document.createElement('option');o.value=a.id;o.textContent=a.name;$('access-select').append(o);}
+$('access-select').onchange=e=>store.set({catheterAccess:e.target.value});
+for(const [id,label]of anatomyRegions){const o=document.createElement('option');o.value=id;o.textContent=label;$('region-select').append(o);if(id==='all')continue;const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=true;c.dataset.region=id;c.onchange=()=>store.set({regionVisibility:{...store.get().regionVisibility,[id]:c.checked}});l.append(c,document.createTextNode(label));$('region-toggles').append(l);}
+let anatomyView='front';
+function anatomyCamera(view=anatomyView){anatomyView=view;const s=store.get(),vs=vessels.filter(v=>s.anatomyRegion==='all'||v.region===s.anatomyRegion),ps=vs.flatMap(v=>v.points),lo=[0,1,2].map(k=>Math.min(...ps.map(p=>p[k]))),hi=[0,1,2].map(k=>Math.max(...ps.map(p=>p[k]))),target=lo.map((v,k)=>(v+hi[k])/2+s.table[k]),span=Math.max(...hi.map((x,k)=>x-lo[k]));store.set({camera:{yaw:view==='side'?Math.PI/2:view==='top'?Math.PI:0,pitch:view==='front'?1.535:view==='top'?.02:0,distance:Math.max(.31,span*1.72),target}});}
+$('region-select').onchange=e=>{store.set({anatomyRegion:e.target.value});anatomyCamera();};
+for(const e of document.querySelectorAll('[data-anatomy-view]'))e.onclick=()=>anatomyCamera(e.dataset.anatomyView);
+
+for(const t of namedTargets){const o=document.createElement('option');o.value=t.id;o.textContent=t.name;$('catheter-select').append(o);}
+$('catheter-select').onchange=e=>store.set({catheterTarget:e.target.value,selectedVessel:e.target.value});
+$('case-select').onchange=e=>store.set({caseId:Number(e.target.value)});
+$('mode-select').onchange=e=>store.set({mode:e.target.value});$('plane-select').onchange=e=>store.set({planeSelected:e.target.value});
+for(const [i,l] of lessons.entries()){const o=document.createElement('option');o.value=i;o.textContent=String(i+1).padStart(2,'0')+' · '+l[0];$('lesson-select').append(o);}
+$('lesson-select').onchange=e=>{store.set({lesson:+e.target.value});lessonBaseline=null;txt('lesson-feedback','');};
+$('lesson-start').onclick=()=>{lessonBaseline=store.get();txt('lesson-feedback','Đã ghi mốc bắt đầu. Thực hiện yêu cầu rồi bấm Kiểm tra.');if(store.get().lesson===1)store.set({selectedVessel:'m1--1'});};
+$('lesson-check').onclick=()=>{const s=store.get(),[pass,feedback]=evaluateLesson(s.lesson,s,lessonBaseline,$('prediction').value);txt('lesson-feedback',feedback);if(pass)store.complete(s.lesson);};
+for(const e of document.querySelectorAll('[data-enlarge]'))e.onclick=()=>{largePlane=e.dataset.enlarge;txt('large-title','Plane '+largePlane);$('monitor-dialog').showModal();lastRevision=-1;};
+// Camera is display-only, never enters geometrySignature or acquisition transforms.
+canvas.addEventListener('pointerdown',e=>{const c=store.get().camera;down={x:e.clientX,y:e.clientY,c,shift:e.shiftKey,moved:false};canvas.setPointerCapture(e.pointerId);});
+canvas.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-down.x,dy=e.clientY-down.y,c=down.c;if(Math.abs(dx)+Math.abs(dy)>4)down.moved=true;store.set({camera:down.shift?{...c,target:[c.target[0]-dx*c.distance*.0016,c.target[1]+dy*c.distance*.0016,c.target[2]]}:{...c,yaw:c.yaw-dx*.008,pitch:clamp(c.pitch+dy*.006,-1.48,1.54)}});});
+canvas.addEventListener('pointerup',e=>{if(down&&!down.moved)pick(e);down=null;});canvas.addEventListener('pointercancel',()=>down=null);
+canvas.addEventListener('wheel',e=>{e.preventDefault();const c=store.get().camera;store.set({camera:{...c,distance:clamp(c.distance*Math.exp(e.deltaY*.0012),.25,12)}});},{passive:false});
+function pick(e){const r=canvas.getBoundingClientRect(),s=store.get(),q={x:e.clientX-r.left,y:e.clientY-r.top};let best=12,id;
+ for(const v of vessels.filter(v=>vesselVisible(v,s)))for(const p of v.points){const px=cameraProject(add(p,s.table),s.camera,r.width,r.height),d=Math.hypot(px.x-q.x,px.y-q.y);if(px.depth>0&&d<best){best=d;id=v.id;}}
+ if(id)store.set({selectedVessel:id});
+}
+const tags={};for(const [id,text,cls] of [['source-a','Nguồn A','source-a'],['detector-a','Detector A','detector-a'],['source-b','Nguồn B','source-b'],['detector-b','Detector B','detector-b'],['iso','Isocenter','iso']]){const e=document.createElement('button');e.textContent=text;e.className='part-label '+cls;e.onclick=()=>{store.action('identify:'+text);store.notify(text==='Isocenter'?'Isocenter cơ khí cố định; mục tiêu giải phẫu di chuyển cùng mặt bàn.':text+(text.startsWith('Nguồn')?' · đầu phát tia X':' · mặt thu hướng về nguồn'));};$('equipment-labels').append(e);tags[id]=e;}
+function labels(s){const w=canvas.clientWidth,h=canvas.clientHeight,placed=[];
+ const pts={iso:[0,0,0]};for(const p of ['A','B']){const m=getCArmAssembly(s.planes[p]);pts['source-'+p.toLowerCase()]=m.sourceHousing;pts['detector-'+p.toLowerCase()]=m.detectorHousing;}
+ for(const id of ['source-a','detector-a','source-b','detector-b','iso']){const e=tags[id],p=cameraProject(pts[id],s.camera,w,h);e.hidden=s.focus==='anatomy'||!s.showLabels||p.depth<.07||p.x<-25||p.x>w+25||p.y<0||p.y>h;if(e.hidden)continue;
+  let x=clamp(p.x,45,w-45),y=clamp(p.y+(id.startsWith('source')?24:-22),55,h-34);for(let n=0;n<6&&placed.some(q=>Math.abs(q.x-x)<88&&Math.abs(q.y-y)<25);n++)y=clamp(y+27,55,h-29);
+  placed.push({x,y});e.style.left=x+'px';e.style.top=y+'px';
+ }
+}
+let lastNotice='';
+function sync(s){
+ for(const k of ['aPrimary','aCran','bPrimary','bCran','aSid','bSid','aFov','bFov','zoom','collimation']){const e=$(k);if(document.activeElement!==e||s.emergencyStop||(!s.liveControl&&!s.moving))e.value=s[k];txt(k+'-output',k.endsWith('Sid')?(s[k]*100).toFixed(0)+' cm':k.endsWith('Fov')?s[k].toFixed(0)+' cm':k==='zoom'?s[k].toFixed(1)+'×':k==='collimation'?Math.round(s[k]*100)+'%':s[k].toFixed(0)+'°');}
+ for(const k of ['aPrimary','aCran','bPrimary','bCran','aSid','bSid'])if(s.desiredPose&&Math.abs(s.desiredPose[k]-s[k])>1e-6){const f=x=>k.endsWith('Sid')?(x*100).toFixed(1)+' cm':x.toFixed(1)+'°';txt(k+'-output','Thực '+f(s[k])+' · đích '+f(s.desiredPose[k]));}
+ for(const [i,k] of ['x','y','z'].entries()){const e=$('table-'+k);if(document.activeElement!==e||s.emergencyStop||(!s.liveControl&&!s.moving))e.value=s.table[i]*100;txt('table-'+k+'-output',(s.table[i]*100).toFixed(1)+' cm'+(s.desiredPose?' · đích '+(s.desiredPose.table[i]*100).toFixed(1):''));}
+ for(const e of document.querySelectorAll('[data-toggle]'))e.checked=!!s[e.dataset.toggle];for(const e of document.querySelectorAll('[data-region]'))e.checked=s.regionVisibility[e.dataset.region]!==false;
+ for(const e of document.querySelectorAll('[data-view]'))e.classList.toggle('active',e.dataset.view===s.view);
+ for(const e of document.querySelectorAll('[data-focus]'))e.classList.toggle('active',e.dataset.focus===s.focus);
+ const ws=$('workspace'),hidden=ws.classList.contains('panel-hidden');ws.className='workspace '+s.focus+(hidden?' panel-hidden':'');
+ $('training-panel').hidden=s.focus!=='training';
+ $('anatomy-tools').hidden=s.focus!=='anatomy';txt('scale-label',s.vesselScale.toFixed(1)+'× · chỉ 3D');
+ txt('view-title',s.focus==='anatomy'?'Một mạng mạch. Bốn ngõ vào.':s.focus==='training'?'Học bằng thao tác.':s.focus==='images'?'Hình học hiện tại / ảnh đã thu.':'Hai bình diện. Một mục tiêu.');
+ txt('a-status',angleText(s.aPrimary,s.aCran));txt('b-status',Math.abs(s.bParkZ)>.01?'B ĐANG RỜI TÂM':angleText(s.bPrimary,s.bCran));
+ const angle=angleBetween(s.planes.A,s.planes.B);txt('axis-angle',angle.toFixed(1)+'°');txt('metric-axes',Math.abs(s.bParkZ)>.01?'B rời isocenter':angle.toFixed(1)+'° · chung tâm');
+ txt('metric-target',(dist(vesselCenter(s.selectedVessel,s.table),[0,0,0])*1000).toFixed(1)+' mm');txt('metric-table',s.table.map(x=>(x*100).toFixed(1)).join(' / ')+' cm');
+ txt('selected-label',vesselById[s.selectedVessel]?.label);const vessel=vesselById[s.selectedVessel];txt('vessel-description',vessel?`${vessel.label} · bán kính ${vessel.radiusMm.map(x=>x.toFixed(2)).join(' → ')} mm (ước lệ) · dài ${vessel.lengthMm.toFixed(0)} mm. ${vessel.segment||vessel.region}. LIH giữ nguyên lần thu.`:'');
+ $('vessel-select').value=s.selectedVessel;$('catheter-select').value=s.catheterTarget;$('access-select').value=s.catheterAccess;$('region-select').value=s.anatomyRegion;const route=catheterRoute(s.catheterTarget,s.catheterAccess);txt('route-description',route.valid?`${route.edges.length} cạnh liên tục · ${(route.lengthMm/10).toFixed(1)} cm centerline · chỉ minh họa đường đi`:'Không có tuyến hợp lệ');$('case-select').value=s.caseId;$('mode-select').value=s.mode;$('plane-select').value=s.planeSelected;
+ if(document.activeElement!==$('catheterProgress'))$('catheterProgress').value=s.catheterProgress;txt('catheter-progress-output',Math.round(s.catheterProgress*100)+'%');
+ if(document.activeElement!==$('contrastFrame'))$('contrastFrame').value=s.contrastFrame;txt('contrast-output',s.contrastFrame.toFixed(2)+' s');
+ const tip=catheterTipInfo(s),tipText=tip?.vessel?` · đầu catheter tại ${tip.vessel.label}`:'';
+ txt('case-description',s.caseId===2?'M1 trái bị ngắt giữa đoạn; M2/M3/M4 phía xa không đổ thuốc. Chưa mô hình hóa bàng hệ.':s.caseId===3?'Túi phình ACom ước lệ; bơm chọn lọc từ vị trí đầu catheter'+tipText+'.':'Bơm thuốc chọn lọc xuôi dòng từ đầu catheter'+(tipText||' · chọn ngõ vào và tiến/lui catheter')+'.');
+ txt('motion-status',s.motionLabel+(s.desiredPose?' · yêu cầu A '+s.desiredPose.aPrimary.toFixed(1)+'° / thực '+s.aPrimary.toFixed(1)+'° · Y '+(s.desiredPose.table[1]*100).toFixed(1)+' / '+(s.table[1]*100).toFixed(1)+' cm':''));txt('collision-status',s.collision?'CHẶN · '+s.collision:'');document.body.classList.toggle('estopped',s.emergencyStop);
+ txt('btn-stop',s.emergencyStop?'MỞ KHÓA E-STOP':'■ E-STOP');$('btn-fluoro').classList.toggle('active',s.fluoroscopy);$('btn-roadmap').classList.toggle('active',s.roadmap);
+ const seconds=Math.floor(s.fluoroSeconds);txt('fluoro-time',String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0'));txt('dose-index',s.doseIndex.toFixed(1));txt('expo-counts',s.exposures.A+' / '+s.exposures.B);txt('frame-counts',s.fluoroFrames.A+' / '+s.fluoroFrames.B);
+ txt('hold-note',s.view==='preview'?'Xem trước: không phát tia, không tăng bộ đếm.':'LIH giữ raster + thông số ở lần thu, kể cả khi hình học hiện tại đổi.');
+ txt('lesson-description',lessons[s.lesson][1]);txt('lesson-score',s.completed.length+'/7');$('lesson-select').value=s.lesson;$('prediction').style.display=s.lesson===2?'block':'none';
+ for(const e of document.querySelectorAll('[data-motion],[data-table],[data-preset],#btn-center-target,#btn-acquire,#btn-contrast,#btn-mask,#btn-fluoro'))e.disabled=s.emergencyStop;
+ if(s.notice&&s.notice!==lastNotice){lastNotice=s.notice;toast(s.notice);}
+}
+store.subscribe(sync);sync(store.get());
+const interactionEvidence=createInteractionEvidence(store,canvas,params.has('diagnostics'));
+const times=[];let lastSize='';
+function draw(){const s=store.get(),t=performance.now();renderer.render(s);labels(s);for(const p of ['A','B']){const id=p.toLowerCase(),m=imaging.draw($('monitor-'+id),p,s);txt('status-'+id,m.status);txt('angles-'+id,m.angles);txt('detail-'+id,m.detail);txt('warning-'+id,[m.mask,m.roadmap,m.overlay].filter(Boolean).join(' · '));}
+ if($('monitor-dialog').open){const m=imaging.draw($('large-monitor'),largePlane,s);txt('large-caption',[m.status,m.angles,m.detail,m.mask,m.roadmap].filter(Boolean).join(' · '));}
+ interactionEvidence.frame(s);times.push(performance.now()-t);if(times.length>80)times.shift();txt('perf-tag',(times.reduce((a,b)=>a+b,0)/times.length).toFixed(1)+' ms / lần vẽ');}
+function loop(now){const dt=clamp((now-last)/1000,0,.1);last=now;tick(dt);const size=canvas.clientWidth+':'+canvas.clientHeight;
+ if(now>=renderAt&&(store.get().revision!==lastRevision||size!==lastSize)){
+  try{draw();lastRevision=store.get().revision;lastSize=size;}catch(e){txt('scene-status','Lỗi render');console.error(e);}renderAt=now+(store.get().moving?0:33);
+ }requestAnimationFrame(loop);
+}
+if(!params.has('selftest'))requestAnimationFrame(loop);window.addEventListener('resize',()=>lastRevision=-1);
+if(params.has('selftest'))Promise.resolve(__modules["selftest"]).then(async({run})=>{const result=await run({store,imaging,renderer,canvas,draw});const pre=document.createElement('pre');pre.id='selftest-results';pre.className='selftest-panel';pre.textContent=JSON.stringify(result,null,2);pre.onclick=()=>pre.remove();document.body.append(pre);document.documentElement.dataset.selftest=result.tests.every(t=>t.pass)?'PASS':'FAIL';lastRevision=-1;requestAnimationFrame(loop);});
+
+return {};})();
+
+})();
+</script></body></html>

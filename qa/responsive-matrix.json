@@ -1,0 +1,840 @@
+{
+  "at": "2026-11-05T02:55:12.108Z",
+  "method": "Real browser CSS iframe sizes; authored workspace clicks through application UI; no touch hardware emulation",
+  "tests": [
+    {
+      "frameWidth": 1024,
+      "frameHeight": 768,
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "requestedMode": "lab",
+      "actualMode": "workspace lab",
+      "canvas": {
+        "x": 234,
+        "y": 186,
+        "width": 501,
+        "height": 276
+      },
+      "monitorA": {
+        "x": 771,
+        "y": 280,
+        "width": 222,
+        "height": 156.328125
+      },
+      "monitorB": {
+        "x": 771,
+        "y": 559.328125,
+        "width": 222,
+        "height": 156.328125
+      },
+      "stop": {
+        "x": 938.546875,
+        "y": 686.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "85457e49",
+          "colors": 320,
+          "sampled": true
+        },
+        "A": {
+          "hash": "38fb11cd",
+          "colors": 124,
+          "sampled": true
+        },
+        "B": {
+          "hash": "a4763981",
+          "colors": 105,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 1024,
+      "frameHeight": 768,
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "requestedMode": "images",
+      "actualMode": "workspace images",
+      "canvas": {
+        "x": 234,
+        "y": 186,
+        "width": 501,
+        "height": 276
+      },
+      "monitorA": {
+        "x": 771,
+        "y": 280,
+        "width": 222,
+        "height": 156.328125
+      },
+      "monitorB": {
+        "x": 771,
+        "y": 559.328125,
+        "width": 222,
+        "height": 156.328125
+      },
+      "stop": {
+        "x": 938.546875,
+        "y": 686.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "85457e49",
+          "colors": 320,
+          "sampled": true
+        },
+        "A": {
+          "hash": "38fb11cd",
+          "colors": 124,
+          "sampled": true
+        },
+        "B": {
+          "hash": "a4763981",
+          "colors": 105,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 1024,
+      "frameHeight": 768,
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "requestedMode": "anatomy",
+      "actualMode": "workspace anatomy",
+      "canvas": {
+        "x": 234,
+        "y": 403,
+        "width": 501,
+        "height": 298
+      },
+      "monitorA": {
+        "x": 771,
+        "y": 280,
+        "width": 222,
+        "height": 156.328125
+      },
+      "monitorB": {
+        "x": 771,
+        "y": 559.328125,
+        "width": 222,
+        "height": 156.328125
+      },
+      "stop": {
+        "x": 938.546875,
+        "y": 686.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "77379345",
+          "colors": 224,
+          "sampled": true
+        },
+        "A": {
+          "hash": "38fb11cd",
+          "colors": 124,
+          "sampled": true
+        },
+        "B": {
+          "hash": "a4763981",
+          "colors": 105,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 1024,
+      "frameHeight": 768,
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024,
+      "requestedMode": "training",
+      "actualMode": "workspace training",
+      "canvas": {
+        "x": 234,
+        "y": 186,
+        "width": 501,
+        "height": 228
+      },
+      "monitorA": {
+        "x": 771,
+        "y": 280,
+        "width": 222,
+        "height": 156.328125
+      },
+      "monitorB": {
+        "x": 771,
+        "y": 559.328125,
+        "width": 222,
+        "height": 156.328125
+      },
+      "stop": {
+        "x": 938.546875,
+        "y": 686.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "e63397a8",
+          "colors": 327,
+          "sampled": true
+        },
+        "A": {
+          "hash": "38fb11cd",
+          "colors": 124,
+          "sampled": true
+        },
+        "B": {
+          "hash": "a4763981",
+          "colors": 105,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 768,
+      "frameHeight": 1024,
+      "width": 753,
+      "height": 1024,
+      "scroll": 753,
+      "requestedMode": "lab",
+      "actualMode": "workspace lab",
+      "canvas": {
+        "x": 14,
+        "y": 186,
+        "width": 724,
+        "height": 439
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 951,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "monitorB": {
+        "x": 392.5,
+        "y": 951,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "stop": {
+        "x": 637.984375,
+        "y": 966.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "6f4ee004",
+          "colors": 530,
+          "sampled": true
+        },
+        "A": {
+          "hash": "931ad8cd",
+          "colors": 276,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5d4b408c",
+          "colors": 290,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 768,
+      "frameHeight": 1024,
+      "width": 753,
+      "height": 1024,
+      "scroll": 753,
+      "requestedMode": "images",
+      "actualMode": "workspace images",
+      "canvas": {
+        "x": 14,
+        "y": 186,
+        "width": 724,
+        "height": 439
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 951,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "monitorB": {
+        "x": 392.5,
+        "y": 951,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "stop": {
+        "x": 637.984375,
+        "y": 966.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "6f4ee004",
+          "colors": 530,
+          "sampled": true
+        },
+        "A": {
+          "hash": "931ad8cd",
+          "colors": 276,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5d4b408c",
+          "colors": 290,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 768,
+      "frameHeight": 1024,
+      "width": 753,
+      "height": 1024,
+      "scroll": 753,
+      "requestedMode": "anatomy",
+      "actualMode": "workspace anatomy",
+      "canvas": {
+        "x": 14,
+        "y": 339,
+        "width": 724,
+        "height": 555
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 1091,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "monitorB": {
+        "x": 392.5,
+        "y": 1091,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "stop": {
+        "x": 637.984375,
+        "y": 966.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "6480f43c",
+          "colors": 490,
+          "sampled": true
+        },
+        "A": {
+          "hash": "931ad8cd",
+          "colors": 276,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5d4b408c",
+          "colors": 290,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 768,
+      "frameHeight": 1024,
+      "width": 753,
+      "height": 1024,
+      "scroll": 753,
+      "requestedMode": "training",
+      "actualMode": "workspace training",
+      "canvas": {
+        "x": 14,
+        "y": 186,
+        "width": 724,
+        "height": 555
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 1234.5,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "monitorB": {
+        "x": 392.5,
+        "y": 1234.5,
+        "width": 339.5,
+        "height": 271.59375
+      },
+      "stop": {
+        "x": 637.984375,
+        "y": 966.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "f08d5b72",
+          "colors": 720,
+          "sampled": true
+        },
+        "A": {
+          "hash": "931ad8cd",
+          "colors": 276,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5d4b408c",
+          "colors": 290,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 390,
+      "frameHeight": 844,
+      "width": 375,
+      "height": 844,
+      "scroll": 375,
+      "requestedMode": "lab",
+      "actualMode": "workspace lab",
+      "canvas": {
+        "x": 8,
+        "y": 203,
+        "width": 358,
+        "height": 333
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 904,
+        "width": 333,
+        "height": 266.390625
+      },
+      "monitorB": {
+        "x": 21,
+        "y": 1295.390625,
+        "width": 333,
+        "height": 266.390625
+      },
+      "stop": {
+        "x": 9,
+        "y": 799,
+        "width": 74.453125,
+        "height": 36
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "320fce41",
+          "colors": 379,
+          "sampled": true
+        },
+        "A": {
+          "hash": "ddf939a3",
+          "colors": 291,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5c82f716",
+          "colors": 263,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 390,
+      "frameHeight": 844,
+      "width": 375,
+      "height": 844,
+      "scroll": 375,
+      "requestedMode": "images",
+      "actualMode": "workspace images",
+      "canvas": {
+        "x": 8,
+        "y": 203,
+        "width": 358,
+        "height": 333
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 904,
+        "width": 333,
+        "height": 266.390625
+      },
+      "monitorB": {
+        "x": 21,
+        "y": 1295.390625,
+        "width": 333,
+        "height": 266.390625
+      },
+      "stop": {
+        "x": 9,
+        "y": 799,
+        "width": 74.453125,
+        "height": 36
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "320fce41",
+          "colors": 379,
+          "sampled": true
+        },
+        "A": {
+          "hash": "ddf939a3",
+          "colors": 291,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5c82f716",
+          "colors": 263,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 390,
+      "frameHeight": 844,
+      "width": 375,
+      "height": 844,
+      "scroll": 375,
+      "requestedMode": "anatomy",
+      "actualMode": "workspace anatomy",
+      "canvas": {
+        "x": 8,
+        "y": 465,
+        "width": 358,
+        "height": 448
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 1110,
+        "width": 333,
+        "height": 266.390625
+      },
+      "monitorB": {
+        "x": 21,
+        "y": 1501.390625,
+        "width": 333,
+        "height": 266.390625
+      },
+      "stop": {
+        "x": 9,
+        "y": 799,
+        "width": 74.453125,
+        "height": 36
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "2435ba28",
+          "colors": 390,
+          "sampled": true
+        },
+        "A": {
+          "hash": "ddf939a3",
+          "colors": 291,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5c82f716",
+          "colors": 263,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 390,
+      "frameHeight": 844,
+      "width": 375,
+      "height": 844,
+      "scroll": 375,
+      "requestedMode": "training",
+      "actualMode": "workspace training",
+      "canvas": {
+        "x": 8,
+        "y": 203,
+        "width": 358,
+        "height": 448
+      },
+      "monitorA": {
+        "x": 21,
+        "y": 1201,
+        "width": 333,
+        "height": 266.390625
+      },
+      "monitorB": {
+        "x": 21,
+        "y": 1592.390625,
+        "width": 333,
+        "height": 266.390625
+      },
+      "stop": {
+        "x": 9,
+        "y": 799,
+        "width": 74.453125,
+        "height": 36
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "5881795d",
+          "colors": 506,
+          "sampled": true
+        },
+        "A": {
+          "hash": "ddf939a3",
+          "colors": 291,
+          "sampled": true
+        },
+        "B": {
+          "hash": "5c82f716",
+          "colors": 263,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 1363,
+      "frameHeight": 936,
+      "width": 1363,
+      "height": 936,
+      "scroll": 1363,
+      "requestedMode": "lab",
+      "actualMode": "workspace lab",
+      "canvas": {
+        "x": 286,
+        "y": 186,
+        "width": 740,
+        "height": 493
+      },
+      "monitorA": {
+        "x": 1065,
+        "y": 283,
+        "width": 264,
+        "height": 185.90625
+      },
+      "monitorB": {
+        "x": 1065,
+        "y": 591.90625,
+        "width": 264,
+        "height": 185.90625
+      },
+      "stop": {
+        "x": 1268.546875,
+        "y": 854.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "1a39b170",
+          "colors": 573,
+          "sampled": true
+        },
+        "A": {
+          "hash": "d5c7964",
+          "colors": 162,
+          "sampled": true
+        },
+        "B": {
+          "hash": "e38acacd",
+          "colors": 158,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 1363,
+      "frameHeight": 936,
+      "width": 1363,
+      "height": 936,
+      "scroll": 1363,
+      "requestedMode": "images",
+      "actualMode": "workspace images",
+      "canvas": {
+        "x": 262,
+        "y": 186,
+        "width": 466.546875,
+        "height": 461
+      },
+      "monitorA": {
+        "x": 767.546875,
+        "y": 283,
+        "width": 561.453125,
+        "height": 395.375
+      },
+      "monitorB": {
+        "x": 767.546875,
+        "y": 791.375,
+        "width": 561.453125,
+        "height": 395.375
+      },
+      "stop": {
+        "x": 1268.546875,
+        "y": 854.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "969fb445",
+          "colors": 547,
+          "sampled": true
+        },
+        "A": {
+          "hash": "f1582045",
+          "colors": 467,
+          "sampled": true
+        },
+        "B": {
+          "hash": "845a9ca9",
+          "colors": 478,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 1363,
+      "frameHeight": 936,
+      "width": 1363,
+      "height": 936,
+      "scroll": 1363,
+      "requestedMode": "anatomy",
+      "actualMode": "workspace anatomy",
+      "canvas": {
+        "x": 262,
+        "y": 339,
+        "width": 764,
+        "height": 480
+      },
+      "monitorA": {
+        "x": 1065,
+        "y": 283,
+        "width": 264,
+        "height": 185.90625
+      },
+      "monitorB": {
+        "x": 1065,
+        "y": 591.90625,
+        "width": 264,
+        "height": 185.90625
+      },
+      "stop": {
+        "x": 1268.546875,
+        "y": 854.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "6623374",
+          "colors": 402,
+          "sampled": true
+        },
+        "A": {
+          "hash": "d5c7964",
+          "colors": 162,
+          "sampled": true
+        },
+        "B": {
+          "hash": "e38acacd",
+          "colors": 158,
+          "sampled": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "frameWidth": 1363,
+      "frameHeight": 936,
+      "width": 1363,
+      "height": 936,
+      "scroll": 1363,
+      "requestedMode": "training",
+      "actualMode": "workspace training",
+      "canvas": {
+        "x": 264,
+        "y": 186,
+        "width": 774,
+        "height": 325.5
+      },
+      "monitorA": {
+        "x": 1077,
+        "y": 283,
+        "width": 252,
+        "height": 177.453125
+      },
+      "monitorB": {
+        "x": 1077,
+        "y": 583.453125,
+        "width": 252,
+        "height": 177.453125
+      },
+      "stop": {
+        "x": 1268.546875,
+        "y": 854.5,
+        "width": 76.453125,
+        "height": 38
+      },
+      "stopReachable": true,
+      "pixels": {
+        "scene": {
+          "hash": "407c529d",
+          "colors": 465,
+          "sampled": true
+        },
+        "A": {
+          "hash": "583ce25b",
+          "colors": 143,
+          "sampled": true
+        },
+        "B": {
+          "hash": "a4c4e9ed",
+          "colors": 154,
+          "sampled": true
+        }
+      },
+      "pass": true
+    }
+  ],
+  "buildId": "7bec5272fdb914e87a8c2bc66af7255554889834e91ffc560387fcbe5d4a2857",
+  "complete": true
+}

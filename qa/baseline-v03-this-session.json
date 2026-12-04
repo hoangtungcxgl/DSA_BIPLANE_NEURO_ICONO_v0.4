@@ -1,0 +1,166 @@
+{
+  "version": "0.3.0",
+  "url": "http://terminal.local:4173/",
+  "renderer": "Canvas2D",
+  "webglVerified": false,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": [
+    1363,
+    936
+  ],
+  "renderDiagnostics": {
+    "floorOcclusion": {
+      "samples": [
+        {
+          "railIndex": 15,
+          "x": 428,
+          "y": 292,
+          "referenceRGB": [
+            198,
+            207,
+            213
+          ],
+          "actualRGB": [
+            198,
+            207,
+            213
+          ],
+          "legacyRGB": [
+            198,
+            207,
+            213
+          ],
+          "actualDelta": 0,
+          "legacyDelta": 0
+        },
+        {
+          "railIndex": 24,
+          "x": 441,
+          "y": 238,
+          "referenceRGB": [
+            198,
+            207,
+            213
+          ],
+          "actualRGB": [
+            198,
+            207,
+            213
+          ],
+          "legacyRGB": [
+            21,
+            35,
+            48
+          ],
+          "actualDelta": 0,
+          "legacyDelta": 177
+        },
+        {
+          "railIndex": 33,
+          "x": 432,
+          "y": 189,
+          "referenceRGB": [
+            133,
+            161,
+            178
+          ],
+          "actualRGB": [
+            133,
+            161,
+            178
+          ],
+          "legacyRGB": [
+            133,
+            161,
+            178
+          ],
+          "actualDelta": 0,
+          "legacyDelta": 0
+        }
+      ],
+      "matchingSamples": 3,
+      "legacyMatchingSamples": 2
+    }
+  },
+  "renderSamplesMs": [
+    22.4,
+    18.8,
+    19.9,
+    16,
+    16.2,
+    14.7,
+    15.4,
+    14.8,
+    50.3,
+    15.3,
+    16.8,
+    17.2
+  ],
+  "medianRenderMs": 16.8,
+  "tests": [
+    {
+      "name": "Renderer draws non-empty current scene",
+      "pass": true
+    },
+    {
+      "name": "Overview floor does not occlude the far A C-arm rail",
+      "pass": true
+    },
+    {
+      "name": "Rejected angle and table UI commands roll focused sliders back to actual pose",
+      "pass": true
+    },
+    {
+      "name": "A rotation changes A pixels and preserves B pixels",
+      "pass": true
+    },
+    {
+      "name": "B rotation changes B pixels and preserves A pixels",
+      "pass": true
+    },
+    {
+      "name": "Table shift changes both live projections",
+      "pass": true
+    },
+    {
+      "name": "LIH raw AND displayed pixels unchanged after table motion",
+      "pass": true
+    },
+    {
+      "name": "Camera orbit changes no acquired or preview image pixels",
+      "pass": true
+    },
+    {
+      "name": "Single A acquisition leaves B raster and counter untouched",
+      "pass": true
+    },
+    {
+      "name": "Real mask raster, subtraction and mask invalidation",
+      "pass": true
+    },
+    {
+      "name": "Roadmap is frozen raster, invalid after table motion",
+      "pass": true
+    },
+    {
+      "name": "Reset removes held pixels, masks and maps",
+      "pass": true
+    },
+    {
+      "name": "E-STOP blocks UI presets, direct mutation and irradiation",
+      "pass": true
+    },
+    {
+      "name": "Park B differs from Home and prevents paired exposure",
+      "pass": true
+    },
+    {
+      "name": "Center target projects to center of BOTH images",
+      "pass": true
+    },
+    {
+      "name": "Selected vessel affects both previews without modifying acquisition",
+      "pass": true
+    }
+  ]
+}

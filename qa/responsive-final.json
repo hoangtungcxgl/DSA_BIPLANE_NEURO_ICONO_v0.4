@@ -1,0 +1,37 @@
+[
+  {
+    "canvasHeight": 439,
+    "canvasWidth": 724,
+    "frameWidth": 768,
+    "mode": "lab",
+    "scroll": 753,
+    "width": 753
+  },
+  {
+    "anatomyHidden": false,
+    "canvasHeight": 448,
+    "canvasWidth": 358,
+    "frameWidth": 390,
+    "mode": "workspace anatomy",
+    "scroll": 375,
+    "width": 375
+  },
+  {
+    "anatomyHidden": true,
+    "canvasHeight": 448,
+    "canvasWidth": 358,
+    "frameWidth": 390,
+    "mode": "workspace lab",
+    "scroll": 375,
+    "width": 375
+  },
+  {
+    "anatomyHidden": false,
+    "canvasHeight": 555,
+    "canvasWidth": 724,
+    "frameWidth": 768,
+    "mode": "workspace anatomy",
+    "scroll": 753,
+    "width": 753
+  }
+]

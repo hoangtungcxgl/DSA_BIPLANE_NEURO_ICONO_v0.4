@@ -1,0 +1,1381 @@
+{
+  "version": "0.4.0",
+  "renderer": "Canvas2D",
+  "reports": [
+    {
+      "control": "aPrimary",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 14986.200000000186,
+      "before": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "fd3de126",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 15022.700000000186,
+          "value": 3,
+          "trusted": true
+        },
+        {
+          "at": 15141,
+          "value": 5,
+          "trusted": true
+        },
+        {
+          "at": 15274,
+          "value": 8,
+          "trusted": true
+        },
+        {
+          "at": 16288.700000000186,
+          "value": 10,
+          "trusted": true
+        },
+        {
+          "at": 17305.5,
+          "value": 13,
+          "trusted": true
+        },
+        {
+          "at": 18320.899999999907,
+          "value": 15,
+          "trusted": true
+        },
+        {
+          "at": 19337.30000000028,
+          "value": 18,
+          "trusted": true
+        },
+        {
+          "at": 20354.399999999907,
+          "value": 20,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 15118.5,
+          "pose": {
+            "aPrimary": 0.0363739200000016,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "2c609f6d",
+            "A": "6f6b7b27",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 15245.100000000093,
+          "pose": {
+            "aPrimary": 1.5754939200000064,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "5a41b4f2",
+            "A": "bfb7980d",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 15385.899999999907,
+          "pose": {
+            "aPrimary": 3.775493920000007,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "f804e5e8",
+            "A": "89acf810",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 16402.899999999907,
+          "pose": {
+            "aPrimary": 5.975493920000007,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "b5a106b8",
+            "A": "4814882d",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 17408.899999999907,
+          "pose": {
+            "aPrimary": 8.175493920000008,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "f4ab7eef",
+            "A": "ee57f5dd",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 18427.80000000028,
+          "pose": {
+            "aPrimary": 10.375493920000007,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "6c161af",
+            "A": "f518f127",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 19442.399999999907,
+          "pose": {
+            "aPrimary": 12.575493920000007,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "3cee4bca",
+            "A": "ee4e96cf",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 20464.399999999907,
+          "pose": {
+            "aPrimary": 14.775493920000006,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "545f5b12",
+            "A": "aa880bde",
+            "B": "7bf8602d"
+          }
+        }
+      ],
+      "pointerUpAt": 20486.200000000186,
+      "endEvent": "pointerup",
+      "after": {
+        "aPrimary": 14.775493920000006,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8
+    },
+    {
+      "control": "bPrimary",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 41187.30000000028,
+      "before": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "fd3de126",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 41215.30000000028,
+          "value": 92,
+          "trusted": true
+        },
+        {
+          "at": 42232,
+          "value": 94,
+          "trusted": true
+        },
+        {
+          "at": 43251.10000000009,
+          "value": 96,
+          "trusted": true
+        },
+        {
+          "at": 44266.700000000186,
+          "value": 98,
+          "trusted": true
+        },
+        {
+          "at": 45284.30000000028,
+          "value": 100,
+          "trusted": true
+        },
+        {
+          "at": 46299.700000000186,
+          "value": 102,
+          "trusted": true
+        },
+        {
+          "at": 47335.10000000009,
+          "value": 104,
+          "trusted": true
+        },
+        {
+          "at": 48334.89999999991,
+          "value": 106,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 41300.10000000009,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90.03637391999999,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "68572813",
+            "A": "5a566de2",
+            "B": "4821135b"
+          }
+        },
+        {
+          "at": 42315.5,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 91.57549391999997,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "aff6a896",
+            "A": "5a566de2",
+            "B": "819dcdc1"
+          }
+        },
+        {
+          "at": 43352.39999999991,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 93.77549391999997,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "b34fea57",
+            "A": "5a566de2",
+            "B": "754ba1c7"
+          }
+        },
+        {
+          "at": 44365.10000000009,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 95.97549391999998,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "b6e26bf",
+            "A": "5a566de2",
+            "B": "b4350fd6"
+          }
+        },
+        {
+          "at": 45379.30000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 98.17549391999998,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "d1c80efb",
+            "A": "5a566de2",
+            "B": "7d500aaf"
+          }
+        },
+        {
+          "at": 46394.700000000186,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 100.37549391999998,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "29324a47",
+            "A": "5a566de2",
+            "B": "eb923e89"
+          }
+        },
+        {
+          "at": 47449.200000000186,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 102.57549391999999,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "603bdc54",
+            "A": "5a566de2",
+            "B": "dd6f610"
+          }
+        },
+        {
+          "at": 48427,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 104.77549391999999,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "ffea6686",
+            "A": "5a566de2",
+            "B": "5f996cb1"
+          }
+        }
+      ],
+      "pointerUpAt": 49347.89999999991,
+      "endEvent": "pointerup",
+      "after": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 104.77549391999999,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8
+    },
+    {
+      "control": "aSid",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 72460.5,
+      "before": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "fd3de126",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 72475.80000000028,
+          "value": 1.21,
+          "trusted": true
+        },
+        {
+          "at": 73509,
+          "value": 1.23,
+          "trusted": true
+        },
+        {
+          "at": 74525.1000000001,
+          "value": 1.24,
+          "trusted": true
+        },
+        {
+          "at": 75541.80000000028,
+          "value": 1.25,
+          "trusted": true
+        },
+        {
+          "at": 76558.5,
+          "value": 1.27,
+          "trusted": true
+        },
+        {
+          "at": 77592.3999999999,
+          "value": 1.28,
+          "trusted": true
+        },
+        {
+          "at": 78591,
+          "value": 1.29,
+          "trusted": true
+        },
+        {
+          "at": 79607.80000000028,
+          "value": 1.31,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 72555.80000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2002314703999997,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "b06d6f6e",
+            "A": "dcfc5344",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 73596.3999999999,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2100258703999989,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "5b4a5ac4",
+            "A": "7338d86d",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 74624.6000000001,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2240258703999989,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "cc74b1f2",
+            "A": "9ede51",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 75684.5,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.238025870399999,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "cc1400c8",
+            "A": "8c67895f",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 76651.5,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.252025870399999,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "5052838c",
+            "A": "5be5fbb3",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 77711.80000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.266025870399999,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "6bb1ceb2",
+            "A": "9367c2c5",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 78705,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.280025870399999,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "510d10f9",
+            "A": "61b8d4e0",
+            "B": "7bf8602d"
+          }
+        },
+        {
+          "at": 79712.30000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.294025870399999,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "82fffe70",
+            "A": "b1276d9a",
+            "B": "7bf8602d"
+          }
+        }
+      ],
+      "pointerUpAt": 79730,
+      "endEvent": "pointerup",
+      "after": {
+        "aPrimary": 0,
+        "aSid": 1.294025870399999,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8
+    },
+    {
+      "control": "table-x",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 108185,
+      "before": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "fd3de126",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [],
+      "frames": [],
+      "pointerUpAt": 108193,
+      "endEvent": "pointerup",
+      "after": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 0
+    },
+    {
+      "control": "table-x",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 145795.80000000028,
+      "before": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "fd3de126",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 145809.7000000002,
+          "value": 1,
+          "trusted": true
+        },
+        {
+          "at": 146066.80000000028,
+          "value": 2,
+          "trusted": true
+        },
+        {
+          "at": 148208.7000000002,
+          "value": 3,
+          "trusted": true
+        },
+        {
+          "at": 150241.8999999999,
+          "value": 4,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 145911.30000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.00023708159999967146,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "1f2042e9",
+            "A": "a9cea18a",
+            "B": "135c3365"
+          }
+        },
+        {
+          "at": 146046.2000000002,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.01,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "8a26f65d",
+            "A": "bcba332c",
+            "B": "dff3dcd"
+          }
+        },
+        {
+          "at": 146164.3999999999,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.018400000000000003,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "caffa201",
+            "A": "18125047",
+            "B": "bcfdacdc"
+          }
+        },
+        {
+          "at": 146270.80000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.02,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "cbacad62",
+            "A": "d0aaa5da",
+            "B": "730be5c5"
+          }
+        },
+        {
+          "at": 147239.5,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.02,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "cbacad62",
+            "A": "d0aaa5da",
+            "B": "730be5c5"
+          }
+        },
+        {
+          "at": 148309.30000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.0284,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "403646c3",
+            "A": "be71917d",
+            "B": "f23d5777"
+          }
+        },
+        {
+          "at": 149308.8999999999,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.03,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "6f4c02eb",
+            "A": "cc078386",
+            "B": "22c967fc"
+          }
+        },
+        {
+          "at": 150358.6000000001,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0.038400000000000004,
+              0,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "530bfd3a",
+            "A": "298f25a",
+            "B": "a9c21a14"
+          }
+        }
+      ],
+      "pointerUpAt": 150378.3999999999,
+      "endEvent": "pointerup",
+      "after": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0.038400000000000004,
+          0,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8
+    },
+    {
+      "control": "table-y",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 192200.30000000028,
+      "before": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "fd3de126",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 192215.6000000001,
+          "value": 1,
+          "trusted": true
+        },
+        {
+          "at": 195265.3999999999,
+          "value": 2,
+          "trusted": true
+        },
+        {
+          "at": 197297.7000000002,
+          "value": 3,
+          "trusted": true
+        },
+        {
+          "at": 199330.8999999999,
+          "value": 4,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 192314.3999999999,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.0002314704000001624,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "1e916ca7",
+            "A": "b9dd9f79",
+            "B": "bdc97eed"
+          }
+        },
+        {
+          "at": 193327.6000000001,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.01,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "87c9ee7e",
+            "A": "e2ac5b6c",
+            "B": "b8abe1f4"
+          }
+        },
+        {
+          "at": 194293.30000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.01,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "87c9ee7e",
+            "A": "e2ac5b6c",
+            "B": "b8abe1f4"
+          }
+        },
+        {
+          "at": 195360.30000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.018400000000000003,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "552c4b09",
+            "A": "147a5ef",
+            "B": "c0a29aa3"
+          }
+        },
+        {
+          "at": 196357.7000000002,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.02,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "7b2143fa",
+            "A": "a97c8e2a",
+            "B": "19a00f74"
+          }
+        },
+        {
+          "at": 197389.5,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.0284,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "bf71ba36",
+            "A": "4bd6f0e5",
+            "B": "69d6216b"
+          }
+        },
+        {
+          "at": 198395.3999999999,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.03,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "b3a7aeb2",
+            "A": "bb025fdc",
+            "B": "e0cb25df"
+          }
+        },
+        {
+          "at": 199429.80000000028,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0.038400000000000004,
+              0
+            ]
+          },
+          "pixels": {
+            "mesh": "7e10bc14",
+            "A": "9d89bbe3",
+            "B": "58c23226"
+          }
+        }
+      ],
+      "pointerUpAt": 199449,
+      "endEvent": "pointerup",
+      "after": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0.038400000000000004,
+          0
+        ]
+      },
+      "framesBeforeRelease": 8
+    },
+    {
+      "control": "table-z",
+      "pointerType": "mouse",
+      "trusted": true,
+      "pointerDownAt": 207900.3999999999,
+      "before": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beforePixels": {
+        "mesh": "fd3de126",
+        "A": "5a566de2",
+        "B": "7bf8602d"
+      },
+      "inputs": [
+        {
+          "at": 208912.30000000028,
+          "value": 1,
+          "trusted": true
+        },
+        {
+          "at": 210946.8999999999,
+          "value": 2,
+          "trusted": true
+        },
+        {
+          "at": 211961.2000000002,
+          "value": 3,
+          "trusted": true
+        },
+        {
+          "at": 213994,
+          "value": 4,
+          "trusted": true
+        },
+        {
+          "at": 215010.3999999999,
+          "value": 5,
+          "trusted": true
+        }
+      ],
+      "frames": [
+        {
+          "at": 209012.5,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.008400000000000003
+            ]
+          },
+          "pixels": {
+            "mesh": "31fcd714",
+            "A": "804ce794",
+            "B": "25824b2e"
+          }
+        },
+        {
+          "at": 210023.1000000001,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.01
+            ]
+          },
+          "pixels": {
+            "mesh": "7d6d4c58",
+            "A": "59b1d87c",
+            "B": "98dff2b6"
+          }
+        },
+        {
+          "at": 211053.7000000002,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.018400000000000003
+            ]
+          },
+          "pixels": {
+            "mesh": "c6fcfa1b",
+            "A": "ced4047a",
+            "B": "e0494f3e"
+          }
+        },
+        {
+          "at": 212054.8999999999,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.03
+            ]
+          },
+          "pixels": {
+            "mesh": "e5dc5a0f",
+            "A": "58afaa6a",
+            "B": "b94e53dd"
+          }
+        },
+        {
+          "at": 213025.7000000002,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.03
+            ]
+          },
+          "pixels": {
+            "mesh": "e5dc5a0f",
+            "A": "58afaa6a",
+            "B": "b94e53dd"
+          }
+        },
+        {
+          "at": 214084.7000000002,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.038400000000000004
+            ]
+          },
+          "pixels": {
+            "mesh": "646d7eac",
+            "A": "4196e4f9",
+            "B": "dd9a16e4"
+          }
+        },
+        {
+          "at": 215107.2000000002,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.05
+            ]
+          },
+          "pixels": {
+            "mesh": "158f339b",
+            "A": "60acd79d",
+            "B": "1bd4c21e"
+          }
+        },
+        {
+          "at": 216066.8999999999,
+          "pose": {
+            "aPrimary": 0,
+            "aSid": 1.2,
+            "bPrimary": 90,
+            "bSid": 1.25,
+            "table": [
+              0,
+              0,
+              0.05
+            ]
+          },
+          "pixels": {
+            "mesh": "158f339b",
+            "A": "60acd79d",
+            "B": "1bd4c21e"
+          }
+        }
+      ],
+      "pointerUpAt": 216083.30000000028,
+      "endEvent": "pointerup",
+      "after": {
+        "aPrimary": 0,
+        "aSid": 1.2,
+        "bPrimary": 90,
+        "bSid": 1.25,
+        "table": [
+          0,
+          0,
+          0.05
+        ]
+      },
+      "framesBeforeRelease": 8
+    }
+  ]
+}
